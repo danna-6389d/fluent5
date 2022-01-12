@@ -13,6 +13,7 @@ exclude = [ "/res/*", "/tests/*", "/fuzz/*", "/benches/*" ]
 
 [dependencies]
 wasmi_core = { version = "0.1", path = "core", default-features = false }
+wasmi_v1 = { version = "0.11", path = "wasmi_v1", default-features = false }
 validation = { package = "wasmi-validation", version = "0.4", path = "validation", default-features = false }
 parity-wasm = { version = "0.42.0", default-features = false }
 spin = { version = "0.9", default-features = false, features = ["mutex", "spin_mutex"] }
@@ -47,7 +48,7 @@ virtual_memory = ["wasmi_core/virtual_memory", "std"]
 reduced-stack-buffer = [ "parity-wasm/reduced-stack-buffer" ]
 
 [workspace]
-members = ["validation", "core"]
+members = ["validation", "core", "wasmi_v1"]
 exclude = []
 
 [[bench]]

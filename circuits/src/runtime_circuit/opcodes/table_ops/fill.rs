@@ -36,7 +36,7 @@ impl<F: Field> ExecutionGadget<F> for TableFillGadget<F> {
         let range = cb.query_rwasm_value();
         let size = cb.query_rwasm_value();
         cb.table_size(table_index.expr(), size.expr());
-        cb.table_fill(table_index.expr(), start.expr(), value.expr(), range.expr(), size.expr());
+        cb.table_fill(table_index.expr(), start.expr(), value.expr(), range.expr());
         cb.stack_pop(start.current());
         cb.stack_pop(value.current());
         cb.stack_pop(range.current());

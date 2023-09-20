@@ -38,7 +38,7 @@
   (import "wasi_snapshot_preview1" "environ_get" (func $__imported_wasi_snapshot_preview1_environ_get (type 3)))
   (import "wasi_snapshot_preview1" "environ_sizes_get" (func $__imported_wasi_snapshot_preview1_environ_sizes_get (type 3)))
   (import "wasi_snapshot_preview1" "proc_exit" (func $__imported_wasi_snapshot_preview1_proc_exit (type 0)))
-  (func $_ZN4core3ptr53drop_in_place$LT$fluentbase_rwasm..engine..Engine$GT$17ha9add6ab2b8a87c6E (type 0) (param i32)
+  (func $_ZN4core3ptr53drop_in_place$LT$fluentbase_rwasm..engine..Engine$GT$17h05e88b857d104bbeE (type 0) (param i32)
     (local i32)
     local.get 0
     i32.load
@@ -759,7 +759,7 @@
     i32.const 1086000
     call $_ZN4core9panicking5panic17hdbe31037f0d3cf26E
     unreachable)
-  (func $_ZN4core3ptr65drop_in_place$LT$fluentbase_rwasm..module..import..ImportName$GT$17h52cb85ceef24a4adE (type 0) (param i32)
+  (func $_ZN4core3ptr65drop_in_place$LT$fluentbase_rwasm..module..import..ImportName$GT$17hf2a58750ae85d702E (type 0) (param i32)
     local.get 0
     i32.load
     local.get 0
@@ -784,7 +784,7 @@
       local.get 0
       call $free
     end)
-  (func $_ZN4core3ptr67drop_in_place$LT$fluentbase_rwasm..module..init_expr..ConstExpr$GT$17h6a1f8f9e9f0ba9d6E (type 0) (param i32)
+  (func $_ZN4core3ptr67drop_in_place$LT$fluentbase_rwasm..module..init_expr..ConstExpr$GT$17hb098d792bd668ec9E (type 0) (param i32)
     (local i32)
     block  ;; label = @1
       local.get 0
@@ -809,7 +809,7 @@
       local.get 1
       call $free
     end)
-  (func $_ZN4core3ptr68drop_in_place$LT$fluentbase_rwasm..instance..exports..ExternType$GT$17he7381727b0794beaE (type 0) (param i32)
+  (func $_ZN4core3ptr68drop_in_place$LT$fluentbase_rwasm..instance..exports..ExternType$GT$17h611d80007e6c83feE (type 0) (param i32)
     block  ;; label = @1
       local.get 0
       i32.load
@@ -840,7 +840,7 @@
       local.get 0
       call $_ZN5alloc4sync16Arc$LT$T$C$A$GT$9drop_slow17h5acd65e0029606c6E
     end)
-  (func $_ZN4core3ptr69drop_in_place$LT$fluentbase_rwasm..rwasm..compiler..CompilerError$GT$17h4fbc066a32be12e9E (type 0) (param i32)
+  (func $_ZN4core3ptr69drop_in_place$LT$fluentbase_rwasm..rwasm..compiler..CompilerError$GT$17h54b18736eb1ec256E (type 0) (param i32)
     (local i32 i32)
     block  ;; label = @1
       block  ;; label = @2
@@ -942,43 +942,43 @@
                         local.get 0
                         i32.const 8
                         i32.add
-                        call $_ZN4core3ptr65drop_in_place$LT$fluentbase_rwasm..module..import..ImportName$GT$17h52cb85ceef24a4adE
+                        call $_ZN4core3ptr65drop_in_place$LT$fluentbase_rwasm..module..import..ImportName$GT$17hf2a58750ae85d702E
                         return
                       end
                       local.get 0
                       i32.const 4
                       i32.add
-                      call $_ZN4core3ptr65drop_in_place$LT$fluentbase_rwasm..module..import..ImportName$GT$17h52cb85ceef24a4adE
+                      call $_ZN4core3ptr65drop_in_place$LT$fluentbase_rwasm..module..import..ImportName$GT$17hf2a58750ae85d702E
                       return
                     end
                     local.get 0
                     i32.const 4
                     i32.add
-                    call $_ZN4core3ptr65drop_in_place$LT$fluentbase_rwasm..module..import..ImportName$GT$17h52cb85ceef24a4adE
+                    call $_ZN4core3ptr65drop_in_place$LT$fluentbase_rwasm..module..import..ImportName$GT$17hf2a58750ae85d702E
                     local.get 0
                     i32.const 20
                     i32.add
-                    call $_ZN4core3ptr68drop_in_place$LT$fluentbase_rwasm..instance..exports..ExternType$GT$17he7381727b0794beaE
+                    call $_ZN4core3ptr68drop_in_place$LT$fluentbase_rwasm..instance..exports..ExternType$GT$17h611d80007e6c83feE
                     return
                   end
                   local.get 0
                   i32.const 4
                   i32.add
-                  call $_ZN4core3ptr65drop_in_place$LT$fluentbase_rwasm..module..import..ImportName$GT$17h52cb85ceef24a4adE
+                  call $_ZN4core3ptr65drop_in_place$LT$fluentbase_rwasm..module..import..ImportName$GT$17hf2a58750ae85d702E
                   local.get 0
                   i32.const 20
                   i32.add
-                  call $_ZN4core3ptr68drop_in_place$LT$fluentbase_rwasm..instance..exports..ExternType$GT$17he7381727b0794beaE
+                  call $_ZN4core3ptr68drop_in_place$LT$fluentbase_rwasm..instance..exports..ExternType$GT$17h611d80007e6c83feE
                   local.get 0
                   i32.const 36
                   i32.add
-                  call $_ZN4core3ptr68drop_in_place$LT$fluentbase_rwasm..instance..exports..ExternType$GT$17he7381727b0794beaE
+                  call $_ZN4core3ptr68drop_in_place$LT$fluentbase_rwasm..instance..exports..ExternType$GT$17h611d80007e6c83feE
                   return
                 end
                 local.get 0
                 i32.const 4
                 i32.add
-                call $_ZN4core3ptr65drop_in_place$LT$fluentbase_rwasm..module..import..ImportName$GT$17h52cb85ceef24a4adE
+                call $_ZN4core3ptr65drop_in_place$LT$fluentbase_rwasm..module..import..ImportName$GT$17hf2a58750ae85d702E
                 local.get 0
                 i32.const 20
                 i32.add
@@ -992,13 +992,13 @@
               local.get 0
               i32.const 4
               i32.add
-              call $_ZN4core3ptr65drop_in_place$LT$fluentbase_rwasm..module..import..ImportName$GT$17h52cb85ceef24a4adE
+              call $_ZN4core3ptr65drop_in_place$LT$fluentbase_rwasm..module..import..ImportName$GT$17hf2a58750ae85d702E
               return
             end
             local.get 0
             i32.const 4
             i32.add
-            call $_ZN4core3ptr65drop_in_place$LT$fluentbase_rwasm..module..import..ImportName$GT$17h52cb85ceef24a4adE
+            call $_ZN4core3ptr65drop_in_place$LT$fluentbase_rwasm..module..import..ImportName$GT$17hf2a58750ae85d702E
             return
           end
           block  ;; label = @4
@@ -1012,7 +1012,7 @@
             local.get 0
             i32.const 8
             i32.add
-            call $_ZN4core3ptr68drop_in_place$LT$fluentbase_rwasm..instance..exports..ExternType$GT$17he7381727b0794beaE
+            call $_ZN4core3ptr68drop_in_place$LT$fluentbase_rwasm..instance..exports..ExternType$GT$17h611d80007e6c83feE
             return
           end
           local.get 0
@@ -1043,7 +1043,7 @@
             br_if 0 (;@4;)
             local.get 0
             i32.load offset=4
-            call $_ZN4core3ptr71drop_in_place$LT$wasmparser_nostd..binary_reader..BinaryReaderError$GT$17h02eddda50efba3ddE
+            call $_ZN4core3ptr71drop_in_place$LT$wasmparser_nostd..binary_reader..BinaryReaderError$GT$17h1105c73f15c24f31E
           end
           local.get 0
           call $free
@@ -1053,16 +1053,16 @@
         i32.const 8
         i32.add
         i32.load
-        call $_ZN4core3ptr71drop_in_place$LT$wasmparser_nostd..binary_reader..BinaryReaderError$GT$17h02eddda50efba3ddE
+        call $_ZN4core3ptr71drop_in_place$LT$wasmparser_nostd..binary_reader..BinaryReaderError$GT$17h1105c73f15c24f31E
         return
       end
       local.get 0
       i32.const 4
       i32.add
-      call $_ZN4core3ptr65drop_in_place$LT$fluentbase_rwasm..module..import..ImportName$GT$17h52cb85ceef24a4adE
+      call $_ZN4core3ptr65drop_in_place$LT$fluentbase_rwasm..module..import..ImportName$GT$17hf2a58750ae85d702E
       return
     end)
-  (func $_ZN4core3ptr71drop_in_place$LT$wasmparser_nostd..binary_reader..BinaryReaderError$GT$17h02eddda50efba3ddE (type 0) (param i32)
+  (func $_ZN4core3ptr71drop_in_place$LT$wasmparser_nostd..binary_reader..BinaryReaderError$GT$17h1105c73f15c24f31E (type 0) (param i32)
     local.get 0
     i32.const 8
     i32.add
@@ -1083,7 +1083,7 @@
       local.get 1
       call $_ZN63_$LT$alloc..alloc..Global$u20$as$u20$core..alloc..Allocator$GT$10deallocate17hcf02e691234c45deE
     end)
-  (func $_ZN4core9panicking13assert_failed17h8459b868a4fed739E (type 4) (param i32 i32)
+  (func $_ZN4core9panicking13assert_failed17hfbd6bf822383ffebE (type 4) (param i32 i32)
     (local i32)
     global.get $__stack_pointer
     i32.const 16
@@ -1106,7 +1106,7 @@
     i32.add
     i32.const 1048592
     local.get 1
-    i32.const 1048640
+    i32.const 1048644
     call $_ZN4core9panicking19assert_failed_inner17h47bbfee8758cd513E
     unreachable)
   (func $_ZN4core9panicking19assert_failed_inner17h47bbfee8758cd513E (type 8) (param i32 i32 i32 i32 i32 i32 i32)
@@ -1132,8 +1132,8 @@
     i32.const 2
     i32.store offset=28
     local.get 7
-    i32.const 1049150
-    i32.const 1049148
+    i32.const 1049154
+    i32.const 1049152
     local.get 0
     i32.const 255
     i32.and
@@ -1166,7 +1166,7 @@
       i32.const 4
       i32.store offset=92
       local.get 7
-      i32.const 1049208
+      i32.const 1049212
       i32.store offset=88
       local.get 7
       i32.const 2
@@ -1250,7 +1250,7 @@
     i32.const 4
     i32.store offset=92
     local.get 7
-    i32.const 1049244
+    i32.const 1049248
     i32.store offset=88
     local.get 7
     i32.const 2
@@ -1919,7 +1919,7 @@
                   i32.const 1488
                   i32.add
                   i32.const 1048576
-                  i32.const 1048656
+                  i32.const 1048660
                   call $_ZN4core6result13unwrap_failed17hcf1901b89327a38aE
                   unreachable
                 end
@@ -2169,7 +2169,7 @@
                                             br_if 0 (;@20;)
                                             i32.const 29
                                             local.set 2
-                                            i32.const 1062471
+                                            i32.const 1062475
                                             local.set 3
                                             br 16 (;@4;)
                                           end
@@ -2188,7 +2188,7 @@
                                           i32.const 17
                                           i32.store offset=1256
                                           local.get 0
-                                          i32.const 1062500
+                                          i32.const 1062504
                                           i32.store offset=1252
                                           local.get 0
                                           i32.const 18
@@ -2213,7 +2213,7 @@
                                               br_if 0 (;@21;)
                                               i32.const 14
                                               local.set 2
-                                              i32.const 1062517
+                                              i32.const 1062521
                                               local.set 3
                                               br 17 (;@4;)
                                             end
@@ -2398,7 +2398,7 @@
                                                 i32.add
                                                 local.set 4
                                                 block  ;; label = @23
-                                                  i32.const 1062467
+                                                  i32.const 1062471
                                                   i32.const 4
                                                   local.get 7
                                                   local.get 6
@@ -2666,7 +2666,7 @@
                                               i32.const 1
                                               i32.store offset=1364
                                               local.get 0
-                                              i32.const 1055072
+                                              i32.const 1055076
                                               i32.store offset=1360
                                               local.get 0
                                               local.get 0
@@ -2676,7 +2676,7 @@
                                               local.get 0
                                               i32.const 1360
                                               i32.add
-                                              i32.const 1055080
+                                              i32.const 1055084
                                               call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
                                               unreachable
                                             end
@@ -2723,7 +2723,7 @@
                                           local.get 9
                                           i32.const 2
                                           i32.shl
-                                          i32.const 1054976
+                                          i32.const 1054980
                                           i32.add
                                           i32.load
                                           local.tee 4
@@ -2780,7 +2780,7 @@
                                                               i32.const 1
                                                               i32.store offset=1364
                                                               local.get 0
-                                                              i32.const 1065824
+                                                              i32.const 1065828
                                                               i32.store offset=1360
                                                               local.get 0
                                                               i32.const 4
@@ -2798,7 +2798,7 @@
                                                               local.get 0
                                                               i32.const 1360
                                                               i32.add
-                                                              i32.const 1065832
+                                                              i32.const 1065836
                                                               call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
                                                               unreachable
                                                             end
@@ -2808,7 +2808,7 @@
                                                             local.get 6
                                                             i32.const 8
                                                             i32.const 8
-                                                            i32.const 1065268
+                                                            i32.const 1065272
                                                             call $_ZN4core5slice5index74_$LT$impl$u20$core..ops..index..Index$LT$I$GT$$u20$for$u20$$u5b$T$u5d$$GT$5index17hf3eecae2933c103cE.1970
                                                             local.get 0
                                                             i32.load offset=20
@@ -2820,8 +2820,8 @@
                                                             local.get 0
                                                             i32.const 1136
                                                             i32.add
-                                                            i32.const 1065092
-                                                            i32.const 1065284
+                                                            i32.const 1065096
+                                                            i32.const 1065288
                                                             call $_ZN4core6result13unwrap_failed17hcf1901b89327a38aE
                                                             unreachable
                                                           end
@@ -2831,7 +2831,7 @@
                                                           local.get 6
                                                           i32.const 4
                                                           i32.const 4
-                                                          i32.const 1065236
+                                                          i32.const 1065240
                                                           call $_ZN4core5slice5index74_$LT$impl$u20$core..ops..index..Index$LT$I$GT$$u20$for$u20$$u5b$T$u5d$$GT$5index17hf3eecae2933c103cE.1970
                                                           local.get 0
                                                           i32.load offset=28
@@ -2843,8 +2843,8 @@
                                                           local.get 0
                                                           i32.const 1136
                                                           i32.add
-                                                          i32.const 1065092
-                                                          i32.const 1065252
+                                                          i32.const 1065096
+                                                          i32.const 1065256
                                                           call $_ZN4core6result13unwrap_failed17hcf1901b89327a38aE
                                                           unreachable
                                                         end
@@ -2854,7 +2854,7 @@
                                                         local.get 6
                                                         i32.const 2
                                                         i32.const 2
-                                                        i32.const 1065204
+                                                        i32.const 1065208
                                                         call $_ZN4core5slice5index74_$LT$impl$u20$core..ops..index..Index$LT$I$GT$$u20$for$u20$$u5b$T$u5d$$GT$5index17hf3eecae2933c103cE.1970
                                                         local.get 0
                                                         i32.load offset=36
@@ -2866,8 +2866,8 @@
                                                         local.get 0
                                                         i32.const 1136
                                                         i32.add
-                                                        i32.const 1065092
-                                                        i32.const 1065220
+                                                        i32.const 1065096
+                                                        i32.const 1065224
                                                         call $_ZN4core6result13unwrap_failed17hcf1901b89327a38aE
                                                         unreachable
                                                       end
@@ -3000,7 +3000,7 @@
                                     i32.const 1
                                     i32.store offset=1364
                                     local.get 0
-                                    i32.const 1065084
+                                    i32.const 1065088
                                     i32.store offset=1360
                                     local.get 0
                                     i32.const 1085728
@@ -3008,7 +3008,7 @@
                                     local.get 0
                                     i32.const 1360
                                     i32.add
-                                    i32.const 1065740
+                                    i32.const 1065744
                                     call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
                                     unreachable
                                   end
@@ -3030,7 +3030,7 @@
                                     br_if 0 (;@16;)
                                     i32.const 41
                                     local.set 2
-                                    i32.const 1062847
+                                    i32.const 1062851
                                     local.set 3
                                     br 5 (;@11;)
                                   end
@@ -3119,7 +3119,7 @@
                                                 br_if 1 (;@21;)
                                                 i32.const 62
                                                 local.set 2
-                                                i32.const 1062785
+                                                i32.const 1062789
                                                 local.set 3
                                                 local.get 4
                                                 i32.load
@@ -3160,7 +3160,7 @@
                                                 i32.const 38
                                                 i32.store offset=1256
                                                 local.get 0
-                                                i32.const 1062696
+                                                i32.const 1062700
                                                 i32.store offset=1252
                                                 local.get 0
                                                 i32.const 18
@@ -3418,13 +3418,13 @@
                                 end
                                 i32.const 62
                                 local.set 2
-                                i32.const 1062785
+                                i32.const 1062789
                                 local.set 3
                                 br 3 (;@11;)
                               end
-                              i32.const 1062888
+                              i32.const 1062892
                               i32.const 63
-                              i32.const 1062952
+                              i32.const 1062956
                               call $_ZN4core9panicking5panic17hdbe31037f0d3cf26E
                               unreachable
                             end
@@ -3566,11 +3566,11 @@
                                           local.get 4
                                           call $_ZN77_$LT$alloc..raw_vec..RawVec$LT$T$C$A$GT$$u20$as$u20$core..ops..drop..Drop$GT$4drop17h0b441ea9faa3e0dcE
                                           local.get 12
-                                          call $_ZN4core3ptr53drop_in_place$LT$fluentbase_rwasm..engine..Engine$GT$17ha9add6ab2b8a87c6E
+                                          call $_ZN4core3ptr53drop_in_place$LT$fluentbase_rwasm..engine..Engine$GT$17h05e88b857d104bbeE
                                           local.get 0
                                           i32.const 1496
                                           i32.add
-                                          call $_ZN4core3ptr53drop_in_place$LT$fluentbase_rwasm..engine..Engine$GT$17ha9add6ab2b8a87c6E
+                                          call $_ZN4core3ptr53drop_in_place$LT$fluentbase_rwasm..engine..Engine$GT$17h05e88b857d104bbeE
                                           local.get 0
                                           i32.load offset=1500
                                           local.tee 1
@@ -3632,7 +3632,7 @@
                                                 local.set 2
                                               end
                                               local.get 2
-                                              call $_ZN4core3ptr65drop_in_place$LT$fluentbase_rwasm..module..import..ImportName$GT$17h52cb85ceef24a4adE
+                                              call $_ZN4core3ptr65drop_in_place$LT$fluentbase_rwasm..module..import..ImportName$GT$17hf2a58750ae85d702E
                                               local.get 5
                                               i32.const 1
                                               i32.add
@@ -3717,7 +3717,7 @@
                                               i32.add
                                               local.set 1
                                               local.get 4
-                                              call $_ZN4core3ptr67drop_in_place$LT$fluentbase_rwasm..module..init_expr..ConstExpr$GT$17h6a1f8f9e9f0ba9d6E
+                                              call $_ZN4core3ptr67drop_in_place$LT$fluentbase_rwasm..module..init_expr..ConstExpr$GT$17hb098d792bd668ec9E
                                               local.get 4
                                               i32.const 16
                                               i32.add
@@ -3778,7 +3778,7 @@
                                                   br_if 1 (;@22;)
                                                 end
                                                 local.get 1
-                                                call $_ZN4core3ptr67drop_in_place$LT$fluentbase_rwasm..module..init_expr..ConstExpr$GT$17h6a1f8f9e9f0ba9d6E
+                                                call $_ZN4core3ptr67drop_in_place$LT$fluentbase_rwasm..module..init_expr..ConstExpr$GT$17hb098d792bd668ec9E
                                               end
                                               local.get 1
                                               i32.const 24
@@ -3840,7 +3840,7 @@
                                                 i32.eq
                                                 br_if 0 (;@22;)
                                                 local.get 1
-                                                call $_ZN4core3ptr67drop_in_place$LT$fluentbase_rwasm..module..init_expr..ConstExpr$GT$17h6a1f8f9e9f0ba9d6E
+                                                call $_ZN4core3ptr67drop_in_place$LT$fluentbase_rwasm..module..init_expr..ConstExpr$GT$17hb098d792bd668ec9E
                                               end
                                               local.get 1
                                               i32.const 24
@@ -4008,7 +4008,7 @@
                                                             local.get 0
                                                             i32.load offset=1252
                                                             local.set 1
-                                                            i32.const 1063252
+                                                            i32.const 1063256
                                                             local.set 4
                                                             br 2 (;@26;)
                                                           end
@@ -4121,7 +4121,7 @@
                                                         local.get 0
                                                         i32.load offset=1252
                                                         local.set 1
-                                                        i32.const 1063268
+                                                        i32.const 1063272
                                                         local.set 4
                                                       end
                                                       local.get 0
@@ -4502,13 +4502,13 @@
                             end
                             local.get 1
                             local.get 4
-                            i32.const 1055736
+                            i32.const 1055740
                             call $_ZN4core5slice5index24slice_end_index_len_fail17h7f092bd178dbf782E
                             unreachable
                           end
                           i32.const 51
                           local.set 2
-                          i32.const 1062734
+                          i32.const 1062738
                           local.set 3
                         end
                         local.get 0
@@ -4634,19 +4634,19 @@
                     end
                     local.get 3
                     local.get 2
-                    i32.const 1062532
+                    i32.const 1062536
                     call $_ZN4core5slice5index26slice_start_index_len_fail17h59fa6bdf0dc3c782E
                     unreachable
                   end
-                  i32.const 1062624
+                  i32.const 1062628
                   i32.const 53
-                  i32.const 1062680
+                  i32.const 1062684
                   call $_ZN4core9panicking5panic17hdbe31037f0d3cf26E
                   unreachable
                 end
-                i32.const 1062548
+                i32.const 1062552
                 i32.const 58
-                i32.const 1062608
+                i32.const 1062612
                 call $_ZN4core9panicking5panic17hdbe31037f0d3cf26E
                 unreachable
               end
@@ -4664,7 +4664,7 @@
             local.get 0
             i32.const 1488
             i32.add
-            call $_ZN4core9panicking13assert_failed17h8459b868a4fed739E
+            call $_ZN4core9panicking13assert_failed17hfbd6bf822383ffebE
             unreachable
           end
           i32.const 18
@@ -4815,7 +4815,7 @@
     i32.const 1360
     i32.add
     i32.const 1048576
-    i32.const 1048672
+    i32.const 1048676
     call $_ZN4core6result13unwrap_failed17hcf1901b89327a38aE
     unreachable)
   (func $_ZN5alloc5alloc15exchange_malloc17h4825f40082200299E.355 (type 3) (param i32 i32) (result i32)
@@ -8296,7 +8296,7 @@
                                 i32.const 1
                                 i32.store offset=276
                                 local.get 3
-                                i32.const 1054020
+                                i32.const 1054024
                                 i32.store offset=272
                                 local.get 3
                                 i32.const 1085728
@@ -8304,7 +8304,7 @@
                                 local.get 3
                                 i32.const 272
                                 i32.add
-                                i32.const 1054140
+                                i32.const 1054144
                                 call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
                                 unreachable
                               end
@@ -8330,7 +8330,7 @@
                               i32.lt_u
                               select
                               local.tee 17
-                              i32.const 1065672
+                              i32.const 1065676
                               call $_ZN4core5slice5index74_$LT$impl$u20$core..ops..index..Index$LT$I$GT$$u20$for$u20$$u5b$T$u5d$$GT$5index17hf3eecae2933c103cE.1970
                               local.get 11
                               local.get 16
@@ -8340,7 +8340,7 @@
                               i32.load offset=8
                               local.get 3
                               i32.load offset=12
-                              i32.const 1065688
+                              i32.const 1065692
                               call $_ZN4core5slice29_$LT$impl$u20$$u5b$T$u5d$$GT$15copy_from_slice17h30fa2ba0cd0131edE
                               block  ;; label = @14
                                 local.get 10
@@ -8457,7 +8457,7 @@
                       end
                       local.get 16
                       local.get 10
-                      i32.const 1057492
+                      i32.const 1057496
                       call $_ZN4core5slice5index26slice_start_index_len_fail17h59fa6bdf0dc3c782E
                       unreachable
                     end
@@ -9816,7 +9816,7 @@
                           i32.const 1
                           i32.store offset=276
                           local.get 3
-                          i32.const 1054020
+                          i32.const 1054024
                           i32.store offset=272
                           local.get 3
                           i32.const 1085728
@@ -9824,7 +9824,7 @@
                           local.get 3
                           i32.const 272
                           i32.add
-                          i32.const 1054140
+                          i32.const 1054144
                           call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
                           unreachable
                         end
@@ -9837,7 +9837,7 @@
                         i32.const 1
                         i32.store offset=276
                         local.get 3
-                        i32.const 1054020
+                        i32.const 1054024
                         i32.store offset=272
                         local.get 3
                         i32.const 1085728
@@ -9845,7 +9845,7 @@
                         local.get 3
                         i32.const 272
                         i32.add
-                        i32.const 1054124
+                        i32.const 1054128
                         call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
                         unreachable
                       end
@@ -10726,8 +10726,8 @@
           local.get 3
           i32.const 272
           i32.add
-          i32.const 1064428
-          i32.const 1064536
+          i32.const 1064432
+          i32.const 1064540
           call $_ZN4core6result13unwrap_failed17hcf1901b89327a38aE
           unreachable
         end
@@ -10780,7 +10780,7 @@
     i32.const 2
     i32.store offset=28
     local.get 5
-    i32.const 1049280
+    i32.const 1049284
     i32.store offset=24
     local.get 5
     i32.const 2
@@ -10865,7 +10865,7 @@
       local.get 1
       i32.load offset=4
       i32.const 1085728
-      i32.const 1057444
+      i32.const 1057448
       local.get 1
       i32.const 8
       i32.add
@@ -11545,7 +11545,7 @@
                                                     i32.const 1
                                                     i32.store offset=228
                                                     local.get 3
-                                                    i32.const 1063212
+                                                    i32.const 1063216
                                                     i32.store offset=224
                                                     local.get 3
                                                     local.get 3
@@ -11555,7 +11555,7 @@
                                                     local.get 3
                                                     i32.const 224
                                                     i32.add
-                                                    i32.const 1063220
+                                                    i32.const 1063224
                                                     call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
                                                     unreachable
                                                   end
@@ -11949,7 +11949,7 @@
                                         local.get 5
                                         i32.gt_u
                                         select
-                                        i32.const 1063112
+                                        i32.const 1063116
                                         call $_ZN4core6option15Option$LT$T$GT$6unwrap17he01d13d5080f2ad7E
                                         local.get 2
                                         local.get 5
@@ -12077,7 +12077,7 @@
                                     local.get 5
                                     i32.gt_u
                                     select
-                                    i32.const 1063096
+                                    i32.const 1063100
                                     call $_ZN4core6option15Option$LT$T$GT$6unwrap17he01d13d5080f2ad7E
                                     local.get 4
                                     local.get 5
@@ -12195,7 +12195,7 @@
                               i32.store
                               i32.const 1085860
                               i32.const 43
-                              i32.const 1063236
+                              i32.const 1063240
                               call $_ZN4core9panicking5panic17hdbe31037f0d3cf26E
                               unreachable
                             end
@@ -12364,19 +12364,19 @@
             end
             local.get 4
             local.get 11
-            i32.const 1054172
+            i32.const 1054176
             call $_ZN4core5slice5index24slice_end_index_len_fail17h7f092bd178dbf782E
             unreachable
           end
           local.get 4
           local.get 12
-          i32.const 1054156
+          i32.const 1054160
           call $_ZN4core5slice5index24slice_end_index_len_fail17h7f092bd178dbf782E
           unreachable
         end
         local.get 6
         local.get 4
-        i32.const 1054156
+        i32.const 1054160
         call $_ZN4core5slice5index22slice_index_order_fail17h224e8e33adda6362E
         unreachable
       end
@@ -12399,7 +12399,7 @@
     local.get 0
     i32.store offset=20
     local.get 2
-    i32.const 1049064
+    i32.const 1049068
     i32.store offset=12
     local.get 2
     i32.const 1085728
@@ -13495,7 +13495,7 @@
       i32.const 1
       i32.store offset=20
       local.get 2
-      i32.const 1053300
+      i32.const 1053304
       i32.store offset=16
       local.get 2
       i32.const 9
@@ -13513,7 +13513,7 @@
       local.get 2
       i32.const 16
       i32.add
-      i32.const 1053308
+      i32.const 1053312
       call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
       unreachable
     end
@@ -13553,7 +13553,7 @@
       i32.const 1
       i32.store offset=20
       local.get 2
-      i32.const 1053384
+      i32.const 1053388
       i32.store offset=16
       local.get 2
       i32.const 9
@@ -13571,7 +13571,7 @@
       local.get 2
       i32.const 16
       i32.add
-      i32.const 1053392
+      i32.const 1053396
       call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
       unreachable
     end
@@ -14059,7 +14059,7 @@
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               i32.const 1
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               i32.store offset=20
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               local.get 3
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              i32.const 1053516
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              i32.const 1053520
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               i32.store offset=16
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               local.get 3
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               i32.const 9
@@ -14077,7 +14077,7 @@
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               local.get 3
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               i32.const 16
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               i32.add
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              i32.const 1053524
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              i32.const 1053528
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               unreachable
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             end
@@ -23937,7 +23937,7 @@
     i32.const 2
     i32.store offset=12
     local.get 3
-    i32.const 1049756
+    i32.const 1049760
     i32.store offset=8
     local.get 3
     i32.const 4
@@ -23992,7 +23992,7 @@
     i32.const 2
     i32.store offset=12
     local.get 3
-    i32.const 1049724
+    i32.const 1049728
     i32.store offset=8
     local.get 3
     i32.const 4
@@ -24093,7 +24093,7 @@
     i32.const 1
     i32.store offset=12
     local.get 0
-    i32.const 1054020
+    i32.const 1054024
     i32.store offset=8
     local.get 0
     i32.const 1085728
@@ -24101,7 +24101,7 @@
     local.get 0
     i32.const 8
     i32.add
-    i32.const 1048740
+    i32.const 1048744
     call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
     unreachable)
   (func $_ZN5alloc5alloc18handle_alloc_error8rt_error17hd36f5fadda6c9319E (type 4) (param i32 i32)
@@ -24761,7 +24761,7 @@
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1048688
+    i32.const 1048692
     local.get 1
     call $_ZN4core3fmt5write17hde0916006d41451aE
     local.set 0
@@ -25207,8 +25207,8 @@
     local.get 3
     i32.const 8
     i32.add
-    i32.const 1048864
-    i32.const 1048908
+    i32.const 1048868
+    i32.const 1048912
     call $_ZN4core6result13unwrap_failed17hcf1901b89327a38aE
     unreachable)
   (func $_ZN4core3ops8function6FnOnce9call_once17haeab2dcc5dbeceecE (type 3) (param i32 i32) (result i32)
@@ -25280,7 +25280,7 @@
     i32.const 2
     i32.store offset=12
     local.get 3
-    i32.const 1049132
+    i32.const 1049136
     i32.store offset=8
     local.get 3
     i32.const 4
@@ -25351,7 +25351,7 @@
         local.tee 8
         i32.const 1
         i32.shl
-        i32.const 1049384
+        i32.const 1049388
         i32.add
         i32.load16_u align=1
         i32.store16 align=1
@@ -25367,7 +25367,7 @@
         i32.and
         i32.const 1
         i32.shl
-        i32.const 1049384
+        i32.const 1049388
         i32.add
         i32.load16_u align=1
         i32.store16 align=1
@@ -25416,7 +25416,7 @@
       i32.and
       i32.const 1
       i32.shl
-      i32.const 1049384
+      i32.const 1049388
       i32.add
       i32.load16_u align=1
       i32.store16 align=1
@@ -25438,7 +25438,7 @@
         local.get 6
         i32.const 1
         i32.shl
-        i32.const 1049384
+        i32.const 1049388
         i32.add
         i32.load16_u align=1
         i32.store16 align=1
@@ -26800,7 +26800,7 @@
     i32.const 2
     i32.store offset=12
     local.get 3
-    i32.const 1049808
+    i32.const 1049812
     i32.store offset=8
     local.get 3
     i32.const 4
@@ -26924,7 +26924,7 @@
             br_if 2 (;@2;)
             local.get 1
             i32.const 1
-            i32.const 1049339
+            i32.const 1049343
             i32.const 2
             local.get 2
             local.get 3
@@ -26986,7 +26986,7 @@
           br_if 2 (;@1;)
           local.get 1
           i32.const 1
-          i32.const 1049339
+          i32.const 1049343
           i32.const 2
           local.get 2
           local.get 3
@@ -27008,19 +27008,19 @@
       end
       local.get 0
       i32.const 128
-      i32.const 1049368
+      i32.const 1049372
       call $_ZN4core5slice5index26slice_start_index_len_fail17h59fa6bdf0dc3c782E
       unreachable
     end
     local.get 0
     i32.const 128
-    i32.const 1049368
+    i32.const 1049372
     call $_ZN4core5slice5index26slice_start_index_len_fail17h59fa6bdf0dc3c782E
     unreachable)
   (func $_ZN63_$LT$core..cell..BorrowMutError$u20$as$u20$core..fmt..Debug$GT$3fmt17h5ff608d31843f647E (type 3) (param i32 i32) (result i32)
     local.get 1
     i32.load offset=20
-    i32.const 1048992
+    i32.const 1048996
     i32.const 14
     local.get 1
     i32.const 24
@@ -27084,13 +27084,13 @@
       br_if 0 (;@1;)
       local.get 3
       i32.const 128
-      i32.const 1049368
+      i32.const 1049372
       call $_ZN4core5slice5index26slice_start_index_len_fail17h59fa6bdf0dc3c782E
       unreachable
     end
     local.get 1
     i32.const 1
-    i32.const 1049339
+    i32.const 1049343
     i32.const 2
     local.get 2
     local.get 0
@@ -27240,7 +27240,7 @@
   (func $_ZN53_$LT$core..fmt..Error$u20$as$u20$core..fmt..Debug$GT$3fmt17h484b916f08202a4dE (type 3) (param i32 i32) (result i32)
     local.get 1
     i32.load offset=20
-    i32.const 1052132
+    i32.const 1052136
     i32.const 5
     local.get 1
     i32.const 24
@@ -27276,7 +27276,7 @@
     i32.const 1
     i32.store offset=20
     local.get 3
-    i32.const 1066940
+    i32.const 1066944
     i32.store offset=16
     local.get 3
     i32.const 2
@@ -27310,7 +27310,7 @@
       local.get 1
       i32.load offset=20
       local.tee 4
-      i32.const 1049032
+      i32.const 1049036
       i32.const 12
       local.get 1
       i32.const 24
@@ -27339,7 +27339,7 @@
           i32.const 2
           i32.store offset=60
           local.get 2
-          i32.const 1049048
+          i32.const 1049052
           i32.store offset=56
           local.get 2
           i32.const 11
@@ -27400,7 +27400,7 @@
         i32.const 2
         i32.store offset=60
         local.get 2
-        i32.const 1049048
+        i32.const 1049052
         i32.store offset=56
         local.get 2
         i32.const 12
@@ -27449,7 +27449,7 @@
       i32.const 3
       i32.store offset=36
       local.get 2
-      i32.const 1049008
+      i32.const 1049012
       i32.store offset=32
       local.get 2
       local.get 3
@@ -27560,13 +27560,13 @@
       br_if 0 (;@1;)
       local.get 0
       i32.const 128
-      i32.const 1049368
+      i32.const 1049372
       call $_ZN4core5slice5index26slice_start_index_len_fail17h59fa6bdf0dc3c782E
       unreachable
     end
     local.get 1
     i32.const 1
-    i32.const 1049339
+    i32.const 1049343
     i32.const 2
     local.get 2
     local.get 3
@@ -27839,7 +27839,7 @@
             i32.eqz
             br_if 0 (;@4;)
             local.get 4
-            i32.const 1049320
+            i32.const 1049324
             i32.const 4
             local.get 3
             i32.load offset=12
@@ -27919,8 +27919,8 @@
         local.set 6
         local.get 8
         i32.load offset=20
-        i32.const 1054842
-        i32.const 1049324
+        i32.const 1054846
+        i32.const 1049328
         local.get 7
         i32.const 255
         i32.and
@@ -27952,7 +27952,7 @@
         local.set 6
         local.get 8
         i32.load offset=20
-        i32.const 1049276
+        i32.const 1049280
         i32.const 2
         local.get 8
         i32.load offset=24
@@ -27976,7 +27976,7 @@
         local.set 6
         local.get 8
         i32.load offset=20
-        i32.const 1049327
+        i32.const 1049331
         i32.const 3
         local.get 8
         i32.const 24
@@ -27997,7 +27997,7 @@
       local.get 5
       i32.const 48
       i32.add
-      i32.const 1049296
+      i32.const 1049300
       i32.store
       local.get 5
       local.get 8
@@ -28044,7 +28044,7 @@
       local.get 5
       i32.const 8
       i32.add
-      i32.const 1049276
+      i32.const 1049280
       i32.const 2
       call $_ZN68_$LT$core..fmt..builders..PadAdapter$u20$as$u20$core..fmt..Write$GT$9write_str17h0ca1332271675c3dE
       br_if 0 (;@1;)
@@ -28058,7 +28058,7 @@
       br_if 0 (;@1;)
       local.get 5
       i32.load offset=44
-      i32.const 1049330
+      i32.const 1049334
       i32.const 2
       local.get 5
       i32.load offset=48
@@ -28217,7 +28217,7 @@
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1049584
+    i32.const 1049588
     local.get 1
     call $_ZN4core3fmt5write17hde0916006d41451aE
     local.set 0
@@ -28376,7 +28376,7 @@
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1049584
+    i32.const 1049588
     local.get 1
     call $_ZN4core3fmt5write17hde0916006d41451aE
     local.set 0
@@ -28419,7 +28419,7 @@
         local.get 0
         local.get 1
         i32.load offset=20
-        i32.const 1049333
+        i32.const 1049337
         i32.const 2
         local.get 1
         i32.const 24
@@ -28434,7 +28434,7 @@
       end
       local.get 1
       i32.load offset=20
-      i32.const 1049332
+      i32.const 1049336
       i32.const 1
       local.get 1
       i32.const 24
@@ -28486,8 +28486,8 @@
         local.set 5
         local.get 6
         i32.load offset=20
-        i32.const 1054842
-        i32.const 1049335
+        i32.const 1054846
+        i32.const 1049339
         local.get 4
         select
         i32.const 2
@@ -28515,7 +28515,7 @@
         block  ;; label = @3
           local.get 6
           i32.load offset=20
-          i32.const 1049336
+          i32.const 1049340
           i32.const 2
           local.get 6
           i32.const 24
@@ -28543,7 +28543,7 @@
       local.get 3
       i32.const 48
       i32.add
-      i32.const 1049296
+      i32.const 1049300
       i32.store
       local.get 3
       local.get 6
@@ -28590,7 +28590,7 @@
       br_if 0 (;@1;)
       local.get 3
       i32.load offset=44
-      i32.const 1049330
+      i32.const 1049334
       i32.const 2
       local.get 3
       i32.load offset=48
@@ -28646,7 +28646,7 @@
           local.set 4
           local.get 5
           i32.load offset=20
-          i32.const 1054842
+          i32.const 1054846
           i32.const 2
           local.get 5
           i32.const 24
@@ -28667,7 +28667,7 @@
           local.set 4
           local.get 5
           i32.load offset=20
-          i32.const 1066812
+          i32.const 1066816
           i32.const 1
           local.get 5
           i32.const 24
@@ -28688,7 +28688,7 @@
         local.get 3
         i32.const 48
         i32.add
-        i32.const 1049296
+        i32.const 1049300
         i32.store
         local.get 3
         local.get 5
@@ -28734,7 +28734,7 @@
         br_if 1 (;@1;)
         local.get 3
         i32.load offset=44
-        i32.const 1049330
+        i32.const 1049334
         i32.const 2
         local.get 3
         i32.load offset=48
@@ -28771,7 +28771,7 @@
       br_if 0 (;@1;)
       local.get 0
       i32.load offset=20
-      i32.const 1057592
+      i32.const 1057596
       i32.const 1
       local.get 0
       i32.const 24
@@ -28855,7 +28855,7 @@
         br_if 0 (;@2;)
         local.get 0
         i32.load offset=20
-        i32.const 1049333
+        i32.const 1049337
         i32.const 2
         local.get 0
         i32.const 24
@@ -28868,7 +28868,7 @@
       end
       local.get 0
       i32.load offset=20
-      i32.const 1049332
+      i32.const 1049336
       i32.const 1
       local.get 0
       i32.const 24
@@ -28956,7 +28956,7 @@
         br_if 0 (;@2;)
         local.get 0
         i32.load offset=20
-        i32.const 1049333
+        i32.const 1049337
         i32.const 2
         local.get 0
         i32.const 24
@@ -28969,7 +28969,7 @@
       end
       local.get 0
       i32.load offset=20
-      i32.const 1049332
+      i32.const 1049336
       i32.const 1
       local.get 0
       i32.const 24
@@ -29062,7 +29062,7 @@
         br_if 0 (;@2;)
         local.get 0
         i32.load offset=20
-        i32.const 1049333
+        i32.const 1049337
         i32.const 2
         local.get 0
         i32.const 24
@@ -29075,7 +29075,7 @@
       end
       local.get 0
       i32.load offset=20
-      i32.const 1049332
+      i32.const 1049336
       i32.const 1
       local.get 0
       i32.const 24
@@ -29173,7 +29173,7 @@
         br_if 0 (;@2;)
         local.get 0
         i32.load offset=20
-        i32.const 1049333
+        i32.const 1049337
         i32.const 2
         local.get 0
         i32.const 24
@@ -29186,7 +29186,7 @@
       end
       local.get 0
       i32.load offset=20
-      i32.const 1049332
+      i32.const 1049336
       i32.const 1
       local.get 0
       i32.const 24
@@ -29280,7 +29280,7 @@
         local.set 0
         local.get 2
         i32.load offset=20
-        i32.const 1049338
+        i32.const 1049342
         i32.const 1
         local.get 2
         i32.const 24
@@ -29314,13 +29314,13 @@
       i32.and
       br_if 0 (;@1;)
       local.get 1
-      i32.const 1049624
+      i32.const 1049628
       i32.const 5
       call $_ZN4core3fmt9Formatter3pad17h73e56dcb47d5196cE
       return
     end
     local.get 1
-    i32.const 1049629
+    i32.const 1049633
     i32.const 4
     call $_ZN4core3fmt9Formatter3pad17h73e56dcb47d5196cE)
   (func $_ZN40_$LT$str$u20$as$u20$core..fmt..Debug$GT$3fmt17hf13d19bd328586d7E (type 7) (param i32 i32 i32 i32) (result i32)
@@ -29718,7 +29718,7 @@
               end
               local.get 12
               i32.const 10
-              i32.const 1052048
+              i32.const 1052052
               call $_ZN4core9panicking18panic_bounds_check17h365341762aad271aE
               unreachable
             end
@@ -29726,7 +29726,7 @@
             local.get 1
             local.get 7
             local.get 10
-            i32.const 1049652
+            i32.const 1049656
             call $_ZN4core3str16slice_error_fail17h21fec6d1fdbcd7baE
             unreachable
           end
@@ -29794,7 +29794,7 @@
     local.get 1
     local.get 7
     local.get 1
-    i32.const 1049636
+    i32.const 1049640
     call $_ZN4core3str16slice_error_fail17h21fec6d1fdbcd7baE
     unreachable)
   (func $_ZN4core4char7methods22_$LT$impl$u20$char$GT$16escape_debug_ext17h1edcf6304a66689eE (type 6) (param i32 i32 i32)
@@ -29947,7 +29947,7 @@
                                 local.tee 5
                                 i32.const 2
                                 i32.shl
-                                i32.const 1052140
+                                i32.const 1052144
                                 i32.add
                                 i32.load
                                 i32.const 11
@@ -30007,7 +30007,7 @@
                                 i32.const 2
                                 i32.shl
                                 local.tee 4
-                                i32.const 1052140
+                                i32.const 1052144
                                 i32.add
                                 i32.load
                                 i32.const 21
@@ -30025,12 +30025,12 @@
                               end
                               i32.const 33
                               i32.const 33
-                              i32.const 1051952
+                              i32.const 1051956
                               call $_ZN4core9panicking18panic_bounds_check17h365341762aad271aE
                               unreachable
                             end
                             local.get 4
-                            i32.const 1052144
+                            i32.const 1052148
                             i32.add
                             i32.load
                             i32.const 21
@@ -30047,7 +30047,7 @@
                           local.get 2
                           i32.const 2
                           i32.shl
-                          i32.const 1052140
+                          i32.const 1052144
                           i32.add
                           i32.load
                           i32.const 2097151
@@ -30090,7 +30090,7 @@
                           br_if 7 (;@4;)
                           local.get 2
                           local.get 6
-                          i32.const 1052272
+                          i32.const 1052276
                           i32.add
                           i32.load8_u
                           i32.add
@@ -30203,7 +30203,7 @@
                   local.get 1
                   i32.const 15
                   i32.and
-                  i32.const 1051984
+                  i32.const 1051988
                   i32.add
                   i32.load8_u
                   i32.store8 offset=14
@@ -30213,7 +30213,7 @@
                   i32.shr_u
                   i32.const 15
                   i32.and
-                  i32.const 1051984
+                  i32.const 1051988
                   i32.add
                   i32.load8_u
                   i32.store8 offset=13
@@ -30223,7 +30223,7 @@
                   i32.shr_u
                   i32.const 15
                   i32.and
-                  i32.const 1051984
+                  i32.const 1051988
                   i32.add
                   i32.load8_u
                   i32.store8 offset=12
@@ -30233,7 +30233,7 @@
                   i32.shr_u
                   i32.const 15
                   i32.and
-                  i32.const 1051984
+                  i32.const 1051988
                   i32.add
                   i32.load8_u
                   i32.store8 offset=11
@@ -30243,7 +30243,7 @@
                   i32.shr_u
                   i32.const 15
                   i32.and
-                  i32.const 1051984
+                  i32.const 1051988
                   i32.add
                   i32.load8_u
                   i32.store8 offset=10
@@ -30253,7 +30253,7 @@
                   i32.shr_u
                   i32.const 15
                   i32.and
-                  i32.const 1051984
+                  i32.const 1051988
                   i32.add
                   i32.load8_u
                   i32.store8 offset=9
@@ -30276,13 +30276,13 @@
                   i32.add
                   local.tee 6
                   i32.const 0
-                  i32.load16_u offset=1052044 align=1
+                  i32.load16_u offset=1052048 align=1
                   i32.store16 align=1
                   local.get 6
                   i32.const 2
                   i32.add
                   i32.const 0
-                  i32.load8_u offset=1052046
+                  i32.load8_u offset=1052050
                   i32.store8
                   local.get 0
                   local.get 3
@@ -30307,22 +30307,22 @@
                   br 6 (;@1;)
                 end
                 local.get 1
-                i32.const 1050508
+                i32.const 1050512
                 i32.const 44
-                i32.const 1050596
+                i32.const 1050600
                 i32.const 196
-                i32.const 1050792
+                i32.const 1050796
                 i32.const 450
                 call $_ZN4core7unicode9printable5check17h34370718074acce1E
                 br_if 1 (;@5;)
                 br 4 (;@2;)
               end
               local.get 1
-              i32.const 1051242
+              i32.const 1051246
               i32.const 40
-              i32.const 1051322
+              i32.const 1051326
               i32.const 287
-              i32.const 1051609
+              i32.const 1051613
               i32.const 303
               call $_ZN4core7unicode9printable5check17h34370718074acce1E
               i32.eqz
@@ -30338,13 +30338,13 @@
           end
           local.get 4
           i32.const 727
-          i32.const 1051968
+          i32.const 1051972
           call $_ZN4core9panicking18panic_bounds_check17h365341762aad271aE
           unreachable
         end
         local.get 2
         i32.const 10
-        i32.const 1052028
+        i32.const 1052032
         call $_ZN4core5slice5index26slice_start_index_len_fail17h59fa6bdf0dc3c782E
         unreachable
       end
@@ -30365,7 +30365,7 @@
       local.get 1
       i32.const 15
       i32.and
-      i32.const 1051984
+      i32.const 1051988
       i32.add
       i32.load8_u
       i32.store8 offset=14
@@ -30375,7 +30375,7 @@
       i32.shr_u
       i32.const 15
       i32.and
-      i32.const 1051984
+      i32.const 1051988
       i32.add
       i32.load8_u
       i32.store8 offset=13
@@ -30385,7 +30385,7 @@
       i32.shr_u
       i32.const 15
       i32.and
-      i32.const 1051984
+      i32.const 1051988
       i32.add
       i32.load8_u
       i32.store8 offset=12
@@ -30395,7 +30395,7 @@
       i32.shr_u
       i32.const 15
       i32.and
-      i32.const 1051984
+      i32.const 1051988
       i32.add
       i32.load8_u
       i32.store8 offset=11
@@ -30405,7 +30405,7 @@
       i32.shr_u
       i32.const 15
       i32.and
-      i32.const 1051984
+      i32.const 1051988
       i32.add
       i32.load8_u
       i32.store8 offset=10
@@ -30415,7 +30415,7 @@
       i32.shr_u
       i32.const 15
       i32.and
-      i32.const 1051984
+      i32.const 1051988
       i32.add
       i32.load8_u
       i32.store8 offset=9
@@ -30439,13 +30439,13 @@
         i32.add
         local.tee 6
         i32.const 0
-        i32.load16_u offset=1052044 align=1
+        i32.load16_u offset=1052048 align=1
         i32.store16 align=1
         local.get 6
         i32.const 2
         i32.add
         i32.const 0
-        i32.load8_u offset=1052046
+        i32.load8_u offset=1052050
         i32.store8
         local.get 0
         local.get 3
@@ -30471,7 +30471,7 @@
       end
       local.get 2
       i32.const 10
-      i32.const 1052028
+      i32.const 1052032
       call $_ZN4core5slice5index26slice_start_index_len_fail17h59fa6bdf0dc3c782E
       unreachable
     end
@@ -30592,13 +30592,13 @@
           end
           local.get 9
           local.get 12
-          i32.const 1050492
+          i32.const 1050496
           call $_ZN4core5slice5index22slice_index_order_fail17h224e8e33adda6362E
           unreachable
         end
         local.get 12
         local.get 4
-        i32.const 1050492
+        i32.const 1050496
         call $_ZN4core5slice5index24slice_end_index_len_fail17h7f092bd178dbf782E
         unreachable
       end
@@ -30653,7 +30653,7 @@
           end
           i32.const 1085860
           i32.const 43
-          i32.const 1050476
+          i32.const 1050480
           call $_ZN4core9panicking5panic17hdbe31037f0d3cf26E
           unreachable
         end
@@ -30735,7 +30735,7 @@
           i32.store offset=16
           i32.const 5
           local.set 6
-          i32.const 1050168
+          i32.const 1050172
           local.set 7
           br 2 (;@1;)
         end
@@ -30996,7 +30996,7 @@
             i32.const 3
             i32.store offset=52
             local.get 5
-            i32.const 1050368
+            i32.const 1050372
             i32.store offset=48
             local.get 5
             i32.const 4
@@ -31030,7 +31030,7 @@
           end
           local.get 3
           local.get 6
-          i32.const 1050420
+          i32.const 1050424
           call $_ZN4core5slice5index22slice_index_order_fail17h224e8e33adda6362E
           unreachable
         end
@@ -31062,7 +31062,7 @@
         i32.const 4
         i32.store offset=52
         local.get 5
-        i32.const 1050312
+        i32.const 1050316
         i32.store offset=48
         local.get 5
         i32.const 4
@@ -31256,7 +31256,7 @@
       i32.const 5
       i32.store offset=52
       local.get 5
-      i32.const 1050236
+      i32.const 1050240
       i32.store offset=48
       local.get 5
       i32.const 4
@@ -31328,7 +31328,7 @@
       i32.const 1
       i32.store offset=12
       local.get 2
-      i32.const 1048984
+      i32.const 1048988
       i32.store offset=8
       local.get 2
       i32.const 1085728
@@ -31514,7 +31514,7 @@
     end
     local.get 0
     i32.const 10
-    i32.const 1052048
+    i32.const 1052052
     call $_ZN4core9panicking18panic_bounds_check17h365341762aad271aE
     unreachable)
   (func $_ZN4core5slice29_$LT$impl$u20$$u5b$T$u5d$$GT$15copy_from_slice17len_mismatch_fail17h010968b2d3da0571E (type 6) (param i32 i32 i32)
@@ -31548,7 +31548,7 @@
     i32.const 3
     i32.store offset=12
     local.get 3
-    i32.const 1049888
+    i32.const 1049892
     i32.store offset=8
     local.get 3
     i32.const 4
@@ -31628,13 +31628,13 @@
       br_if 0 (;@1;)
       local.get 3
       i32.const 128
-      i32.const 1049368
+      i32.const 1049372
       call $_ZN4core5slice5index26slice_start_index_len_fail17h59fa6bdf0dc3c782E
       unreachable
     end
     local.get 1
     i32.const 1
-    i32.const 1049339
+    i32.const 1049343
     i32.const 2
     local.get 2
     local.get 0
@@ -31664,7 +31664,7 @@
     local.get 2
     local.get 1
     i32.load offset=20
-    i32.const 1052064
+    i32.const 1052068
     i32.const 15
     local.get 1
     i32.const 24
@@ -31688,7 +31688,7 @@
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1052080
+    i32.const 1052084
     call $_ZN4core3fmt8builders10DebugTuple5field17h26617d3139fed92cE
     local.set 1
     local.get 2
@@ -31737,7 +31737,7 @@
         local.set 1
         local.get 0
         i32.load offset=20
-        i32.const 1049338
+        i32.const 1049342
         i32.const 1
         local.get 0
         i32.const 24
@@ -31766,7 +31766,7 @@
     local.get 1)
   (func $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h66a98f6b1b88a1b2E (type 3) (param i32 i32) (result i32)
     local.get 1
-    i32.const 1049668
+    i32.const 1049672
     i32.const 2
     call $_ZN4core3fmt9Formatter3pad17h73e56dcb47d5196cE)
   (func $_ZN67_$LT$core..array..TryFromSliceError$u20$as$u20$core..fmt..Debug$GT$3fmt17hd401be752eec5d67E (type 3) (param i32 i32) (result i32)
@@ -31782,7 +31782,7 @@
     local.get 2
     local.get 1
     i32.load offset=20
-    i32.const 1052096
+    i32.const 1052100
     i32.const 17
     local.get 1
     i32.const 24
@@ -31806,7 +31806,7 @@
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1052080
+    i32.const 1052084
     call $_ZN4core3fmt8builders10DebugTuple5field17h26617d3139fed92cE
     local.set 1
     local.get 2
@@ -31855,7 +31855,7 @@
         local.set 1
         local.get 0
         i32.load offset=20
-        i32.const 1049338
+        i32.const 1049342
         i32.const 1
         local.get 0
         i32.const 24
@@ -31935,13 +31935,13 @@
       br_if 0 (;@1;)
       local.get 0
       i32.const 128
-      i32.const 1049368
+      i32.const 1049372
       call $_ZN4core5slice5index26slice_start_index_len_fail17h59fa6bdf0dc3c782E
       unreachable
     end
     local.get 1
     i32.const 1
-    i32.const 1049339
+    i32.const 1049343
     i32.const 2
     local.get 2
     local.get 3
@@ -32012,13 +32012,13 @@
       br_if 0 (;@1;)
       local.get 4
       i32.const 128
-      i32.const 1049368
+      i32.const 1049372
       call $_ZN4core5slice5index26slice_start_index_len_fail17h59fa6bdf0dc3c782E
       unreachable
     end
     local.get 1
     i32.const 1
-    i32.const 1049339
+    i32.const 1049343
     i32.const 2
     local.get 2
     local.get 3
@@ -32089,13 +32089,13 @@
       br_if 0 (;@1;)
       local.get 4
       i32.const 128
-      i32.const 1049368
+      i32.const 1049372
       call $_ZN4core5slice5index26slice_start_index_len_fail17h59fa6bdf0dc3c782E
       unreachable
     end
     local.get 1
     i32.const 1
-    i32.const 1049339
+    i32.const 1049343
     i32.const 2
     local.get 2
     local.get 3
@@ -32143,7 +32143,7 @@
     i32.const 3
     i32.store offset=4
     local.get 2
-    i32.const 1048932
+    i32.const 1048936
     i32.store
     local.get 2
     i32.const 16
@@ -32186,7 +32186,7 @@
   (func $_ZN69_$LT$core..alloc..layout..LayoutError$u20$as$u20$core..fmt..Debug$GT$3fmt17h91f8a91f50c06451E (type 3) (param i32 i32) (result i32)
     local.get 1
     i32.load offset=20
-    i32.const 1053028
+    i32.const 1053032
     i32.const 11
     local.get 1
     i32.const 24
@@ -33168,7 +33168,7 @@
           i32.const 8
           i32.add
           local.get 5
-          i32.const 1062084
+          i32.const 1062088
           call $_ZN106_$LT$core..ops..range..Range$LT$usize$GT$$u20$as$u20$core..slice..index..SliceIndex$LT$$u5b$T$u5d$$GT$$GT$5index17he5a3449f8e2f8a43E
           local.get 2
           i32.load offset=12
@@ -33182,7 +33182,7 @@
           i32.const 8
           i32.add
           local.get 6
-          i32.const 1062100
+          i32.const 1062104
           call $_ZN106_$LT$core..ops..range..Range$LT$usize$GT$$u20$as$u20$core..slice..index..SliceIndex$LT$$u5b$T$u5d$$GT$$GT$5index17he5a3449f8e2f8a43E
           i32.const 0
           local.set 1
@@ -33254,13 +33254,13 @@
       end
       local.get 8
       local.get 8
-      i32.const 1062116
+      i32.const 1062120
       call $_ZN4core9panicking18panic_bounds_check17h365341762aad271aE
       unreachable
     end
     local.get 10
     local.get 10
-    i32.const 1062132
+    i32.const 1062136
     call $_ZN4core9panicking18panic_bounds_check17h365341762aad271aE
     unreachable)
   (func $_ZN106_$LT$core..ops..range..Range$LT$usize$GT$$u20$as$u20$core..slice..index..SliceIndex$LT$$u5b$T$u5d$$GT$$GT$5index17he5a3449f8e2f8a43E (type 10) (param i32 i32 i32 i32 i32)
@@ -34477,12 +34477,12 @@
     i32.load
     i32.store offset=12
     local.get 1
-    i32.const 1057660
+    i32.const 1057664
     i32.const 7
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1053932
+    i32.const 1053936
     call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
     local.set 0
     local.get 2
@@ -34509,7 +34509,7 @@
           end
           local.get 1
           i32.load offset=20
-          i32.const 1053964
+          i32.const 1053968
           i32.const 18
           local.get 1
           i32.const 24
@@ -34526,12 +34526,12 @@
         i32.add
         i32.store offset=8
         local.get 1
-        i32.const 1053982
+        i32.const 1053986
         i32.const 8
         local.get 2
         i32.const 8
         i32.add
-        i32.const 1053916
+        i32.const 1053920
         call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
         local.set 1
         br 1 (;@1;)
@@ -34542,12 +34542,12 @@
       i32.add
       i32.store offset=12
       local.get 1
-      i32.const 1053990
+      i32.const 1053994
       i32.const 13
       local.get 2
       i32.const 12
       i32.add
-      i32.const 1054004
+      i32.const 1054008
       call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
       local.set 1
     end
@@ -34782,7 +34782,7 @@
                                                                                                                                                                                                                                                                                                                                                                                                                 local.get 2
                                                                                                                                                                                                                                                                                                                                                                                                                 i32.const 12
                                                                                                                                                                                                                                                                                                                                                                                                                 i32.add
-                                                                                                                                                                                                                                                                                                                                                                                                                i32.const 1053540
+                                                                                                                                                                                                                                                                                                                                                                                                                i32.const 1053544
                                                                                                                                                                                                                                                                                                                                                                                                                 call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                                                                                                                 local.set 1
                                                                                                                                                                                                                                                                                                                                                                                                                 br 197 (;@1;)
@@ -34798,7 +34798,7 @@
                                                                                                                                                                                                                                                                                                                                                                                                               local.get 2
                                                                                                                                                                                                                                                                                                                                                                                                               i32.const 12
                                                                                                                                                                                                                                                                                                                                                                                                               i32.add
-                                                                                                                                                                                                                                                                                                                                                                                                              i32.const 1053540
+                                                                                                                                                                                                                                                                                                                                                                                                              i32.const 1053544
                                                                                                                                                                                                                                                                                                                                                                                                               call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                                                                                                               local.set 1
                                                                                                                                                                                                                                                                                                                                                                                                               br 196 (;@1;)
@@ -34814,7 +34814,7 @@
                                                                                                                                                                                                                                                                                                                                                                                                             local.get 2
                                                                                                                                                                                                                                                                                                                                                                                                             i32.const 12
                                                                                                                                                                                                                                                                                                                                                                                                             i32.add
-                                                                                                                                                                                                                                                                                                                                                                                                            i32.const 1053540
+                                                                                                                                                                                                                                                                                                                                                                                                            i32.const 1053544
                                                                                                                                                                                                                                                                                                                                                                                                             call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                                                                                                             local.set 1
                                                                                                                                                                                                                                                                                                                                                                                                             br 195 (;@1;)
@@ -34830,7 +34830,7 @@
                                                                                                                                                                                                                                                                                                                                                                                                           local.get 2
                                                                                                                                                                                                                                                                                                                                                                                                           i32.const 12
                                                                                                                                                                                                                                                                                                                                                                                                           i32.add
-                                                                                                                                                                                                                                                                                                                                                                                                          i32.const 1053556
+                                                                                                                                                                                                                                                                                                                                                                                                          i32.const 1053560
                                                                                                                                                                                                                                                                                                                                                                                                           call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                                                                                                           local.set 1
                                                                                                                                                                                                                                                                                                                                                                                                           br 194 (;@1;)
@@ -34841,12 +34841,12 @@
                                                                                                                                                                                                                                                                                                                                                                                                         i32.add
                                                                                                                                                                                                                                                                                                                                                                                                         i32.store offset=12
                                                                                                                                                                                                                                                                                                                                                                                                         local.get 1
-                                                                                                                                                                                                                                                                                                                                                                                                        i32.const 1053572
+                                                                                                                                                                                                                                                                                                                                                                                                        i32.const 1053576
                                                                                                                                                                                                                                                                                                                                                                                                         i32.const 7
                                                                                                                                                                                                                                                                                                                                                                                                         local.get 2
                                                                                                                                                                                                                                                                                                                                                                                                         i32.const 12
                                                                                                                                                                                                                                                                                                                                                                                                         i32.add
-                                                                                                                                                                                                                                                                                                                                                                                                        i32.const 1053556
+                                                                                                                                                                                                                                                                                                                                                                                                        i32.const 1053560
                                                                                                                                                                                                                                                                                                                                                                                                         call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                                                                                                         local.set 1
                                                                                                                                                                                                                                                                                                                                                                                                         br 193 (;@1;)
@@ -34857,12 +34857,12 @@
                                                                                                                                                                                                                                                                                                                                                                                                       i32.add
                                                                                                                                                                                                                                                                                                                                                                                                       i32.store offset=12
                                                                                                                                                                                                                                                                                                                                                                                                       local.get 1
-                                                                                                                                                                                                                                                                                                                                                                                                      i32.const 1053579
+                                                                                                                                                                                                                                                                                                                                                                                                      i32.const 1053583
                                                                                                                                                                                                                                                                                                                                                                                                       i32.const 7
                                                                                                                                                                                                                                                                                                                                                                                                       local.get 2
                                                                                                                                                                                                                                                                                                                                                                                                       i32.const 12
                                                                                                                                                                                                                                                                                                                                                                                                       i32.add
-                                                                                                                                                                                                                                                                                                                                                                                                      i32.const 1053556
+                                                                                                                                                                                                                                                                                                                                                                                                      i32.const 1053560
                                                                                                                                                                                                                                                                                                                                                                                                       call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                                                                                                       local.set 1
                                                                                                                                                                                                                                                                                                                                                                                                       br 192 (;@1;)
@@ -34873,12 +34873,12 @@
                                                                                                                                                                                                                                                                                                                                                                                                     i32.add
                                                                                                                                                                                                                                                                                                                                                                                                     i32.store offset=12
                                                                                                                                                                                                                                                                                                                                                                                                     local.get 1
-                                                                                                                                                                                                                                                                                                                                                                                                    i32.const 1053586
+                                                                                                                                                                                                                                                                                                                                                                                                    i32.const 1053590
                                                                                                                                                                                                                                                                                                                                                                                                     i32.const 8
                                                                                                                                                                                                                                                                                                                                                                                                     local.get 2
                                                                                                                                                                                                                                                                                                                                                                                                     i32.const 12
                                                                                                                                                                                                                                                                                                                                                                                                     i32.add
-                                                                                                                                                                                                                                                                                                                                                                                                    i32.const 1053556
+                                                                                                                                                                                                                                                                                                                                                                                                    i32.const 1053560
                                                                                                                                                                                                                                                                                                                                                                                                     call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                                                                                                     local.set 1
                                                                                                                                                                                                                                                                                                                                                                                                     br 191 (;@1;)
@@ -34889,12 +34889,12 @@
                                                                                                                                                                                                                                                                                                                                                                                                   i32.add
                                                                                                                                                                                                                                                                                                                                                                                                   i32.store offset=12
                                                                                                                                                                                                                                                                                                                                                                                                   local.get 1
-                                                                                                                                                                                                                                                                                                                                                                                                  i32.const 1053594
+                                                                                                                                                                                                                                                                                                                                                                                                  i32.const 1053598
                                                                                                                                                                                                                                                                                                                                                                                                   i32.const 13
                                                                                                                                                                                                                                                                                                                                                                                                   local.get 2
                                                                                                                                                                                                                                                                                                                                                                                                   i32.const 12
                                                                                                                                                                                                                                                                                                                                                                                                   i32.add
-                                                                                                                                                                                                                                                                                                                                                                                                  i32.const 1053556
+                                                                                                                                                                                                                                                                                                                                                                                                  i32.const 1053560
                                                                                                                                                                                                                                                                                                                                                                                                   call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                                                                                                   local.set 1
                                                                                                                                                                                                                                                                                                                                                                                                   br 190 (;@1;)
@@ -34910,7 +34910,7 @@
                                                                                                                                                                                                                                                                                                                                                                                                 local.get 2
                                                                                                                                                                                                                                                                                                                                                                                                 i32.const 12
                                                                                                                                                                                                                                                                                                                                                                                                 i32.add
-                                                                                                                                                                                                                                                                                                                                                                                                i32.const 1053608
+                                                                                                                                                                                                                                                                                                                                                                                                i32.const 1053612
                                                                                                                                                                                                                                                                                                                                                                                                 call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                                                                                                 local.set 1
                                                                                                                                                                                                                                                                                                                                                                                                 br 189 (;@1;)
@@ -34934,12 +34934,12 @@
                                                                                                                                                                                                                                                                                                                                                                                             i32.add
                                                                                                                                                                                                                                                                                                                                                                                             i32.store offset=12
                                                                                                                                                                                                                                                                                                                                                                                             local.get 1
-                                                                                                                                                                                                                                                                                                                                                                                            i32.const 1053624
+                                                                                                                                                                                                                                                                                                                                                                                            i32.const 1053628
                                                                                                                                                                                                                                                                                                                                                                                             i32.const 11
                                                                                                                                                                                                                                                                                                                                                                                             local.get 2
                                                                                                                                                                                                                                                                                                                                                                                             i32.const 12
                                                                                                                                                                                                                                                                                                                                                                                             i32.add
-                                                                                                                                                                                                                                                                                                                                                                                            i32.const 1053636
+                                                                                                                                                                                                                                                                                                                                                                                            i32.const 1053640
                                                                                                                                                                                                                                                                                                                                                                                             call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                                                                                             local.set 1
                                                                                                                                                                                                                                                                                                                                                                                             br 187 (;@1;)
@@ -34955,7 +34955,7 @@
                                                                                                                                                                                                                                                                                                                                                                                           local.get 2
                                                                                                                                                                                                                                                                                                                                                                                           i32.const 12
                                                                                                                                                                                                                                                                                                                                                                                           i32.add
-                                                                                                                                                                                                                                                                                                                                                                                          i32.const 1053652
+                                                                                                                                                                                                                                                                                                                                                                                          i32.const 1053656
                                                                                                                                                                                                                                                                                                                                                                                           call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                                                                                           local.set 1
                                                                                                                                                                                                                                                                                                                                                                                           br 186 (;@1;)
@@ -34966,12 +34966,12 @@
                                                                                                                                                                                                                                                                                                                                                                                         i32.add
                                                                                                                                                                                                                                                                                                                                                                                         i32.store offset=12
                                                                                                                                                                                                                                                                                                                                                                                         local.get 1
-                                                                                                                                                                                                                                                                                                                                                                                        i32.const 1053668
+                                                                                                                                                                                                                                                                                                                                                                                        i32.const 1053672
                                                                                                                                                                                                                                                                                                                                                                                         i32.const 11
                                                                                                                                                                                                                                                                                                                                                                                         local.get 2
                                                                                                                                                                                                                                                                                                                                                                                         i32.const 12
                                                                                                                                                                                                                                                                                                                                                                                         i32.add
-                                                                                                                                                                                                                                                                                                                                                                                        i32.const 1053652
+                                                                                                                                                                                                                                                                                                                                                                                        i32.const 1053656
                                                                                                                                                                                                                                                                                                                                                                                         call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                                                                                         local.set 1
                                                                                                                                                                                                                                                                                                                                                                                         br 185 (;@1;)
@@ -34982,12 +34982,12 @@
                                                                                                                                                                                                                                                                                                                                                                                       i32.add
                                                                                                                                                                                                                                                                                                                                                                                       i32.store offset=12
                                                                                                                                                                                                                                                                                                                                                                                       local.get 1
-                                                                                                                                                                                                                                                                                                                                                                                      i32.const 1053679
+                                                                                                                                                                                                                                                                                                                                                                                      i32.const 1053683
                                                                                                                                                                                                                                                                                                                                                                                       i32.const 18
                                                                                                                                                                                                                                                                                                                                                                                       local.get 2
                                                                                                                                                                                                                                                                                                                                                                                       i32.const 12
                                                                                                                                                                                                                                                                                                                                                                                       i32.add
-                                                                                                                                                                                                                                                                                                                                                                                      i32.const 1053700
+                                                                                                                                                                                                                                                                                                                                                                                      i32.const 1053704
                                                                                                                                                                                                                                                                                                                                                                                       call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                                                                                       local.set 1
                                                                                                                                                                                                                                                                                                                                                                                       br 184 (;@1;)
@@ -35003,7 +35003,7 @@
                                                                                                                                                                                                                                                                                                                                                                                     local.get 2
                                                                                                                                                                                                                                                                                                                                                                                     i32.const 12
                                                                                                                                                                                                                                                                                                                                                                                     i32.add
-                                                                                                                                                                                                                                                                                                                                                                                    i32.const 1053716
+                                                                                                                                                                                                                                                                                                                                                                                    i32.const 1053720
                                                                                                                                                                                                                                                                                                                                                                                     call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                                                                                     local.set 1
                                                                                                                                                                                                                                                                                                                                                                                     br 183 (;@1;)
@@ -35019,7 +35019,7 @@
                                                                                                                                                                                                                                                                                                                                                                                   local.get 2
                                                                                                                                                                                                                                                                                                                                                                                   i32.const 12
                                                                                                                                                                                                                                                                                                                                                                                   i32.add
-                                                                                                                                                                                                                                                                                                                                                                                  i32.const 1053732
+                                                                                                                                                                                                                                                                                                                                                                                  i32.const 1053736
                                                                                                                                                                                                                                                                                                                                                                                   call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                                                                                   local.set 1
                                                                                                                                                                                                                                                                                                                                                                                   br 182 (;@1;)
@@ -35030,12 +35030,12 @@
                                                                                                                                                                                                                                                                                                                                                                                 i32.add
                                                                                                                                                                                                                                                                                                                                                                                 i32.store offset=12
                                                                                                                                                                                                                                                                                                                                                                                 local.get 1
-                                                                                                                                                                                                                                                                                                                                                                                i32.const 1053748
+                                                                                                                                                                                                                                                                                                                                                                                i32.const 1053752
                                                                                                                                                                                                                                                                                                                                                                                 i32.const 24
                                                                                                                                                                                                                                                                                                                                                                                 local.get 2
                                                                                                                                                                                                                                                                                                                                                                                 i32.const 12
                                                                                                                                                                                                                                                                                                                                                                                 i32.add
-                                                                                                                                                                                                                                                                                                                                                                                i32.const 1053772
+                                                                                                                                                                                                                                                                                                                                                                                i32.const 1053776
                                                                                                                                                                                                                                                                                                                                                                                 call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                                                                                 local.set 1
                                                                                                                                                                                                                                                                                                                                                                                 br 181 (;@1;)
@@ -35046,12 +35046,12 @@
                                                                                                                                                                                                                                                                                                                                                                               i32.add
                                                                                                                                                                                                                                                                                                                                                                               i32.store offset=12
                                                                                                                                                                                                                                                                                                                                                                               local.get 1
-                                                                                                                                                                                                                                                                                                                                                                              i32.const 1053788
+                                                                                                                                                                                                                                                                                                                                                                              i32.const 1053792
                                                                                                                                                                                                                                                                                                                                                                               i32.const 12
                                                                                                                                                                                                                                                                                                                                                                               local.get 2
                                                                                                                                                                                                                                                                                                                                                                               i32.const 12
                                                                                                                                                                                                                                                                                                                                                                               i32.add
-                                                                                                                                                                                                                                                                                                                                                                              i32.const 1053700
+                                                                                                                                                                                                                                                                                                                                                                              i32.const 1053704
                                                                                                                                                                                                                                                                                                                                                                               call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                                                                               local.set 1
                                                                                                                                                                                                                                                                                                                                                                               br 180 (;@1;)
@@ -35067,7 +35067,7 @@
                                                                                                                                                                                                                                                                                                                                                                             local.get 2
                                                                                                                                                                                                                                                                                                                                                                             i32.const 12
                                                                                                                                                                                                                                                                                                                                                                             i32.add
-                                                                                                                                                                                                                                                                                                                                                                            i32.const 1053716
+                                                                                                                                                                                                                                                                                                                                                                            i32.const 1053720
                                                                                                                                                                                                                                                                                                                                                                             call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                                                                             local.set 1
                                                                                                                                                                                                                                                                                                                                                                             br 179 (;@1;)
@@ -35083,7 +35083,7 @@
                                                                                                                                                                                                                                                                                                                                                                           local.get 2
                                                                                                                                                                                                                                                                                                                                                                           i32.const 12
                                                                                                                                                                                                                                                                                                                                                                           i32.add
-                                                                                                                                                                                                                                                                                                                                                                          i32.const 1053732
+                                                                                                                                                                                                                                                                                                                                                                          i32.const 1053736
                                                                                                                                                                                                                                                                                                                                                                           call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                                                                           local.set 1
                                                                                                                                                                                                                                                                                                                                                                           br 178 (;@1;)
@@ -35094,12 +35094,12 @@
                                                                                                                                                                                                                                                                                                                                                                         i32.add
                                                                                                                                                                                                                                                                                                                                                                         i32.store offset=12
                                                                                                                                                                                                                                                                                                                                                                         local.get 1
-                                                                                                                                                                                                                                                                                                                                                                        i32.const 1053800
+                                                                                                                                                                                                                                                                                                                                                                        i32.const 1053804
                                                                                                                                                                                                                                                                                                                                                                         i32.const 18
                                                                                                                                                                                                                                                                                                                                                                         local.get 2
                                                                                                                                                                                                                                                                                                                                                                         i32.const 12
                                                                                                                                                                                                                                                                                                                                                                         i32.add
-                                                                                                                                                                                                                                                                                                                                                                        i32.const 1053772
+                                                                                                                                                                                                                                                                                                                                                                        i32.const 1053776
                                                                                                                                                                                                                                                                                                                                                                         call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                                                                         local.set 1
                                                                                                                                                                                                                                                                                                                                                                         br 177 (;@1;)
@@ -35141,7 +35141,7 @@
                                                                                                                                                                                                                                                                                                                                                                   local.get 2
                                                                                                                                                                                                                                                                                                                                                                   i32.const 12
                                                                                                                                                                                                                                                                                                                                                                   i32.add
-                                                                                                                                                                                                                                                                                                                                                                  i32.const 1053820
+                                                                                                                                                                                                                                                                                                                                                                  i32.const 1053824
                                                                                                                                                                                                                                                                                                                                                                   call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                                                                   local.set 1
                                                                                                                                                                                                                                                                                                                                                                   br 174 (;@1;)
@@ -35157,7 +35157,7 @@
                                                                                                                                                                                                                                                                                                                                                                 local.get 2
                                                                                                                                                                                                                                                                                                                                                                 i32.const 12
                                                                                                                                                                                                                                                                                                                                                                 i32.add
-                                                                                                                                                                                                                                                                                                                                                                i32.const 1053820
+                                                                                                                                                                                                                                                                                                                                                                i32.const 1053824
                                                                                                                                                                                                                                                                                                                                                                 call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                                                                 local.set 1
                                                                                                                                                                                                                                                                                                                                                                 br 173 (;@1;)
@@ -35173,7 +35173,7 @@
                                                                                                                                                                                                                                                                                                                                                               local.get 2
                                                                                                                                                                                                                                                                                                                                                               i32.const 12
                                                                                                                                                                                                                                                                                                                                                               i32.add
-                                                                                                                                                                                                                                                                                                                                                              i32.const 1053836
+                                                                                                                                                                                                                                                                                                                                                              i32.const 1053840
                                                                                                                                                                                                                                                                                                                                                               call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                                                               local.set 1
                                                                                                                                                                                                                                                                                                                                                               br 172 (;@1;)
@@ -35189,7 +35189,7 @@
                                                                                                                                                                                                                                                                                                                                                             local.get 2
                                                                                                                                                                                                                                                                                                                                                             i32.const 12
                                                                                                                                                                                                                                                                                                                                                             i32.add
-                                                                                                                                                                                                                                                                                                                                                            i32.const 1053836
+                                                                                                                                                                                                                                                                                                                                                            i32.const 1053840
                                                                                                                                                                                                                                                                                                                                                             call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                                                             local.set 1
                                                                                                                                                                                                                                                                                                                                                             br 171 (;@1;)
@@ -35205,7 +35205,7 @@
                                                                                                                                                                                                                                                                                                                                                           local.get 2
                                                                                                                                                                                                                                                                                                                                                           i32.const 12
                                                                                                                                                                                                                                                                                                                                                           i32.add
-                                                                                                                                                                                                                                                                                                                                                          i32.const 1053836
+                                                                                                                                                                                                                                                                                                                                                          i32.const 1053840
                                                                                                                                                                                                                                                                                                                                                           call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                                                           local.set 1
                                                                                                                                                                                                                                                                                                                                                           br 170 (;@1;)
@@ -35221,7 +35221,7 @@
                                                                                                                                                                                                                                                                                                                                                         local.get 2
                                                                                                                                                                                                                                                                                                                                                         i32.const 12
                                                                                                                                                                                                                                                                                                                                                         i32.add
-                                                                                                                                                                                                                                                                                                                                                        i32.const 1053836
+                                                                                                                                                                                                                                                                                                                                                        i32.const 1053840
                                                                                                                                                                                                                                                                                                                                                         call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                                                         local.set 1
                                                                                                                                                                                                                                                                                                                                                         br 169 (;@1;)
@@ -35237,7 +35237,7 @@
                                                                                                                                                                                                                                                                                                                                                       local.get 2
                                                                                                                                                                                                                                                                                                                                                       i32.const 12
                                                                                                                                                                                                                                                                                                                                                       i32.add
-                                                                                                                                                                                                                                                                                                                                                      i32.const 1053836
+                                                                                                                                                                                                                                                                                                                                                      i32.const 1053840
                                                                                                                                                                                                                                                                                                                                                       call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                                                       local.set 1
                                                                                                                                                                                                                                                                                                                                                       br 168 (;@1;)
@@ -35253,7 +35253,7 @@
                                                                                                                                                                                                                                                                                                                                                     local.get 2
                                                                                                                                                                                                                                                                                                                                                     i32.const 12
                                                                                                                                                                                                                                                                                                                                                     i32.add
-                                                                                                                                                                                                                                                                                                                                                    i32.const 1053836
+                                                                                                                                                                                                                                                                                                                                                    i32.const 1053840
                                                                                                                                                                                                                                                                                                                                                     call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                                                     local.set 1
                                                                                                                                                                                                                                                                                                                                                     br 167 (;@1;)
@@ -35269,7 +35269,7 @@
                                                                                                                                                                                                                                                                                                                                                   local.get 2
                                                                                                                                                                                                                                                                                                                                                   i32.const 12
                                                                                                                                                                                                                                                                                                                                                   i32.add
-                                                                                                                                                                                                                                                                                                                                                  i32.const 1053836
+                                                                                                                                                                                                                                                                                                                                                  i32.const 1053840
                                                                                                                                                                                                                                                                                                                                                   call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                                                   local.set 1
                                                                                                                                                                                                                                                                                                                                                   br 166 (;@1;)
@@ -35285,7 +35285,7 @@
                                                                                                                                                                                                                                                                                                                                                 local.get 2
                                                                                                                                                                                                                                                                                                                                                 i32.const 12
                                                                                                                                                                                                                                                                                                                                                 i32.add
-                                                                                                                                                                                                                                                                                                                                                i32.const 1053836
+                                                                                                                                                                                                                                                                                                                                                i32.const 1053840
                                                                                                                                                                                                                                                                                                                                                 call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                                                 local.set 1
                                                                                                                                                                                                                                                                                                                                                 br 165 (;@1;)
@@ -35301,7 +35301,7 @@
                                                                                                                                                                                                                                                                                                                                               local.get 2
                                                                                                                                                                                                                                                                                                                                               i32.const 12
                                                                                                                                                                                                                                                                                                                                               i32.add
-                                                                                                                                                                                                                                                                                                                                              i32.const 1053836
+                                                                                                                                                                                                                                                                                                                                              i32.const 1053840
                                                                                                                                                                                                                                                                                                                                               call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                                               local.set 1
                                                                                                                                                                                                                                                                                                                                               br 164 (;@1;)
@@ -35317,7 +35317,7 @@
                                                                                                                                                                                                                                                                                                                                             local.get 2
                                                                                                                                                                                                                                                                                                                                             i32.const 12
                                                                                                                                                                                                                                                                                                                                             i32.add
-                                                                                                                                                                                                                                                                                                                                            i32.const 1053836
+                                                                                                                                                                                                                                                                                                                                            i32.const 1053840
                                                                                                                                                                                                                                                                                                                                             call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                                             local.set 1
                                                                                                                                                                                                                                                                                                                                             br 163 (;@1;)
@@ -35333,7 +35333,7 @@
                                                                                                                                                                                                                                                                                                                                           local.get 2
                                                                                                                                                                                                                                                                                                                                           i32.const 12
                                                                                                                                                                                                                                                                                                                                           i32.add
-                                                                                                                                                                                                                                                                                                                                          i32.const 1053836
+                                                                                                                                                                                                                                                                                                                                          i32.const 1053840
                                                                                                                                                                                                                                                                                                                                           call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                                           local.set 1
                                                                                                                                                                                                                                                                                                                                           br 162 (;@1;)
@@ -35349,7 +35349,7 @@
                                                                                                                                                                                                                                                                                                                                         local.get 2
                                                                                                                                                                                                                                                                                                                                         i32.const 12
                                                                                                                                                                                                                                                                                                                                         i32.add
-                                                                                                                                                                                                                                                                                                                                        i32.const 1053836
+                                                                                                                                                                                                                                                                                                                                        i32.const 1053840
                                                                                                                                                                                                                                                                                                                                         call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                                         local.set 1
                                                                                                                                                                                                                                                                                                                                         br 161 (;@1;)
@@ -35365,7 +35365,7 @@
                                                                                                                                                                                                                                                                                                                                       local.get 2
                                                                                                                                                                                                                                                                                                                                       i32.const 12
                                                                                                                                                                                                                                                                                                                                       i32.add
-                                                                                                                                                                                                                                                                                                                                      i32.const 1053836
+                                                                                                                                                                                                                                                                                                                                      i32.const 1053840
                                                                                                                                                                                                                                                                                                                                       call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                                       local.set 1
                                                                                                                                                                                                                                                                                                                                       br 160 (;@1;)
@@ -35381,7 +35381,7 @@
                                                                                                                                                                                                                                                                                                                                     local.get 2
                                                                                                                                                                                                                                                                                                                                     i32.const 12
                                                                                                                                                                                                                                                                                                                                     i32.add
-                                                                                                                                                                                                                                                                                                                                    i32.const 1053836
+                                                                                                                                                                                                                                                                                                                                    i32.const 1053840
                                                                                                                                                                                                                                                                                                                                     call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                                     local.set 1
                                                                                                                                                                                                                                                                                                                                     br 159 (;@1;)
@@ -35397,7 +35397,7 @@
                                                                                                                                                                                                                                                                                                                                   local.get 2
                                                                                                                                                                                                                                                                                                                                   i32.const 12
                                                                                                                                                                                                                                                                                                                                   i32.add
-                                                                                                                                                                                                                                                                                                                                  i32.const 1053836
+                                                                                                                                                                                                                                                                                                                                  i32.const 1053840
                                                                                                                                                                                                                                                                                                                                   call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                                   local.set 1
                                                                                                                                                                                                                                                                                                                                   br 158 (;@1;)
@@ -35413,7 +35413,7 @@
                                                                                                                                                                                                                                                                                                                                 local.get 2
                                                                                                                                                                                                                                                                                                                                 i32.const 12
                                                                                                                                                                                                                                                                                                                                 i32.add
-                                                                                                                                                                                                                                                                                                                                i32.const 1053836
+                                                                                                                                                                                                                                                                                                                                i32.const 1053840
                                                                                                                                                                                                                                                                                                                                 call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                                 local.set 1
                                                                                                                                                                                                                                                                                                                                 br 157 (;@1;)
@@ -35429,7 +35429,7 @@
                                                                                                                                                                                                                                                                                                                               local.get 2
                                                                                                                                                                                                                                                                                                                               i32.const 12
                                                                                                                                                                                                                                                                                                                               i32.add
-                                                                                                                                                                                                                                                                                                                              i32.const 1053836
+                                                                                                                                                                                                                                                                                                                              i32.const 1053840
                                                                                                                                                                                                                                                                                                                               call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                               local.set 1
                                                                                                                                                                                                                                                                                                                               br 156 (;@1;)
@@ -35445,7 +35445,7 @@
                                                                                                                                                                                                                                                                                                                             local.get 2
                                                                                                                                                                                                                                                                                                                             i32.const 12
                                                                                                                                                                                                                                                                                                                             i32.add
-                                                                                                                                                                                                                                                                                                                            i32.const 1053836
+                                                                                                                                                                                                                                                                                                                            i32.const 1053840
                                                                                                                                                                                                                                                                                                                             call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                             local.set 1
                                                                                                                                                                                                                                                                                                                             br 155 (;@1;)
@@ -35461,7 +35461,7 @@
                                                                                                                                                                                                                                                                                                                           local.get 2
                                                                                                                                                                                                                                                                                                                           i32.const 12
                                                                                                                                                                                                                                                                                                                           i32.add
-                                                                                                                                                                                                                                                                                                                          i32.const 1053836
+                                                                                                                                                                                                                                                                                                                          i32.const 1053840
                                                                                                                                                                                                                                                                                                                           call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                           local.set 1
                                                                                                                                                                                                                                                                                                                           br 154 (;@1;)
@@ -35477,7 +35477,7 @@
                                                                                                                                                                                                                                                                                                                         local.get 2
                                                                                                                                                                                                                                                                                                                         i32.const 12
                                                                                                                                                                                                                                                                                                                         i32.add
-                                                                                                                                                                                                                                                                                                                        i32.const 1053836
+                                                                                                                                                                                                                                                                                                                        i32.const 1053840
                                                                                                                                                                                                                                                                                                                         call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                         local.set 1
                                                                                                                                                                                                                                                                                                                         br 153 (;@1;)
@@ -35493,7 +35493,7 @@
                                                                                                                                                                                                                                                                                                                       local.get 2
                                                                                                                                                                                                                                                                                                                       i32.const 12
                                                                                                                                                                                                                                                                                                                       i32.add
-                                                                                                                                                                                                                                                                                                                      i32.const 1053836
+                                                                                                                                                                                                                                                                                                                      i32.const 1053840
                                                                                                                                                                                                                                                                                                                       call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                       local.set 1
                                                                                                                                                                                                                                                                                                                       br 152 (;@1;)
@@ -35509,7 +35509,7 @@
                                                                                                                                                                                                                                                                                                                     local.get 2
                                                                                                                                                                                                                                                                                                                     i32.const 12
                                                                                                                                                                                                                                                                                                                     i32.add
-                                                                                                                                                                                                                                                                                                                    i32.const 1053836
+                                                                                                                                                                                                                                                                                                                    i32.const 1053840
                                                                                                                                                                                                                                                                                                                     call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                     local.set 1
                                                                                                                                                                                                                                                                                                                     br 151 (;@1;)
@@ -35525,7 +35525,7 @@
                                                                                                                                                                                                                                                                                                                   local.get 2
                                                                                                                                                                                                                                                                                                                   i32.const 12
                                                                                                                                                                                                                                                                                                                   i32.add
-                                                                                                                                                                                                                                                                                                                  i32.const 1053836
+                                                                                                                                                                                                                                                                                                                  i32.const 1053840
                                                                                                                                                                                                                                                                                                                   call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                                   local.set 1
                                                                                                                                                                                                                                                                                                                   br 150 (;@1;)
@@ -35593,7 +35593,7 @@
                                                                                                                                                                                                                                                                                                         local.get 2
                                                                                                                                                                                                                                                                                                         i32.const 12
                                                                                                                                                                                                                                                                                                         i32.add
-                                                                                                                                                                                                                                                                                                        i32.const 1053852
+                                                                                                                                                                                                                                                                                                        i32.const 1053856
                                                                                                                                                                                                                                                                                                         call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                         local.set 1
                                                                                                                                                                                                                                                                                                         br 145 (;@1;)
@@ -35609,7 +35609,7 @@
                                                                                                                                                                                                                                                                                                       local.get 2
                                                                                                                                                                                                                                                                                                       i32.const 12
                                                                                                                                                                                                                                                                                                       i32.add
-                                                                                                                                                                                                                                                                                                      i32.const 1053852
+                                                                                                                                                                                                                                                                                                      i32.const 1053856
                                                                                                                                                                                                                                                                                                       call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                       local.set 1
                                                                                                                                                                                                                                                                                                       br 144 (;@1;)
@@ -35625,7 +35625,7 @@
                                                                                                                                                                                                                                                                                                     local.get 2
                                                                                                                                                                                                                                                                                                     i32.const 12
                                                                                                                                                                                                                                                                                                     i32.add
-                                                                                                                                                                                                                                                                                                    i32.const 1053772
+                                                                                                                                                                                                                                                                                                    i32.const 1053776
                                                                                                                                                                                                                                                                                                     call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                     local.set 1
                                                                                                                                                                                                                                                                                                     br 143 (;@1;)
@@ -35641,7 +35641,7 @@
                                                                                                                                                                                                                                                                                                   local.get 2
                                                                                                                                                                                                                                                                                                   i32.const 12
                                                                                                                                                                                                                                                                                                   i32.add
-                                                                                                                                                                                                                                                                                                  i32.const 1053772
+                                                                                                                                                                                                                                                                                                  i32.const 1053776
                                                                                                                                                                                                                                                                                                   call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                   local.set 1
                                                                                                                                                                                                                                                                                                   br 142 (;@1;)
@@ -35657,7 +35657,7 @@
                                                                                                                                                                                                                                                                                                 local.get 2
                                                                                                                                                                                                                                                                                                 i32.const 12
                                                                                                                                                                                                                                                                                                 i32.add
-                                                                                                                                                                                                                                                                                                i32.const 1053772
+                                                                                                                                                                                                                                                                                                i32.const 1053776
                                                                                                                                                                                                                                                                                                 call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                                 local.set 1
                                                                                                                                                                                                                                                                                                 br 141 (;@1;)
@@ -35673,7 +35673,7 @@
                                                                                                                                                                                                                                                                                               local.get 2
                                                                                                                                                                                                                                                                                               i32.const 12
                                                                                                                                                                                                                                                                                               i32.add
-                                                                                                                                                                                                                                                                                              i32.const 1053772
+                                                                                                                                                                                                                                                                                              i32.const 1053776
                                                                                                                                                                                                                                                                                               call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                               local.set 1
                                                                                                                                                                                                                                                                                               br 140 (;@1;)
@@ -35689,7 +35689,7 @@
                                                                                                                                                                                                                                                                                             local.get 2
                                                                                                                                                                                                                                                                                             i32.const 12
                                                                                                                                                                                                                                                                                             i32.add
-                                                                                                                                                                                                                                                                                            i32.const 1053772
+                                                                                                                                                                                                                                                                                            i32.const 1053776
                                                                                                                                                                                                                                                                                             call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                             local.set 1
                                                                                                                                                                                                                                                                                             br 139 (;@1;)
@@ -35705,7 +35705,7 @@
                                                                                                                                                                                                                                                                                           local.get 2
                                                                                                                                                                                                                                                                                           i32.const 12
                                                                                                                                                                                                                                                                                           i32.add
-                                                                                                                                                                                                                                                                                          i32.const 1053772
+                                                                                                                                                                                                                                                                                          i32.const 1053776
                                                                                                                                                                                                                                                                                           call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                           local.set 1
                                                                                                                                                                                                                                                                                           br 138 (;@1;)
@@ -35721,7 +35721,7 @@
                                                                                                                                                                                                                                                                                         local.get 2
                                                                                                                                                                                                                                                                                         i32.const 12
                                                                                                                                                                                                                                                                                         i32.add
-                                                                                                                                                                                                                                                                                        i32.const 1053868
+                                                                                                                                                                                                                                                                                        i32.const 1053872
                                                                                                                                                                                                                                                                                         call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                         local.set 1
                                                                                                                                                                                                                                                                                         br 137 (;@1;)
@@ -35737,7 +35737,7 @@
                                                                                                                                                                                                                                                                                       local.get 2
                                                                                                                                                                                                                                                                                       i32.const 12
                                                                                                                                                                                                                                                                                       i32.add
-                                                                                                                                                                                                                                                                                      i32.const 1053868
+                                                                                                                                                                                                                                                                                      i32.const 1053872
                                                                                                                                                                                                                                                                                       call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                       local.set 1
                                                                                                                                                                                                                                                                                       br 136 (;@1;)
@@ -35753,7 +35753,7 @@
                                                                                                                                                                                                                                                                                     local.get 2
                                                                                                                                                                                                                                                                                     i32.const 12
                                                                                                                                                                                                                                                                                     i32.add
-                                                                                                                                                                                                                                                                                    i32.const 1053716
+                                                                                                                                                                                                                                                                                    i32.const 1053720
                                                                                                                                                                                                                                                                                     call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                     local.set 1
                                                                                                                                                                                                                                                                                     br 135 (;@1;)
@@ -35769,7 +35769,7 @@
                                                                                                                                                                                                                                                                                   local.get 2
                                                                                                                                                                                                                                                                                   i32.const 12
                                                                                                                                                                                                                                                                                   i32.add
-                                                                                                                                                                                                                                                                                  i32.const 1053884
+                                                                                                                                                                                                                                                                                  i32.const 1053888
                                                                                                                                                                                                                                                                                   call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                   local.set 1
                                                                                                                                                                                                                                                                                   br 134 (;@1;)
@@ -35785,7 +35785,7 @@
                                                                                                                                                                                                                                                                                 local.get 2
                                                                                                                                                                                                                                                                                 i32.const 12
                                                                                                                                                                                                                                                                                 i32.add
-                                                                                                                                                                                                                                                                                i32.const 1053884
+                                                                                                                                                                                                                                                                                i32.const 1053888
                                                                                                                                                                                                                                                                                 call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                                 local.set 1
                                                                                                                                                                                                                                                                                 br 133 (;@1;)
@@ -35796,12 +35796,12 @@
                                                                                                                                                                                                                                                                               i32.add
                                                                                                                                                                                                                                                                               i32.store offset=12
                                                                                                                                                                                                                                                                               local.get 1
-                                                                                                                                                                                                                                                                              i32.const 1065848
+                                                                                                                                                                                                                                                                              i32.const 1065852
                                                                                                                                                                                                                                                                               i32.const 8
                                                                                                                                                                                                                                                                               local.get 2
                                                                                                                                                                                                                                                                               i32.const 12
                                                                                                                                                                                                                                                                               i32.add
-                                                                                                                                                                                                                                                                              i32.const 1053900
+                                                                                                                                                                                                                                                                              i32.const 1053904
                                                                                                                                                                                                                                                                               call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                                                                                                                                                                                                                                                                               local.set 1
                                                                                                                                                                                                                                                                               br 132 (;@1;)
@@ -37538,12 +37538,12 @@
     i32.load
     i32.store offset=12
     local.get 1
-    i32.const 1066292
+    i32.const 1066296
     i32.const 4
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1053948
+    i32.const 1053952
     call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
     local.set 0
     local.get 2
@@ -37596,7 +37596,7 @@
     end
     local.get 3
     local.get 5
-    i32.const 1055636
+    i32.const 1055640
     call $_ZN4core9panicking18panic_bounds_check17h365341762aad271aE
     unreachable)
   (func $_ZN16fluentbase_rwasm5rwasm13binary_format13reader_writer18BinaryFormatWriter12write_u64_be17ha43cad01b3674305E (type 26) (param i32 i32 i64)
@@ -37693,13 +37693,13 @@
       end
       local.get 3
       local.get 5
-      i32.const 1055652
+      i32.const 1055656
       call $_ZN4core5slice5index26slice_start_index_len_fail17h59fa6bdf0dc3c782E
       unreachable
     end
-    i32.const 1055424
+    i32.const 1055428
     i32.const 32
-    i32.const 1055456
+    i32.const 1055460
     call $_ZN4core9panicking5panic17hdbe31037f0d3cf26E
     unreachable)
   (func $_ZN16fluentbase_rwasm5rwasm13binary_format5utils130_$LT$impl$u20$fluentbase_rwasm..rwasm..binary_format..BinaryFormat$u20$for$u20$fluentbase_rwasm..common..untyped..UntypedValue$GT$12write_binary17h320c0b20b868ee6fE (type 27) (param i32 i64 i32)
@@ -37821,7 +37821,7 @@
     i32.const 1
     i32.store offset=20
     local.get 2
-    i32.const 1064632
+    i32.const 1064636
     i32.store offset=16
     local.get 2
     i32.const 17
@@ -37839,7 +37839,7 @@
     local.get 2
     i32.const 16
     i32.add
-    i32.const 1064668
+    i32.const 1064672
     call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
     unreachable)
   (func $_ZN117_$LT$wasmparser_nostd..readers..SectionLimitedIntoIter$LT$T$GT$$u20$as$u20$core..iter..traits..iterator..Iterator$GT$4next17h6c2fce2ec1718e31E (type 4) (param i32 i32)
@@ -38379,7 +38379,7 @@
           i32.const 1
           i32.store offset=36
           local.get 2
-          i32.const 1064632
+          i32.const 1064636
           i32.store offset=32
           local.get 2
           i32.const 17
@@ -38397,7 +38397,7 @@
           local.get 2
           i32.const 32
           i32.add
-          i32.const 1064684
+          i32.const 1064688
           call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
           unreachable
         end
@@ -38647,8 +38647,8 @@
                                               local.get 2
                                               i32.const 104
                                               i32.add
-                                              i32.const 1056908
-                                              i32.const 1056968
+                                              i32.const 1056912
+                                              i32.const 1056972
                                               call $_ZN4core6option15Option$LT$T$GT$6expect17hcac6f60b7162b56eE
                                               local.get 2
                                               i32.load offset=36
@@ -38672,7 +38672,7 @@
                                               i32.const 1
                                               i32.store offset=108
                                               local.get 2
-                                              i32.const 1057040
+                                              i32.const 1057044
                                               i32.store offset=104
                                               local.get 2
                                               i32.const 1085728
@@ -38680,7 +38680,7 @@
                                               local.get 2
                                               i32.const 104
                                               i32.add
-                                              i32.const 1057048
+                                              i32.const 1057052
                                               call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
                                               unreachable
                                             end
@@ -38958,7 +38958,7 @@
                 i32.const 1
                 i32.store offset=108
                 local.get 2
-                i32.const 1057108
+                i32.const 1057112
                 i32.store offset=104
                 local.get 2
                 i32.const 25
@@ -38976,7 +38976,7 @@
                 local.get 2
                 i32.const 104
                 i32.add
-                i32.const 1057116
+                i32.const 1057120
                 call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
                 unreachable
               end
@@ -39023,7 +39023,7 @@
         i32.const 1
         i32.store offset=148
         local.get 2
-        i32.const 1057420
+        i32.const 1057424
         i32.store offset=144
         local.get 2
         i32.const 17
@@ -39041,7 +39041,7 @@
         local.get 2
         i32.const 144
         i32.add
-        i32.const 1057428
+        i32.const 1057432
         call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
         unreachable
       end
@@ -39081,7 +39081,7 @@
       i32.const 1
       i32.store offset=148
       local.get 2
-      i32.const 1057184
+      i32.const 1057188
       i32.store offset=144
       local.get 2
       i32.const 26
@@ -39099,20 +39099,20 @@
       local.get 2
       i32.const 144
       i32.add
-      i32.const 1057192
+      i32.const 1057196
       call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
       unreachable
     end
     local.get 2
     local.get 1
     i32.store offset=104
-    i32.const 1056812
+    i32.const 1056816
     i32.const 51
     local.get 2
     i32.const 104
     i32.add
-    i32.const 1055768
-    i32.const 1056892
+    i32.const 1055772
+    i32.const 1056896
     call $_ZN4core6result13unwrap_failed17hcf1901b89327a38aE
     unreachable)
   (func $_ZN5alloc3vec16Vec$LT$T$C$A$GT$14extend_trusted17h0d433b036b50b3d3E (type 6) (param i32 i32 i32)
@@ -39288,7 +39288,7 @@
           i32.const 1
           i32.store offset=12
           local.get 1
-          i32.const 1064828
+          i32.const 1064832
           i32.store offset=8
           local.get 1
           i32.const 1085728
@@ -39296,7 +39296,7 @@
           local.get 1
           i32.const 8
           i32.add
-          i32.const 1064864
+          i32.const 1064868
           call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
           unreachable
         end
@@ -39509,12 +39509,12 @@
             i32.add
             i32.store offset=12
             local.get 1
-            i32.const 1055120
+            i32.const 1055124
             i32.const 15
             local.get 2
             i32.const 12
             i32.add
-            i32.const 1055136
+            i32.const 1055140
             call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
             local.set 0
             br 3 (;@1;)
@@ -39525,12 +39525,12 @@
           i32.add
           i32.store offset=12
           local.get 1
-          i32.const 1055152
+          i32.const 1055156
           i32.const 7
           local.get 2
           i32.const 12
           i32.add
-          i32.const 1055160
+          i32.const 1055164
           call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
           local.set 0
           br 2 (;@1;)
@@ -39541,12 +39541,12 @@
         i32.add
         i32.store offset=12
         local.get 1
-        i32.const 1055176
+        i32.const 1055180
         i32.const 7
         local.get 2
         i32.const 12
         i32.add
-        i32.const 1055184
+        i32.const 1055188
         call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
         local.set 0
         br 1 (;@1;)
@@ -39557,12 +39557,12 @@
       i32.add
       i32.store offset=12
       local.get 1
-      i32.const 1055200
+      i32.const 1055204
       i32.const 4
       local.get 2
       i32.const 12
       i32.add
-      i32.const 1055204
+      i32.const 1055208
       call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
       local.set 0
     end
@@ -39663,12 +39663,12 @@
                     i32.add
                     i32.store offset=12
                     local.get 1
-                    i32.const 1065904
+                    i32.const 1065908
                     i32.const 8
                     local.get 2
                     i32.const 12
                     i32.add
-                    i32.const 1065912
+                    i32.const 1065916
                     call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                     local.set 1
                     br 7 (;@1;)
@@ -39677,12 +39677,12 @@
                   local.get 3
                   i32.store offset=12
                   local.get 1
-                  i32.const 1065928
+                  i32.const 1065932
                   i32.const 20
                   local.get 2
                   i32.const 12
                   i32.add
-                  i32.const 1065948
+                  i32.const 1065952
                   call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                   local.set 1
                   br 6 (;@1;)
@@ -39693,12 +39693,12 @@
                 i32.add
                 i32.store offset=12
                 local.get 1
-                i32.const 1065964
+                i32.const 1065968
                 i32.const 20
                 local.get 2
                 i32.const 12
                 i32.add
-                i32.const 1065984
+                i32.const 1065988
                 call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                 local.set 1
                 br 5 (;@1;)
@@ -39709,19 +39709,19 @@
               i32.add
               i32.store offset=12
               local.get 1
-              i32.const 1066000
+              i32.const 1066004
               i32.const 8
               local.get 2
               i32.const 12
               i32.add
-              i32.const 1066008
+              i32.const 1066012
               call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
               local.set 1
               br 4 (;@1;)
             end
             local.get 1
             i32.load offset=20
-            i32.const 1066024
+            i32.const 1066028
             i32.const 29
             local.get 1
             i32.const 24
@@ -39734,7 +39734,7 @@
           end
           local.get 1
           i32.load offset=20
-          i32.const 1066053
+          i32.const 1066057
           i32.const 23
           local.get 1
           i32.const 24
@@ -39747,7 +39747,7 @@
         end
         local.get 1
         i32.load offset=20
-        i32.const 1066076
+        i32.const 1066080
         i32.const 20
         local.get 1
         i32.const 24
@@ -39760,7 +39760,7 @@
       end
       local.get 1
       i32.load offset=20
-      i32.const 1066096
+      i32.const 1066100
       i32.const 19
       local.get 1
       i32.const 24
@@ -39787,14 +39787,14 @@
     i32.load
     i32.store offset=12
     local.get 1
-    i32.const 1066312
+    i32.const 1066316
     i32.const 4
-    i32.const 1055096
+    i32.const 1055100
     i32.const 6
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1055104
+    i32.const 1055108
     call $_ZN4core3fmt9Formatter26debug_struct_field1_finish17h2080ea68b25fc420E
     local.set 0
     local.get 2
@@ -40604,9 +40604,9 @@
     i32.const -4
     i32.add
     i32.store
-    i32.const 1055800
+    i32.const 1055804
     i32.const 44
-    i32.const 1055936
+    i32.const 1055940
     call $_ZN4core9panicking5panic17hdbe31037f0d3cf26E
     unreachable)
   (func $_ZN16fluentbase_rwasm6engine6Engine17resolve_func_type17h76be6a33b620c1f0E (type 1) (param i32 i32 i32 i32)
@@ -40719,7 +40719,7 @@
       i32.const 1
       i32.store offset=20
       local.get 3
-      i32.const 1058508
+      i32.const 1058512
       i32.store offset=16
       local.get 3
       i32.const 4
@@ -40740,7 +40740,7 @@
       local.get 3
       i32.const 16
       i32.add
-      i32.const 1058516
+      i32.const 1058520
       call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
       unreachable
     end
@@ -40753,7 +40753,7 @@
     i32.const 1
     i32.store offset=20
     local.get 3
-    i32.const 1058572
+    i32.const 1058576
     i32.store offset=16
     local.get 3
     i32.const 27
@@ -40771,7 +40771,7 @@
     local.get 3
     i32.const 16
     i32.add
-    i32.const 1058580
+    i32.const 1058584
     call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
     unreachable)
   (func $_ZN16fluentbase_rwasm6module7builder15ModuleResources13get_func_type17h1f0d37c59b988897E (type 3) (param i32 i32) (result i32)
@@ -40784,7 +40784,7 @@
     i32.add
     i32.load
     local.get 1
-    i32.const 1054216
+    i32.const 1054220
     call $_ZN81_$LT$alloc..vec..Vec$LT$T$C$A$GT$$u20$as$u20$core..ops..index..Index$LT$I$GT$$GT$5index17h97dafbad2be9303bE)
   (func $_ZN81_$LT$alloc..vec..Vec$LT$T$C$A$GT$$u20$as$u20$core..ops..index..Index$LT$I$GT$$GT$5index17h97dafbad2be9303bE (type 7) (param i32 i32 i32 i32) (result i32)
     block  ;; label = @1
@@ -40813,7 +40813,7 @@
     i32.add
     i32.load
     local.get 1
-    i32.const 1054232
+    i32.const 1054236
     call $_ZN81_$LT$alloc..vec..Vec$LT$T$C$A$GT$$u20$as$u20$core..ops..index..Index$LT$I$GT$$GT$5index17h97dafbad2be9303bE)
   (func $_ZN16fluentbase_rwasm6module7builder15ModuleResources18get_type_of_global17h5a45f4fab027c4daE (type 6) (param i32 i32 i32)
     (local i32)
@@ -40828,7 +40828,7 @@
       br_if 0 (;@1;)
       local.get 2
       local.get 3
-      i32.const 1054248
+      i32.const 1054252
       call $_ZN4core9panicking18panic_bounds_check17h365341762aad271aE
       unreachable
     end
@@ -40890,7 +40890,7 @@
     end
     local.get 2
     local.get 4
-    i32.const 1054264
+    i32.const 1054268
     call $_ZN4core9panicking18panic_bounds_check17h365341762aad271aE
     unreachable)
   (func $_ZN5alloc3vec16Vec$LT$T$C$A$GT$4push17h991ca6286c06a93bE (type 6) (param i32 i32 i32)
@@ -41112,12 +41112,12 @@
     local.get 0
     i32.store offset=12
     local.get 1
-    i32.const 1055398
+    i32.const 1055402
     i32.const 9
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1055408
+    i32.const 1055412
     call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
     local.set 0
     local.get 2
@@ -41181,12 +41181,12 @@
     local.get 0
     i32.store offset=12
     local.get 1
-    i32.const 1057660
+    i32.const 1057664
     i32.const 7
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1055752
+    i32.const 1055756
     call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
     local.set 0
     local.get 2
@@ -41317,9 +41317,9 @@
       i32.store8
       return
     end
-    i32.const 1055668
+    i32.const 1055672
     i32.const 49
-    i32.const 1055720
+    i32.const 1055724
     call $_ZN4core9panicking5panic17hdbe31037f0d3cf26E
     unreachable)
   (func $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h0148759916278cccE (type 3) (param i32 i32) (result i32)
@@ -41334,12 +41334,12 @@
     i32.load
     i32.store offset=12
     local.get 1
-    i32.const 1060224
+    i32.const 1060228
     i32.const 8
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1057644
+    i32.const 1057648
     call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
     local.set 0
     local.get 2
@@ -41359,12 +41359,12 @@
     i32.load
     i32.store offset=12
     local.get 1
-    i32.const 1057667
+    i32.const 1057671
     i32.const 12
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1057644
+    i32.const 1057648
     call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
     local.set 0
     local.get 2
@@ -41384,12 +41384,12 @@
     i32.load
     i32.store offset=12
     local.get 1
-    i32.const 1057660
+    i32.const 1057664
     i32.const 7
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1057644
+    i32.const 1057648
     call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
     local.set 0
     local.get 2
@@ -41413,12 +41413,12 @@
     local.get 0
     i32.store offset=12
     local.get 1
-    i32.const 1057636
+    i32.const 1057640
     i32.const 5
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1057644
+    i32.const 1057648
     call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
     local.set 0
     local.get 2
@@ -41438,12 +41438,12 @@
     i32.load
     i32.store offset=12
     local.get 1
-    i32.const 1058808
+    i32.const 1058812
     i32.const 9
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1057644
+    i32.const 1057648
     call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
     local.set 0
     local.get 2
@@ -41467,12 +41467,12 @@
     local.get 0
     i32.store offset=12
     local.get 1
-    i32.const 1057818
+    i32.const 1057822
     i32.const 12
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1057644
+    i32.const 1057648
     call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
     local.set 0
     local.get 2
@@ -41492,7 +41492,7 @@
     local.set 0
     local.get 1
     i32.load offset=20
-    i32.const 1066000
+    i32.const 1066004
     i32.const 8
     local.get 1
     i32.const 24
@@ -41518,24 +41518,24 @@
     i32.load16_u offset=2
     local.set 1
     local.get 2
-    i32.const 1056148
+    i32.const 1056152
     i32.const 4
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1056152
+    i32.const 1056156
     call $_ZN4core3fmt8builders11DebugStruct5field17h4af156b7662621b0E
     local.set 0
     local.get 2
     local.get 1
     i32.store16 offset=14
     local.get 0
-    i32.const 1056168
+    i32.const 1056172
     i32.const 4
     local.get 2
     i32.const 14
     i32.add
-    i32.const 1056152
+    i32.const 1056156
     call $_ZN4core3fmt8builders11DebugStruct5field17h4af156b7662621b0E
     call $_ZN4core3fmt8builders11DebugStruct6finish17h9e7be3346899f253E
     local.set 1
@@ -41622,7 +41622,7 @@
           br_if 1 (;@2;)
           local.get 1
           i32.const 1
-          i32.const 1049339
+          i32.const 1049343
           i32.const 2
           local.get 2
           local.get 0
@@ -41644,7 +41644,7 @@
       end
       local.get 3
       i32.const 128
-      i32.const 1049368
+      i32.const 1049372
       call $_ZN4core5slice5index26slice_start_index_len_fail17h59fa6bdf0dc3c782E
       unreachable
     end
@@ -41656,8 +41656,8 @@
   (func $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h640a9492c19f1433E (type 3) (param i32 i32) (result i32)
     local.get 1
     i32.load offset=20
-    i32.const 1057803
-    i32.const 1057788
+    i32.const 1057807
+    i32.const 1057792
     local.get 0
     i32.load
     i32.load8_u
@@ -41681,12 +41681,12 @@
     i32.load
     i32.store offset=12
     local.get 1
-    i32.const 1057679
+    i32.const 1057683
     i32.const 10
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1057644
+    i32.const 1057648
     call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
     local.set 0
     local.get 2
@@ -41706,12 +41706,12 @@
     i32.load
     i32.store offset=12
     local.get 1
-    i32.const 1057703
+    i32.const 1057707
     i32.const 17
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1057644
+    i32.const 1057648
     call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
     local.set 0
     local.get 2
@@ -41731,12 +41731,12 @@
     i32.load
     i32.store offset=12
     local.get 1
-    i32.const 1057738
+    i32.const 1057742
     i32.const 9
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1057644
+    i32.const 1057648
     call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
     local.set 0
     local.get 2
@@ -41756,12 +41756,12 @@
     i32.load
     i32.store offset=12
     local.get 1
-    i32.const 1057689
+    i32.const 1057693
     i32.const 14
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1057644
+    i32.const 1057648
     call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
     local.set 0
     local.get 2
@@ -41781,12 +41781,12 @@
     i32.load
     i32.store offset=12
     local.get 1
-    i32.const 1057720
+    i32.const 1057724
     i32.const 18
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1057644
+    i32.const 1057648
     call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
     local.set 0
     local.get 2
@@ -41806,12 +41806,12 @@
     i32.load
     i32.store offset=12
     local.get 1
-    i32.const 1057747
+    i32.const 1057751
     i32.const 13
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1057644
+    i32.const 1057648
     call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
     local.set 0
     local.get 2
@@ -41831,12 +41831,12 @@
     i32.load
     i32.store offset=12
     local.get 1
-    i32.const 1057760
+    i32.const 1057764
     i32.const 12
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1057772
+    i32.const 1057776
     call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
     local.set 0
     local.get 2
@@ -50467,8 +50467,8 @@
                         local.get 2
                         i32.const 8
                         i32.add
-                        i32.const 1055784
-                        i32.const 1056048
+                        i32.const 1055788
+                        i32.const 1056052
                         call $_ZN4core6result13unwrap_failed17hcf1901b89327a38aE
                         unreachable
                       end
@@ -50521,9 +50521,9 @@
                 call $_ZN5alloc5alloc18handle_alloc_error17hefd5b15021f65c72E
                 unreachable
               end
-              i32.const 1056100
+              i32.const 1056104
               i32.const 32
-              i32.const 1056132
+              i32.const 1056136
               call $_ZN4core9panicking5panic17hdbe31037f0d3cf26E
               unreachable
             end
@@ -50546,9 +50546,9 @@
           i32.store
           br 2 (;@1;)
         end
-        i32.const 1056064
+        i32.const 1056068
         i32.const 17
-        i32.const 1056084
+        i32.const 1056088
         call $_ZN4core9panicking5panic17hdbe31037f0d3cf26E
         unreachable
       end
@@ -50656,8 +50656,8 @@
     local.get 2
     i32.const 32
     i32.add
-    i32.const 1057208
-    i32.const 1057268
+    i32.const 1057212
+    i32.const 1057272
     call $_ZN4core6option15Option$LT$T$GT$6expect17hcac6f60b7162b56eE
     local.get 2
     i32.const 32
@@ -50670,8 +50670,8 @@
     local.get 2
     i32.const 32
     i32.add
-    i32.const 1057284
-    i32.const 1057344
+    i32.const 1057288
+    i32.const 1057348
     call $_ZN4core6option15Option$LT$T$GT$6expect17hcac6f60b7162b56eE
     local.get 2
     i32.load offset=12
@@ -50749,7 +50749,7 @@
                                     local.get 6
                                     local.get 7
                                     i32.store
-                                    i32.const 1056740
+                                    i32.const 1056744
                                     local.set 1
                                     br 15 (;@1;)
                                   end
@@ -50768,7 +50768,7 @@
                                   local.get 6
                                   local.get 7
                                   i32.store
-                                  i32.const 1056692
+                                  i32.const 1056696
                                   local.set 1
                                   br 14 (;@1;)
                                 end
@@ -50787,7 +50787,7 @@
                                 local.get 6
                                 local.get 7
                                 i32.store
-                                i32.const 1056428
+                                i32.const 1056432
                                 local.set 1
                                 br 13 (;@1;)
                               end
@@ -50809,7 +50809,7 @@
                               local.get 6
                               local.get 5
                               i32.store
-                              i32.const 1056788
+                              i32.const 1056792
                               local.set 1
                               br 12 (;@1;)
                             end
@@ -50828,7 +50828,7 @@
                             local.get 6
                             local.get 4
                             i32.store
-                            i32.const 1056500
+                            i32.const 1056504
                             local.set 1
                             br 11 (;@1;)
                           end
@@ -50844,7 +50844,7 @@
                           local.get 6
                           local.get 1
                           i32.store
-                          i32.const 1056548
+                          i32.const 1056552
                           local.set 1
                           br 10 (;@1;)
                         end
@@ -50860,7 +50860,7 @@
                         local.get 6
                         local.get 1
                         i32.store
-                        i32.const 1056716
+                        i32.const 1056720
                         local.set 1
                         br 9 (;@1;)
                       end
@@ -50879,7 +50879,7 @@
                       local.get 6
                       local.get 5
                       i32.store
-                      i32.const 1056524
+                      i32.const 1056528
                       local.set 1
                       br 8 (;@1;)
                     end
@@ -50898,7 +50898,7 @@
                     local.get 6
                     local.get 4
                     i32.store
-                    i32.const 1056668
+                    i32.const 1056672
                     local.set 1
                     br 7 (;@1;)
                   end
@@ -50914,7 +50914,7 @@
                   local.get 6
                   local.get 1
                   i32.store
-                  i32.const 1056452
+                  i32.const 1056456
                   local.set 1
                   br 6 (;@1;)
                 end
@@ -50930,7 +50930,7 @@
                 local.get 6
                 local.get 1
                 i32.store
-                i32.const 1056764
+                i32.const 1056768
                 local.set 1
                 br 5 (;@1;)
               end
@@ -50949,7 +50949,7 @@
               local.get 6
               local.get 5
               i32.store
-              i32.const 1056620
+              i32.const 1056624
               local.set 1
               br 4 (;@1;)
             end
@@ -50971,7 +50971,7 @@
             local.get 6
             local.get 8
             i32.store
-            i32.const 1056572
+            i32.const 1056576
             local.set 1
             br 3 (;@1;)
           end
@@ -50990,7 +50990,7 @@
           local.get 6
           local.get 8
           i32.store
-          i32.const 1056476
+          i32.const 1056480
           local.set 1
           br 2 (;@1;)
         end
@@ -51009,7 +51009,7 @@
         local.get 6
         local.get 8
         i32.store
-        i32.const 1056644
+        i32.const 1056648
         local.set 1
         br 1 (;@1;)
       end
@@ -51031,7 +51031,7 @@
       local.get 6
       local.get 8
       i32.store
-      i32.const 1056596
+      i32.const 1056600
       local.set 1
     end
     local.get 2
@@ -61132,7 +61132,7 @@
       br_if 0 (;@1;)
       local.get 2
       local.get 1
-      i32.const 1056412
+      i32.const 1056416
       call $_ZN4core9panicking18panic_bounds_check17h365341762aad271aE
       unreachable
     end
@@ -61806,7 +61806,7 @@
                                   block  ;; label = @16
                                     block  ;; label = @17
                                       local.get 8
-                                      i32.const 1049912
+                                      i32.const 1049916
                                       i32.add
                                       i32.load8_u
                                       i32.const -2
@@ -62332,7 +62332,7 @@
               local.get 2
               i32.const 20
               i32.add
-              i32.const 1048688
+              i32.const 1048692
               local.get 0
               call $_ZN4core3fmt5write17hde0916006d41451aE
               br_if 3 (;@2;)
@@ -62384,13 +62384,13 @@
         call $_ZN5alloc5alloc18handle_alloc_error17hefd5b15021f65c72E
         unreachable
       end
-      i32.const 1048756
+      i32.const 1048760
       i32.const 51
       local.get 2
       i32.const 24
       i32.add
-      i32.const 1048808
-      i32.const 1048848
+      i32.const 1048812
+      i32.const 1048852
       call $_ZN4core6result13unwrap_failed17hcf1901b89327a38aE
       unreachable
     end
@@ -62839,7 +62839,7 @@
         end
         local.get 1
         i32.load offset=12
-        call $_ZN4core3ptr71drop_in_place$LT$wasmparser_nostd..binary_reader..BinaryReaderError$GT$17h02eddda50efba3ddE
+        call $_ZN4core3ptr71drop_in_place$LT$wasmparser_nostd..binary_reader..BinaryReaderError$GT$17h1105c73f15c24f31E
       end
       local.get 2
       i32.const 2
@@ -64385,8 +64385,8 @@
                                                                                                                                 local.get 3
                                                                                                                                 i32.const 1312
                                                                                                                                 i32.add
-                                                                                                                                i32.const 1062184
-                                                                                                                                i32.const 1064536
+                                                                                                                                i32.const 1062188
+                                                                                                                                i32.const 1064540
                                                                                                                                 call $_ZN4core6result13unwrap_failed17hcf1901b89327a38aE
                                                                                                                                 unreachable
                                                                                                                               end
@@ -65160,7 +65160,7 @@
                                                                                                     i32.const 1
                                                                                                     i32.store offset=1028
                                                                                                     local.get 3
-                                                                                                    i32.const 1054344
+                                                                                                    i32.const 1054348
                                                                                                     i32.store offset=1024
                                                                                                     local.get 3
                                                                                                     i32.const 1085728
@@ -65168,7 +65168,7 @@
                                                                                                     local.get 3
                                                                                                     i32.const 1024
                                                                                                     i32.add
-                                                                                                    i32.const 1054352
+                                                                                                    i32.const 1054356
                                                                                                     call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
                                                                                                     unreachable
                                                                                                   end
@@ -71858,7 +71858,7 @@
                                                                                                           i32.load offset=2012
                                                                                                           local.tee 10
                                                                                                           local.get 7
-                                                                                                          i32.const 1058004
+                                                                                                          i32.const 1058008
                                                                                                           call $_ZN84_$LT$alloc..vec..Vec$LT$T$C$A$GT$$u20$as$u20$core..ops..index..IndexMut$LT$I$GT$$GT$9index_mut17h0bdbd5235e4124f4E
                                                                                                           local.set 7
                                                                                                           block  ;; label = @52
@@ -72097,7 +72097,7 @@
                                                                                                                 br_if 0 (;@54;)
                                                                                                                 local.get 11
                                                                                                                 local.get 8
-                                                                                                                i32.const 1056336
+                                                                                                                i32.const 1056340
                                                                                                                 call $_ZN4core9panicking18panic_bounds_check17h365341762aad271aE
                                                                                                                 unreachable
                                                                                                               end
@@ -72244,7 +72244,7 @@
                                                                                                         i32.const 1
                                                                                                         i32.store offset=1684
                                                                                                         local.get 3
-                                                                                                        i32.const 1056244
+                                                                                                        i32.const 1056248
                                                                                                         i32.store offset=1680
                                                                                                         i32.const 1
                                                                                                         local.get 3
@@ -72254,7 +72254,7 @@
                                                                                                         local.get 3
                                                                                                         i32.const 1680
                                                                                                         i32.add
-                                                                                                        i32.const 1056252
+                                                                                                        i32.const 1056256
                                                                                                         call $_ZN4core9panicking13assert_failed17h7c70337f6a7ca80bE
                                                                                                         unreachable
                                                                                                       end
@@ -72267,7 +72267,7 @@
                                                                                                       i32.const 1
                                                                                                       i32.store offset=1684
                                                                                                       local.get 3
-                                                                                                      i32.const 1056312
+                                                                                                      i32.const 1056316
                                                                                                       i32.store offset=1680
                                                                                                       local.get 3
                                                                                                       i32.const 1085728
@@ -72275,7 +72275,7 @@
                                                                                                       local.get 3
                                                                                                       i32.const 1680
                                                                                                       i32.add
-                                                                                                      i32.const 1056320
+                                                                                                      i32.const 1056324
                                                                                                       call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
                                                                                                       unreachable
                                                                                                     end
@@ -72294,7 +72294,7 @@
                                                                                                     i32.const 1
                                                                                                     i32.store offset=1684
                                                                                                     local.get 3
-                                                                                                    i32.const 1058248
+                                                                                                    i32.const 1058252
                                                                                                     i32.store offset=1680
                                                                                                     local.get 3
                                                                                                     i32.const 32
@@ -72312,7 +72312,7 @@
                                                                                                     local.get 3
                                                                                                     i32.const 1680
                                                                                                     i32.add
-                                                                                                    i32.const 1058256
+                                                                                                    i32.const 1058260
                                                                                                     call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
                                                                                                     unreachable
                                                                                                   end
@@ -72542,7 +72542,7 @@
                                                                                         local.get 3
                                                                                         i32.const 1680
                                                                                         i32.add
-                                                                                        i32.const 1057988
+                                                                                        i32.const 1057992
                                                                                         call $_ZN4core9panicking13assert_failed17h7c70337f6a7ca80bE
                                                                                         unreachable
                                                                                       end
@@ -72555,7 +72555,7 @@
                                                                                       i32.const 2
                                                                                       i32.store offset=1684
                                                                                       local.get 3
-                                                                                      i32.const 1056380
+                                                                                      i32.const 1056384
                                                                                       i32.store offset=1680
                                                                                       local.get 3
                                                                                       i32.const 33
@@ -72573,7 +72573,7 @@
                                                                                       local.get 3
                                                                                       i32.const 1680
                                                                                       i32.add
-                                                                                      i32.const 1056396
+                                                                                      i32.const 1056400
                                                                                       call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
                                                                                       unreachable
                                                                                     end
@@ -72701,7 +72701,7 @@
                                                                 end
                                                                 local.get 7
                                                                 local.get 8
-                                                                i32.const 1057508
+                                                                i32.const 1057512
                                                                 call $_ZN4core9panicking18panic_bounds_check17h365341762aad271aE
                                                                 unreachable
                                                               end
@@ -73526,7 +73526,7 @@
                                                 i32.const 1
                                                 i32.store offset=1028
                                                 local.get 3
-                                                i32.const 1054952
+                                                i32.const 1054956
                                                 i32.store offset=1024
                                                 local.get 3
                                                 i32.const 1085728
@@ -73534,7 +73534,7 @@
                                                 local.get 3
                                                 i32.const 1024
                                                 i32.add
-                                                i32.const 1054960
+                                                i32.const 1054964
                                                 call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
                                                 unreachable
                                               end
@@ -74347,7 +74347,7 @@
                                                 i32.const 1
                                                 i32.store offset=1028
                                                 local.get 3
-                                                i32.const 1054780
+                                                i32.const 1054784
                                                 i32.store offset=1024
                                                 local.get 3
                                                 i32.const 1085728
@@ -74355,7 +74355,7 @@
                                                 local.get 3
                                                 i32.const 1024
                                                 i32.add
-                                                i32.const 1054876
+                                                i32.const 1054880
                                                 call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
                                                 unreachable
                                               end
@@ -74874,7 +74874,7 @@
                                         i32.const 2
                                         i32.store offset=1028
                                         local.get 3
-                                        i32.const 1054844
+                                        i32.const 1054848
                                         i32.store offset=1024
                                         local.get 3
                                         i32.const 35
@@ -74897,7 +74897,7 @@
                                         local.get 3
                                         i32.const 1024
                                         i32.add
-                                        i32.const 1054860
+                                        i32.const 1054864
                                         call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
                                         unreachable
                                       end
@@ -75947,7 +75947,7 @@
                                                                         local.tee 31
                                                                         local.get 15
                                                                         local.get 20
-                                                                        i32.const 1064128
+                                                                        i32.const 1064132
                                                                         call $_ZN106_$LT$core..ops..range..Range$LT$usize$GT$$u20$as$u20$core..slice..index..SliceIndex$LT$$u5b$T$u5d$$GT$$GT$9index_mut17h0915d75d1e40d48fE
                                                                         i32.const 0
                                                                         local.set 7
@@ -75965,7 +75965,7 @@
                                                                         i32.load offset=256
                                                                         local.tee 6
                                                                         local.get 10
-                                                                        i32.const 1063984
+                                                                        i32.const 1063988
                                                                         call $_ZN106_$LT$core..ops..range..Range$LT$usize$GT$$u20$as$u20$core..slice..index..SliceIndex$LT$$u5b$T$u5d$$GT$$GT$9index_mut17h0915d75d1e40d48fE
                                                                         local.get 3
                                                                         i32.load offset=252
@@ -75989,7 +75989,7 @@
                                                                         local.tee 6
                                                                         i32.sub
                                                                         local.get 10
-                                                                        i32.const 1064000
+                                                                        i32.const 1064004
                                                                         call $_ZN106_$LT$core..ops..range..Range$LT$usize$GT$$u20$as$u20$core..slice..index..SliceIndex$LT$$u5b$T$u5d$$GT$$GT$9index_mut17h0915d75d1e40d48fE
                                                                         local.get 3
                                                                         i32.load offset=240
@@ -76079,13 +76079,13 @@
                                                                           i32.const -1
                                                                           i32.add
                                                                           local.get 24
-                                                                          i32.const 1064032
+                                                                          i32.const 1064036
                                                                           call $_ZN4core9panicking18panic_bounds_check17h365341762aad271aE
                                                                           unreachable
                                                                         end
                                                                         local.get 12
                                                                         local.get 12
-                                                                        i32.const 1064016
+                                                                        i32.const 1064020
                                                                         call $_ZN4core9panicking18panic_bounds_check17h365341762aad271aE
                                                                         unreachable
                                                                       end
@@ -76124,7 +76124,7 @@
                                                                             local.tee 31
                                                                             local.get 15
                                                                             local.get 20
-                                                                            i32.const 1064272
+                                                                            i32.const 1064276
                                                                             call $_ZN106_$LT$core..ops..range..Range$LT$usize$GT$$u20$as$u20$core..slice..index..SliceIndex$LT$$u5b$T$u5d$$GT$$GT$9index_mut17h0915d75d1e40d48fE
                                                                             local.get 3
                                                                             i32.load offset=232
@@ -76285,7 +76285,7 @@
                                                                                 local.get 24
                                                                                 local.get 11
                                                                                 local.get 12
-                                                                                i32.const 1064144
+                                                                                i32.const 1064148
                                                                                 call $_ZN125_$LT$core..slice..sort..merge_sort..RunVec$LT$RunAllocF$C$RunDeallocF$GT$$u20$as$u20$core..ops..index..Index$LT$usize$GT$$GT$5index17h49d0bfd73aad56ebE
                                                                                 local.tee 8
                                                                                 i32.load
@@ -76302,7 +76302,7 @@
                                                                                 i32.const 1
                                                                                 i32.add
                                                                                 local.tee 14
-                                                                                i32.const 1064160
+                                                                                i32.const 1064164
                                                                                 call $_ZN125_$LT$core..slice..sort..merge_sort..RunVec$LT$RunAllocF$C$RunDeallocF$GT$$u20$as$u20$core..ops..index..Index$LT$usize$GT$$GT$5index17h49d0bfd73aad56ebE
                                                                                 local.tee 8
                                                                                 i32.load offset=4
@@ -76312,7 +76312,7 @@
                                                                                 i32.add
                                                                                 local.get 15
                                                                                 local.get 20
-                                                                                i32.const 1064176
+                                                                                i32.const 1064180
                                                                                 call $_ZN106_$LT$core..ops..range..Range$LT$usize$GT$$u20$as$u20$core..slice..index..SliceIndex$LT$$u5b$T$u5d$$GT$$GT$9index_mut17h0915d75d1e40d48fE
                                                                                 local.get 3
                                                                                 i32.load offset=224
@@ -76553,7 +76553,7 @@
                                                                               i32.const 1
                                                                               i32.store offset=1028
                                                                               local.get 3
-                                                                              i32.const 1063896
+                                                                              i32.const 1063900
                                                                               i32.store offset=1024
                                                                               local.get 3
                                                                               i32.const 1085728
@@ -76561,7 +76561,7 @@
                                                                               local.get 3
                                                                               i32.const 1024
                                                                               i32.add
-                                                                              i32.const 1064192
+                                                                              i32.const 1064196
                                                                               call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
                                                                               unreachable
                                                                             end
@@ -76574,7 +76574,7 @@
                                                                             i32.const 1
                                                                             i32.store offset=1028
                                                                             local.get 3
-                                                                            i32.const 1063896
+                                                                            i32.const 1063900
                                                                             i32.store offset=1024
                                                                             local.get 3
                                                                             i32.const 1085728
@@ -76582,19 +76582,19 @@
                                                                             local.get 3
                                                                             i32.const 1024
                                                                             i32.add
-                                                                            i32.const 1064256
+                                                                            i32.const 1064260
                                                                             call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
                                                                             unreachable
                                                                           end
                                                                           i32.const 1085860
                                                                           i32.const 43
-                                                                          i32.const 1064240
+                                                                          i32.const 1064244
                                                                           call $_ZN4core9panicking5panic17hdbe31037f0d3cf26E
                                                                           unreachable
                                                                         end
-                                                                        i32.const 1064288
+                                                                        i32.const 1064292
                                                                         i32.const 44
-                                                                        i32.const 1064332
+                                                                        i32.const 1064336
                                                                         call $_ZN4core9panicking5panic17hdbe31037f0d3cf26E
                                                                         unreachable
                                                                       end
@@ -76609,13 +76609,13 @@
                                                                   end
                                                                   i32.const 1085860
                                                                   i32.const 43
-                                                                  i32.const 1064224
+                                                                  i32.const 1064228
                                                                   call $_ZN4core9panicking5panic17hdbe31037f0d3cf26E
                                                                   unreachable
                                                                 end
                                                                 i32.const 1085860
                                                                 i32.const 43
-                                                                i32.const 1064208
+                                                                i32.const 1064212
                                                                 call $_ZN4core9panicking5panic17hdbe31037f0d3cf26E
                                                                 unreachable
                                                               end
@@ -77056,9 +77056,9 @@
                                                                       i32.store offset=888
                                                                       br 13 (;@20;)
                                                                     end
-                                                                    i32.const 1053096
+                                                                    i32.const 1053100
                                                                     i32.const 25
-                                                                    i32.const 1053124
+                                                                    i32.const 1053128
                                                                     call $_ZN4core9panicking5panic17hdbe31037f0d3cf26E
                                                                     unreachable
                                                                   end
@@ -77068,9 +77068,9 @@
                                                                   call $_ZN4core9panicking5panic17hdbe31037f0d3cf26E
                                                                   unreachable
                                                                 end
-                                                                i32.const 1053039
+                                                                i32.const 1053043
                                                                 i32.const 39
-                                                                i32.const 1053080
+                                                                i32.const 1053084
                                                                 call $_ZN4core9panicking5panic17hdbe31037f0d3cf26E
                                                                 unreachable
                                                               end
@@ -77320,7 +77320,7 @@
                                                       i32.const 1
                                                       i32.store offset=1028
                                                       local.get 3
-                                                      i32.const 1054780
+                                                      i32.const 1054784
                                                       i32.store offset=1024
                                                       local.get 3
                                                       i32.const 1085728
@@ -77328,7 +77328,7 @@
                                                       local.get 3
                                                       i32.const 1024
                                                       i32.add
-                                                      i32.const 1054788
+                                                      i32.const 1054792
                                                       call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
                                                       unreachable
                                                     end
@@ -78043,7 +78043,7 @@
                                 i32.const 1
                                 i32.store offset=1028
                                 local.get 3
-                                i32.const 1054704
+                                i32.const 1054708
                                 i32.store offset=1024
                                 i32.const 0
                                 local.get 3
@@ -78055,7 +78055,7 @@
                                 local.get 3
                                 i32.const 1024
                                 i32.add
-                                i32.const 1054712
+                                i32.const 1054716
                                 call $_ZN4core9panicking13assert_failed17h7c70337f6a7ca80bE
                                 unreachable
                               end
@@ -78866,7 +78866,7 @@
                           i32.const 1
                           i32.store offset=1028
                           local.get 3
-                          i32.const 1054616
+                          i32.const 1054620
                           i32.store offset=1024
                           i32.const 0
                           local.get 3
@@ -78878,7 +78878,7 @@
                           local.get 3
                           i32.const 1024
                           i32.add
-                          i32.const 1054624
+                          i32.const 1054628
                           call $_ZN4core9panicking13assert_failed17h7c70337f6a7ca80bE
                           unreachable
                         end
@@ -79241,7 +79241,7 @@
                               i32.const 1
                               i32.store offset=1028
                               local.get 3
-                              i32.const 1054532
+                              i32.const 1054536
                               i32.store offset=1024
                               i32.const 0
                               local.get 3
@@ -79253,7 +79253,7 @@
                               local.get 3
                               i32.const 1024
                               i32.add
-                              i32.const 1054540
+                              i32.const 1054544
                               call $_ZN4core9panicking13assert_failed17h7c70337f6a7ca80bE
                               unreachable
                             end
@@ -79608,7 +79608,7 @@
                               i64.const 32
                               i64.shr_u
                               i32.wrap_i64
-                              i32.const 1054384
+                              i32.const 1054388
                               call $_ZN81_$LT$alloc..vec..Vec$LT$T$C$A$GT$$u20$as$u20$core..ops..index..Index$LT$I$GT$$GT$5index17h97dafbad2be9303bE
                               local.tee 8
                               i32.load
@@ -79718,7 +79718,7 @@
                         i32.const 1
                         i32.store offset=1028
                         local.get 3
-                        i32.const 1054456
+                        i32.const 1054460
                         i32.store offset=1024
                         i32.const 0
                         local.get 3
@@ -79730,7 +79730,7 @@
                         local.get 3
                         i32.const 1024
                         i32.add
-                        i32.const 1054464
+                        i32.const 1054468
                         call $_ZN4core9panicking13assert_failed17h7c70337f6a7ca80bE
                         unreachable
                       end
@@ -80410,7 +80410,7 @@
                                               i32.const 1
                                               i32.store offset=524
                                               local.get 3
-                                              i32.const 1062384
+                                              i32.const 1062388
                                               i32.store offset=520
                                               local.get 3
                                               i32.const 36
@@ -80428,7 +80428,7 @@
                                               local.get 3
                                               i32.const 520
                                               i32.add
-                                              i32.const 1062420
+                                              i32.const 1062424
                                               call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
                                               unreachable
                                             end
@@ -80554,7 +80554,7 @@
                                               local.get 20
                                               i32.load
                                               local.get 6
-                                              i32.const 1054368
+                                              i32.const 1054372
                                               call $_ZN81_$LT$alloc..vec..Vec$LT$T$C$A$GT$$u20$as$u20$core..ops..index..Index$LT$I$GT$$GT$5index17h97dafbad2be9303bE
                                               local.tee 8
                                               i32.load
@@ -86601,7 +86601,7 @@
     i32.const 3
     i32.store offset=12
     local.get 2
-    i32.const 1057596
+    i32.const 1057600
     i32.store offset=8
     local.get 2
     local.get 2
@@ -86622,7 +86622,7 @@
     local.get 2
     i32.const 8
     i32.add
-    i32.const 1057620
+    i32.const 1057624
     call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
     unreachable)
   (func $_ZN16wasmparser_nostd9validator5State15ensure_parsable17h27293b6b09999047E (type 3) (param i32 i32) (result i32)
@@ -86859,7 +86859,7 @@
         br_if 0 (;@2;)
         local.get 1
         i32.load
-        call $_ZN4core3ptr71drop_in_place$LT$wasmparser_nostd..binary_reader..BinaryReaderError$GT$17h02eddda50efba3ddE
+        call $_ZN4core3ptr71drop_in_place$LT$wasmparser_nostd..binary_reader..BinaryReaderError$GT$17h1105c73f15c24f31E
       end
       local.get 2
       i32.const 6
@@ -86954,7 +86954,7 @@
         br_if 0 (;@2;)
         local.get 1
         i32.load offset=8
-        call $_ZN4core3ptr71drop_in_place$LT$wasmparser_nostd..binary_reader..BinaryReaderError$GT$17h02eddda50efba3ddE
+        call $_ZN4core3ptr71drop_in_place$LT$wasmparser_nostd..binary_reader..BinaryReaderError$GT$17h1105c73f15c24f31E
       end
       local.get 2
       br_if 0 (;@1;)
@@ -88176,13 +88176,13 @@
       i64.const 9
       call $_ZN16fluentbase_rwasm6engine12func_builder5error16TranslationError3new17h3963387448d06d6bE
       i32.store offset=12
-      i32.const 1060375
+      i32.const 1060379
       i32.const 29
       local.get 2
       i32.const 12
       i32.add
-      i32.const 1060300
-      i32.const 1060404
+      i32.const 1060304
+      i32.const 1060408
       call $_ZN4core6result13unwrap_failed17hcf1901b89327a38aE
       unreachable
     end
@@ -88350,7 +88350,7 @@
     i32.add
     local.get 1
     i32.load offset=4
-    i32.const 1062260
+    i32.const 1062264
     call $_ZN106_$LT$core..ops..range..Range$LT$usize$GT$$u20$as$u20$core..slice..index..SliceIndex$LT$$u5b$T$u5d$$GT$$GT$5index17he5a3449f8e2f8a43E
     local.get 2
     i32.load offset=12
@@ -88418,7 +88418,7 @@
     i32.const 2
     i32.store offset=12
     local.get 2
-    i32.const 1058348
+    i32.const 1058352
     i32.store offset=8
     local.get 2
     i32.const 4
@@ -88439,7 +88439,7 @@
     local.get 2
     i32.const 8
     i32.add
-    i32.const 1058412
+    i32.const 1058416
     call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
     unreachable)
   (func $_ZN16fluentbase_rwasm6engine12func_builder10translator14FuncTranslator21bump_fuel_consumption17hba9a9483cf62eda3E (type 30) (param i32 i64) (result i32)
@@ -88480,7 +88480,7 @@
           i32.load
           local.get 2
           i32.load offset=4
-          i32.const 1058020
+          i32.const 1058024
           call $_ZN84_$LT$alloc..vec..Vec$LT$T$C$A$GT$$u20$as$u20$core..ops..index..IndexMut$LT$I$GT$$GT$9index_mut17h0bdbd5235e4124f4E
           local.tee 0
           i32.load16_u
@@ -88523,7 +88523,7 @@
         i32.const 1
         i32.store offset=20
         local.get 2
-        i32.const 1053220
+        i32.const 1053224
         i32.store offset=16
         local.get 2
         i32.const 9
@@ -88541,7 +88541,7 @@
         local.get 2
         i32.const 16
         i32.add
-        i32.const 1053228
+        i32.const 1053232
         call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
         unreachable
       end
@@ -88758,7 +88758,7 @@
       br_if 0 (;@1;)
       local.get 2
       local.get 1
-      i32.const 1058192
+      i32.const 1058196
       call $_ZN4core9panicking18panic_bounds_check17h365341762aad271aE
       unreachable
     end
@@ -88896,7 +88896,7 @@
         i32.const 3
         i32.store offset=44
         local.get 2
-        i32.const 1058084
+        i32.const 1058088
         i32.store offset=40
         local.get 2
         i32.const 38
@@ -88949,7 +88949,7 @@
       i32.const 1
       i32.store offset=44
       local.get 2
-      i32.const 1058144
+      i32.const 1058148
       i32.store offset=40
       local.get 2
       i32.const 38
@@ -89657,7 +89657,7 @@
                                                                                                                                                                                                                                                                                                                                                                                                                                                           i32.const 1
                                                                                                                                                                                                                                                                                                                                                                                                                                                           i32.store offset=596
                                                                                                                                                                                                                                                                                                                                                                                                                                                           local.get 3
-                                                                                                                                                                                                                                                                                                                                                                                                                                                          i32.const 1061088
+                                                                                                                                                                                                                                                                                                                                                                                                                                                          i32.const 1061092
                                                                                                                                                                                                                                                                                                                                                                                                                                                           i32.store offset=592
                                                                                                                                                                                                                                                                                                                                                                                                                                                           local.get 3
                                                                                                                                                                                                                                                                                                                                                                                                                                                           i32.const 39
@@ -89675,7 +89675,7 @@
                                                                                                                                                                                                                                                                                                                                                                                                                                                           local.get 3
                                                                                                                                                                                                                                                                                                                                                                                                                                                           i32.const 592
                                                                                                                                                                                                                                                                                                                                                                                                                                                           i32.add
-                                                                                                                                                                                                                                                                                                                                                                                                                                                          i32.const 1061096
+                                                                                                                                                                                                                                                                                                                                                                                                                                                          i32.const 1061100
                                                                                                                                                                                                                                                                                                                                                                                                                                                           call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
                                                                                                                                                                                                                                                                                                                                                                                                                                                           unreachable
                                                                                                                                                                                                                                                                                                                                                                                                                                                         end
@@ -90344,9 +90344,9 @@
                                                                                                                                                                                                                                                                                                                                                                                                                                       local.set 4
                                                                                                                                                                                                                                                                                                                                                                                                                                       br 58 (;@151;)
                                                                                                                                                                                                                                                                                                                                                                                                                                     end
-                                                                                                                                                                                                                                                                                                                                                                                                                                    i32.const 1059244
+                                                                                                                                                                                                                                                                                                                                                                                                                                    i32.const 1059248
                                                                                                                                                                                                                                                                                                                                                                                                                                     i32.const 57
-                                                                                                                                                                                                                                                                                                                                                                                                                                    i32.const 1059304
+                                                                                                                                                                                                                                                                                                                                                                                                                                    i32.const 1059308
                                                                                                                                                                                                                                                                                                                                                                                                                                     call $_ZN4core9panicking5panic17hdbe31037f0d3cf26E
                                                                                                                                                                                                                                                                                                                                                                                                                                     unreachable
                                                                                                                                                                                                                                                                                                                                                                                                                                   end
@@ -93714,7 +93714,7 @@
                                                                                                                                                                                                                                                                                                                                                               end
                                                                                                                                                                                                                                                                                                                                                               local.get 5
                                                                                                                                                                                                                                                                                                                                                               local.get 4
-                                                                                                                                                                                                                                                                                                                                                              i32.const 1054280
+                                                                                                                                                                                                                                                                                                                                                              i32.const 1054284
                                                                                                                                                                                                                                                                                                                                                               call $_ZN4core9panicking18panic_bounds_check17h365341762aad271aE
                                                                                                                                                                                                                                                                                                                                                               unreachable
                                                                                                                                                                                                                                                                                                                                                             end
@@ -95422,7 +95422,7 @@
                                                                                                                                                                                                                                                                                                                                   i32.const 1
                                                                                                                                                                                                                                                                                                                                   i32.store offset=556
                                                                                                                                                                                                                                                                                                                                   local.get 3
-                                                                                                                                                                                                                                                                                                                                  i32.const 1061184
+                                                                                                                                                                                                                                                                                                                                  i32.const 1061188
                                                                                                                                                                                                                                                                                                                                   i32.store offset=552
                                                                                                                                                                                                                                                                                                                                   local.get 3
                                                                                                                                                                                                                                                                                                                                   i32.const 17
@@ -95440,7 +95440,7 @@
                                                                                                                                                                                                                                                                                                                                   local.get 3
                                                                                                                                                                                                                                                                                                                                   i32.const 552
                                                                                                                                                                                                                                                                                                                                   i32.add
-                                                                                                                                                                                                                                                                                                                                  i32.const 1061192
+                                                                                                                                                                                                                                                                                                                                  i32.const 1061196
                                                                                                                                                                                                                                                                                                                                   call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
                                                                                                                                                                                                                                                                                                                                   unreachable
                                                                                                                                                                                                                                                                                                                                 end
@@ -96805,7 +96805,7 @@
                                                                                                                                                                                                                                                                                                               i32.const 1
                                                                                                                                                                                                                                                                                                               i32.store offset=620
                                                                                                                                                                                                                                                                                                               local.get 3
-                                                                                                                                                                                                                                                                                                              i32.const 1059172
+                                                                                                                                                                                                                                                                                                              i32.const 1059176
                                                                                                                                                                                                                                                                                                               i32.store offset=616
                                                                                                                                                                                                                                                                                                               local.get 3
                                                                                                                                                                                                                                                                                                               i32.const 680
@@ -103779,7 +103779,7 @@
                                 i32.const 1
                                 i32.store offset=620
                                 local.get 3
-                                i32.const 1059556
+                                i32.const 1059560
                                 i32.store offset=616
                                 local.get 3
                                 i32.const 63
@@ -103797,7 +103797,7 @@
                                 local.get 3
                                 i32.const 616
                                 i32.add
-                                i32.const 1059564
+                                i32.const 1059568
                                 call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
                                 unreachable
                               end
@@ -103821,7 +103821,7 @@
                             i32.const 1
                             i32.store offset=620
                             local.get 3
-                            i32.const 1059640
+                            i32.const 1059644
                             i32.store offset=616
                             local.get 3
                             i32.const 64
@@ -103839,7 +103839,7 @@
                             local.get 3
                             i32.const 616
                             i32.add
-                            i32.const 1059648
+                            i32.const 1059652
                             call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
                             unreachable
                           end
@@ -104224,7 +104224,7 @@
               i32.const 1
               i32.store offset=620
               local.get 3
-              i32.const 1059388
+              i32.const 1059392
               i32.store offset=616
               local.get 3
               i32.const 1085728
@@ -104232,7 +104232,7 @@
               local.get 3
               i32.const 616
               i32.add
-              i32.const 1059396
+              i32.const 1059400
               call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
               unreachable
             end
@@ -105103,8 +105103,8 @@
                 local.get 2
                 i32.const 88
                 i32.add
-                i32.const 1064428
-                i32.const 1064520
+                i32.const 1064432
+                i32.const 1064524
                 call $_ZN4core6result13unwrap_failed17hcf1901b89327a38aE
                 unreachable
               end
@@ -107032,7 +107032,7 @@
                       i32.const 1
                       i32.store offset=308
                       local.get 2
-                      i32.const 1064756
+                      i32.const 1064760
                       i32.store offset=304
                       local.get 2
                       i32.const 25
@@ -107048,7 +107048,7 @@
                       local.get 2
                       i32.const 304
                       i32.add
-                      i32.const 1064764
+                      i32.const 1064768
                       call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
                       unreachable
                     end
@@ -107916,7 +107916,7 @@
                 i32.const 1
                 i32.store offset=44
                 local.get 2
-                i32.const 1055536
+                i32.const 1055540
                 i32.store offset=40
                 local.get 2
                 i32.const 1085728
@@ -107924,7 +107924,7 @@
                 local.get 2
                 i32.const 40
                 i32.add
-                i32.const 1055572
+                i32.const 1055576
                 call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
                 unreachable
               end
@@ -108109,7 +108109,7 @@
             local.tee 2
             local.get 0
             local.get 1
-            i32.const 1064348
+            i32.const 1064352
             call $_ZN106_$LT$core..ops..range..Range$LT$usize$GT$$u20$as$u20$core..slice..index..SliceIndex$LT$$u5b$T$u5d$$GT$$GT$9index_mut17h0915d75d1e40d48fE
             local.get 3
             i32.load offset=4
@@ -108235,9 +108235,9 @@
         br 0 (;@2;)
       end
     end
-    i32.const 1064364
+    i32.const 1064368
     i32.const 46
-    i32.const 1064412
+    i32.const 1064416
     call $_ZN4core9panicking5panic17hdbe31037f0d3cf26E
     unreachable)
   (func $_ZN125_$LT$core..slice..sort..merge_sort..RunVec$LT$RunAllocF$C$RunDeallocF$GT$$u20$as$u20$core..ops..index..Index$LT$usize$GT$$GT$5index17h49d0bfd73aad56ebE (type 7) (param i32 i32 i32 i32) (result i32)
@@ -108261,7 +108261,7 @@
       i32.const 1
       i32.store offset=12
       local.get 4
-      i32.const 1063896
+      i32.const 1063900
       i32.store offset=8
       local.get 4
       i32.const 1085728
@@ -110164,13 +110164,13 @@
                     select
                     br_table 1 (;@7;) 0 (;@8;) 2 (;@6;) 1 (;@7;)
                   end
-                  i32.const 1061308
+                  i32.const 1061312
                   i32.const 57
                   local.get 2
                   i32.const 8
                   i32.add
-                  i32.const 1061208
-                  i32.const 1061368
+                  i32.const 1061212
+                  i32.const 1061372
                   call $_ZN4core6result13unwrap_failed17hcf1901b89327a38aE
                   unreachable
                 end
@@ -110223,7 +110223,7 @@
           i32.const 1
           i32.store offset=12
           local.get 2
-          i32.const 1061512
+          i32.const 1061516
           i32.store offset=8
           local.get 2
           i32.const 1085728
@@ -110231,7 +110231,7 @@
           local.get 2
           i32.const 8
           i32.add
-          i32.const 1061520
+          i32.const 1061524
           call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
           unreachable
         end
@@ -110244,7 +110244,7 @@
         i32.const 1
         i32.store offset=12
         local.get 2
-        i32.const 1061588
+        i32.const 1061592
         i32.store offset=8
         local.get 2
         i32.const 1085728
@@ -110252,17 +110252,17 @@
         local.get 2
         i32.const 8
         i32.add
-        i32.const 1061596
+        i32.const 1061600
         call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
         unreachable
       end
-      i32.const 1061240
+      i32.const 1061244
       i32.const 50
       local.get 2
       i32.const 8
       i32.add
-      i32.const 1061208
-      i32.const 1061292
+      i32.const 1061212
+      i32.const 1061296
       call $_ZN4core6result13unwrap_failed17hcf1901b89327a38aE
       unreachable
     end
@@ -110278,13 +110278,13 @@
     local.get 2
     local.get 6
     i32.store offset=8
-    i32.const 1061384
+    i32.const 1061388
     i32.const 59
     local.get 2
     i32.const 8
     i32.add
-    i32.const 1061224
-    i32.const 1061444
+    i32.const 1061228
+    i32.const 1061448
     call $_ZN4core6result13unwrap_failed17hcf1901b89327a38aE
     unreachable)
   (func $_ZN5alloc7raw_vec19RawVec$LT$T$C$A$GT$14grow_amortized17h5d7c2ba5d921e0fcE (type 1) (param i32 i32 i32 i32)
@@ -110508,9 +110508,9 @@
       local.get 3
       i32.le_u
       br_if 0 (;@1;)
-      i32.const 1059790
+      i32.const 1059794
       i32.const 28
-      i32.const 1059820
+      i32.const 1059824
       call $_ZN4core9panicking5panic17hdbe31037f0d3cf26E
       unreachable
     end
@@ -112052,12 +112052,12 @@
     i32.load
     i32.store offset=12
     local.get 1
-    i32.const 1058808
+    i32.const 1058812
     i32.const 9
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1058736
+    i32.const 1058740
     call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
     local.set 0
     local.get 2
@@ -112077,12 +112077,12 @@
     i32.load
     i32.store offset=12
     local.get 1
-    i32.const 1058728
+    i32.const 1058732
     i32.const 5
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1058736
+    i32.const 1058740
     call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
     local.set 0
     local.get 2
@@ -112101,12 +112101,12 @@
     local.get 0
     i32.store offset=12
     local.get 1
-    i32.const 1058752
+    i32.const 1058756
     i32.const 8
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1058736
+    i32.const 1058740
     call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
     local.set 0
     local.get 2
@@ -112129,18 +112129,18 @@
     i32.add
     i32.store offset=12
     local.get 1
-    i32.const 1058596
+    i32.const 1058600
     i32.const 13
-    i32.const 1058609
+    i32.const 1058613
     i32.const 9
     local.get 0
-    i32.const 1058680
-    i32.const 1058636
+    i32.const 1058684
+    i32.const 1058640
     i32.const 10
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1057832
+    i32.const 1057836
     call $_ZN4core3fmt9Formatter26debug_struct_field2_finish17hd61bcc2b2549c3b5E
     local.set 0
     local.get 2
@@ -112164,12 +112164,12 @@
     local.get 0
     i32.store offset=12
     local.get 1
-    i32.const 1058760
+    i32.const 1058764
     i32.const 16
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1058736
+    i32.const 1058740
     call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
     local.set 0
     local.get 2
@@ -112211,24 +112211,24 @@
                 i32.add
                 i32.store offset=12
                 local.get 1
-                i32.const 1059000
+                i32.const 1059004
                 i32.const 15
-                i32.const 1059015
+                i32.const 1059019
                 i32.const 7
                 local.get 0
-                i32.const 1059024
-                i32.const 1059040
+                i32.const 1059028
+                i32.const 1059044
                 i32.const 7
                 local.get 0
                 i32.const 4
                 i32.add
-                i32.const 1059024
-                i32.const 1059047
+                i32.const 1059028
+                i32.const 1059051
                 i32.const 5
                 local.get 2
                 i32.const 12
                 i32.add
-                i32.const 1058736
+                i32.const 1058740
                 call $_ZN4core3fmt9Formatter26debug_struct_field3_finish17h5c23943d43e5665aE
                 local.set 0
                 br 5 (;@1;)
@@ -112239,18 +112239,18 @@
               i32.add
               i32.store offset=12
               local.get 1
-              i32.const 1059052
+              i32.const 1059056
               i32.const 19
-              i32.const 1066439
+              i32.const 1066443
               i32.const 8
               local.get 0
-              i32.const 1058844
-              i32.const 1066464
+              i32.const 1058848
+              i32.const 1066468
               i32.const 6
               local.get 2
               i32.const 12
               i32.add
-              i32.const 1057864
+              i32.const 1057868
               call $_ZN4core3fmt9Formatter26debug_struct_field2_finish17hd61bcc2b2549c3b5E
               local.set 0
               br 4 (;@1;)
@@ -112261,25 +112261,25 @@
             i32.add
             i32.store offset=12
             local.get 1
-            i32.const 1059071
+            i32.const 1059075
             i32.const 17
-            i32.const 1059040
+            i32.const 1059044
             i32.const 7
             local.get 0
-            i32.const 1059024
+            i32.const 1059028
             i32.const 1078457
             i32.const 6
             local.get 2
             i32.const 12
             i32.add
-            i32.const 1058736
+            i32.const 1058740
             call $_ZN4core3fmt9Formatter26debug_struct_field2_finish17hd61bcc2b2549c3b5E
             local.set 0
             br 3 (;@1;)
           end
           local.get 1
           i32.load offset=20
-          i32.const 1059088
+          i32.const 1059092
           i32.const 15
           local.get 1
           i32.const 24
@@ -112296,25 +112296,25 @@
         i32.add
         i32.store offset=12
         local.get 1
-        i32.const 1061844
+        i32.const 1061848
         i32.const 14
         i32.const 1078809
         i32.const 2
         local.get 0
-        i32.const 1059104
-        i32.const 1063520
+        i32.const 1059108
+        i32.const 1063524
         i32.const 5
         local.get 2
         i32.const 12
         i32.add
-        i32.const 1057880
+        i32.const 1057884
         call $_ZN4core3fmt9Formatter26debug_struct_field2_finish17hd61bcc2b2549c3b5E
         local.set 0
         br 1 (;@1;)
       end
       local.get 1
       i32.load offset=20
-      i32.const 1059120
+      i32.const 1059124
       i32.const 13
       local.get 1
       i32.const 24
@@ -112342,20 +112342,20 @@
     local.tee 0
     i32.store offset=12
     local.get 1
-    i32.const 1058596
+    i32.const 1058600
     i32.const 13
-    i32.const 1058609
+    i32.const 1058613
     i32.const 9
     local.get 0
     i32.const 4
     i32.add
-    i32.const 1058620
-    i32.const 1058636
+    i32.const 1058624
+    i32.const 1058640
     i32.const 10
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1058712
+    i32.const 1058716
     call $_ZN4core3fmt9Formatter26debug_struct_field2_finish17hd61bcc2b2549c3b5E
     local.set 0
     local.get 2
@@ -112392,7 +112392,7 @@
           end
           local.get 1
           i32.load offset=20
-          i32.const 1058817
+          i32.const 1058821
           i32.const 14
           local.get 1
           i32.const 24
@@ -112409,18 +112409,18 @@
         i32.add
         i32.store offset=8
         local.get 1
-        i32.const 1058831
+        i32.const 1058835
         i32.const 12
-        i32.const 1066439
+        i32.const 1066443
         i32.const 8
         local.get 0
-        i32.const 1058844
-        i32.const 1058860
+        i32.const 1058848
+        i32.const 1058864
         i32.const 11
         local.get 2
         i32.const 8
         i32.add
-        i32.const 1057864
+        i32.const 1057868
         call $_ZN4core3fmt9Formatter26debug_struct_field2_finish17hd61bcc2b2549c3b5E
         local.set 0
         br 1 (;@1;)
@@ -112431,18 +112431,18 @@
       i32.add
       i32.store offset=12
       local.get 1
-      i32.const 1058871
+      i32.const 1058875
       i32.const 22
-      i32.const 1058893
+      i32.const 1058897
       i32.const 12
       local.get 0
-      i32.const 1058908
-      i32.const 1058924
+      i32.const 1058912
+      i32.const 1058928
       i32.const 8
       local.get 2
       i32.const 12
       i32.add
-      i32.const 1057848
+      i32.const 1057852
       call $_ZN4core3fmt9Formatter26debug_struct_field2_finish17hd61bcc2b2549c3b5E
       local.set 0
     end
@@ -112467,20 +112467,20 @@
     local.get 0
     i32.store offset=12
     local.get 1
-    i32.const 1058940
+    i32.const 1058944
     i32.const 10
-    i32.const 1058950
+    i32.const 1058954
     i32.const 7
     local.get 0
     i32.const 1
     i32.add
-    i32.const 1058844
-    i32.const 1058957
+    i32.const 1058848
+    i32.const 1058961
     i32.const 10
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1058968
+    i32.const 1058972
     call $_ZN4core3fmt9Formatter26debug_struct_field2_finish17hd61bcc2b2549c3b5E
     local.set 0
     local.get 2
@@ -112491,8 +112491,8 @@
   (func $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17ha65f3acab33edd0bE (type 3) (param i32 i32) (result i32)
     local.get 1
     i32.load offset=20
-    i32.const 1058937
-    i32.const 1058932
+    i32.const 1058941
+    i32.const 1058936
     local.get 0
     i32.load
     i32.load8_u
@@ -112520,12 +112520,12 @@
     i32.load
     i32.store offset=12
     local.get 1
-    i32.const 1058776
+    i32.const 1058780
     i32.const 13
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1058792
+    i32.const 1058796
     call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
     local.set 0
     local.get 2
@@ -112548,18 +112548,18 @@
     i32.add
     i32.store offset=12
     local.get 1
-    i32.const 1058596
+    i32.const 1058600
     i32.const 13
-    i32.const 1058609
+    i32.const 1058613
     i32.const 9
     local.get 0
-    i32.const 1058620
-    i32.const 1058636
+    i32.const 1058624
+    i32.const 1058640
     i32.const 10
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1058696
+    i32.const 1058700
     call $_ZN4core3fmt9Formatter26debug_struct_field2_finish17hd61bcc2b2549c3b5E
     local.set 0
     local.get 2
@@ -112579,12 +112579,12 @@
     i32.load
     i32.store offset=12
     local.get 1
-    i32.const 1066115
+    i32.const 1066119
     i32.const 6
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1058984
+    i32.const 1058988
     call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
     local.set 0
     local.get 2
@@ -112607,18 +112607,18 @@
     i32.add
     i32.store offset=12
     local.get 1
-    i32.const 1058596
+    i32.const 1058600
     i32.const 13
-    i32.const 1058609
+    i32.const 1058613
     i32.const 9
     local.get 0
-    i32.const 1058620
-    i32.const 1058636
+    i32.const 1058624
+    i32.const 1058640
     i32.const 10
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1058648
+    i32.const 1058652
     call $_ZN4core3fmt9Formatter26debug_struct_field2_finish17hd61bcc2b2549c3b5E
     local.set 0
     local.get 2
@@ -112646,18 +112646,18 @@
     i32.add
     i32.store offset=12
     local.get 1
-    i32.const 1058596
+    i32.const 1058600
     i32.const 13
-    i32.const 1058609
+    i32.const 1058613
     i32.const 9
     local.get 0
-    i32.const 1058620
-    i32.const 1058636
+    i32.const 1058624
+    i32.const 1058640
     i32.const 10
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1058664
+    i32.const 1058668
     call $_ZN4core3fmt9Formatter26debug_struct_field2_finish17hd61bcc2b2549c3b5E
     local.set 0
     local.get 2
@@ -112673,7 +112673,7 @@
       br_if 0 (;@1;)
       local.get 2
       local.get 1
-      i32.const 1058208
+      i32.const 1058212
       call $_ZN4core9panicking18panic_bounds_check17h365341762aad271aE
       unreachable
     end
@@ -112725,7 +112725,7 @@
       i32.const 1
       i32.store offset=20
       local.get 2
-      i32.const 1057964
+      i32.const 1057968
       i32.store offset=16
       local.get 2
       i32.const 32
@@ -112741,7 +112741,7 @@
       local.get 2
       i32.const 16
       i32.add
-      i32.const 1057972
+      i32.const 1057976
       call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
       unreachable
     end
@@ -113561,9 +113561,9 @@
         i32.ne
         br_if 1 (;@1;)
       end
-      i32.const 1065300
+      i32.const 1065304
       i32.const 61
-      i32.const 1065408
+      i32.const 1065412
       call $_ZN4core6option13expect_failed17h28f8a7f5bbeea2deE
       unreachable
     end
@@ -113633,7 +113633,7 @@
             local.get 2
             i32.const 12
             i32.add
-            i32.const 1060144
+            i32.const 1060148
             call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
             local.set 0
             br 3 (;@1;)
@@ -113649,7 +113649,7 @@
           local.get 2
           i32.const 12
           i32.add
-          i32.const 1060160
+          i32.const 1060164
           call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
           local.set 0
           br 2 (;@1;)
@@ -113663,7 +113663,7 @@
         local.get 2
         i32.const 12
         i32.add
-        i32.const 1060176
+        i32.const 1060180
         call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
         local.set 0
         br 1 (;@1;)
@@ -113679,7 +113679,7 @@
       local.get 2
       i32.const 12
       i32.add
-      i32.const 1060192
+      i32.const 1060196
       call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
       local.set 0
     end
@@ -116189,7 +116189,7 @@
       i32.const 1
       i32.store offset=20
       local.get 3
-      i32.const 1060860
+      i32.const 1060864
       i32.store offset=16
       local.get 3
       i32.const 4
@@ -116207,7 +116207,7 @@
       local.get 3
       i32.const 16
       i32.add
-      i32.const 1060868
+      i32.const 1060872
       call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
       unreachable
     end
@@ -116808,7 +116808,7 @@
           i32.const 3
           i32.store offset=28
           local.get 3
-          i32.const 1060628
+          i32.const 1060632
           i32.store offset=24
           local.get 3
           i32.const 4
@@ -116831,7 +116831,7 @@
           local.get 3
           i32.const 24
           i32.add
-          i32.const 1061008
+          i32.const 1061012
           call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
           unreachable
         end
@@ -117032,9 +117032,9 @@
       local.tee 1
       i32.ge_u
       br_if 0 (;@1;)
-      i32.const 1062148
+      i32.const 1062152
       i32.const 35
-      i32.const 1062292
+      i32.const 1062296
       call $_ZN4core9panicking5panic17hdbe31037f0d3cf26E
       unreachable
     end
@@ -117399,7 +117399,7 @@
             i32.const 1
             i32.store offset=20
             local.get 3
-            i32.const 1059480
+            i32.const 1059484
             i32.store offset=16
             local.get 3
             i32.const 64
@@ -117417,7 +117417,7 @@
             local.get 3
             i32.const 16
             i32.add
-            i32.const 1059488
+            i32.const 1059492
             call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
             unreachable
           end
@@ -117823,7 +117823,7 @@
       i32.const 3
       i32.store offset=12
       local.get 3
-      i32.const 1060968
+      i32.const 1060972
       i32.store offset=8
       local.get 3
       i32.const 4
@@ -117844,7 +117844,7 @@
       local.get 3
       i32.const 8
       i32.add
-      i32.const 1060992
+      i32.const 1060996
       call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
       unreachable
     end
@@ -117876,13 +117876,13 @@
     local.get 3
     i32.const 8
     i32.add
-    i32.const 1060316
+    i32.const 1060320
     local.get 3
     i32.const 12
     i32.add
-    i32.const 1060316
+    i32.const 1060320
     local.get 2
-    i32.const 1059228
+    i32.const 1059232
     call $_ZN4core9panicking19assert_failed_inner17h47bbfee8758cd513E
     unreachable)
   (func $_ZN5alloc3vec16Vec$LT$T$C$A$GT$4push17he1224e0c4f19e5d8E (type 4) (param i32 i32)
@@ -117921,9 +117921,9 @@
     block  ;; label = @1
       local.get 1
       br_if 0 (;@1;)
-      i32.const 1065424
+      i32.const 1065428
       i32.const 86
-      i32.const 1065512
+      i32.const 1065516
       call $_ZN4core6option13expect_failed17h28f8a7f5bbeea2deE
       unreachable
     end
@@ -131625,32 +131625,32 @@
     local.tee 0
     i32.store offset=12
     local.get 1
-    i32.const 1059964
+    i32.const 1059968
     i32.const 16
-    i32.const 1059865
+    i32.const 1059869
     i32.const 10
     local.get 0
     i32.const 8
     i32.add
-    i32.const 1059876
-    i32.const 1059892
+    i32.const 1059880
+    i32.const 1059896
     i32.const 12
     local.get 0
     i32.const 20
     i32.add
-    i32.const 1059904
-    i32.const 1059980
+    i32.const 1059908
+    i32.const 1059984
     i32.const 10
     local.get 0
     i32.const 24
     i32.add
-    i32.const 1059932
-    i32.const 1059836
+    i32.const 1059936
+    i32.const 1059840
     i32.const 12
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1059948
+    i32.const 1059952
     call $_ZN4core3fmt9Formatter26debug_struct_field4_finish17h92f7bd0d339aaf08E
     local.set 0
     local.get 2
@@ -131673,18 +131673,18 @@
     i32.add
     i32.store offset=12
     local.get 1
-    i32.const 1060102
+    i32.const 1060106
     i32.const 23
-    i32.const 1059865
+    i32.const 1059869
     i32.const 10
     local.get 0
-    i32.const 1059876
+    i32.const 1059880
     i32.const 1085008
     i32.const 4
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1060128
+    i32.const 1060132
     call $_ZN4core3fmt9Formatter26debug_struct_field2_finish17hd61bcc2b2549c3b5E
     local.set 0
     local.get 2
@@ -131752,9 +131752,9 @@
       i32.store
       return
     end
-    i32.const 1059664
+    i32.const 1059668
     i32.const 43
-    i32.const 1059752
+    i32.const 1059756
     call $_ZN4core9panicking5panic17hdbe31037f0d3cf26E
     unreachable)
   (func $_ZN16fluentbase_rwasm6engine12func_builder13control_frame12ControlFrame10block_type17hafe5be8eaf34ffd6E (type 4) (param i32 i32)
@@ -131824,7 +131824,7 @@
       br_if 0 (;@1;)
       local.get 3
       local.get 2
-      i32.const 1062276
+      i32.const 1062280
       call $_ZN4core5slice5index26slice_start_index_len_fail17h59fa6bdf0dc3c782E
       unreachable
     end
@@ -132866,12 +132866,12 @@
     i32.load
     i32.store offset=12
     local.get 1
-    i32.const 1060224
+    i32.const 1060228
     i32.const 8
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1060208
+    i32.const 1060212
     call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
     local.set 0
     local.get 2
@@ -132892,32 +132892,32 @@
     local.tee 0
     i32.store offset=12
     local.get 1
-    i32.const 1059848
+    i32.const 1059852
     i32.const 17
-    i32.const 1059865
+    i32.const 1059869
     i32.const 10
     local.get 0
     i32.const 8
     i32.add
-    i32.const 1059876
-    i32.const 1059892
+    i32.const 1059880
+    i32.const 1059896
     i32.const 12
     local.get 0
     i32.const 20
     i32.add
-    i32.const 1059904
-    i32.const 1059920
+    i32.const 1059908
+    i32.const 1059924
     i32.const 9
     local.get 0
     i32.const 24
     i32.add
-    i32.const 1059932
-    i32.const 1059836
+    i32.const 1059936
+    i32.const 1059840
     i32.const 12
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1059948
+    i32.const 1059952
     call $_ZN4core3fmt9Formatter26debug_struct_field4_finish17h92f7bd0d339aaf08E
     local.set 0
     local.get 2
@@ -132961,27 +132961,27 @@
     local.get 2
     i32.const 44
     i32.add
-    i32.const 1059948
+    i32.const 1059952
     i32.store
     local.get 2
     i32.const 36
     i32.add
-    i32.const 1060072
+    i32.const 1060076
     i32.store
     local.get 2
     i32.const 28
     i32.add
-    i32.const 1059932
+    i32.const 1059936
     i32.store
     local.get 2
     i32.const 20
     i32.add
-    i32.const 1059932
+    i32.const 1059936
     i32.store
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1059904
+    i32.const 1059908
     i32.store
     local.get 2
     local.get 0
@@ -133004,7 +133004,7 @@
     i32.add
     i32.store offset=8
     local.get 2
-    i32.const 1059876
+    i32.const 1059880
     i32.store offset=4
     local.get 2
     local.get 0
@@ -133023,7 +133023,7 @@
     local.set 0
     local.get 1
     i32.load offset=20
-    i32.const 1060088
+    i32.const 1060092
     i32.const 14
     local.get 1
     i32.const 24
@@ -133046,17 +133046,17 @@
       i32.const 56
       i32.add
       local.get 0
-      i32.const 1060024
+      i32.const 1060028
       i32.add
       i32.load
       local.get 0
-      i32.const 1060028
+      i32.const 1060032
       i32.add
       i32.load
       local.get 2
       local.get 0
       i32.add
-      i32.const 1049608
+      i32.const 1049612
       call $_ZN4core3fmt8builders11DebugStruct5field17h4af156b7662621b0E
       local.set 3
       local.get 0
@@ -133101,7 +133101,7 @@
         br_if 0 (;@2;)
         local.get 0
         i32.load offset=20
-        i32.const 1049333
+        i32.const 1049337
         i32.const 2
         local.get 0
         i32.const 24
@@ -133114,7 +133114,7 @@
       end
       local.get 0
       i32.load offset=20
-      i32.const 1049332
+      i32.const 1049336
       i32.const 1
       local.get 0
       i32.const 24
@@ -133140,26 +133140,26 @@
     local.get 0
     i32.store offset=12
     local.get 1
-    i32.const 1060232
+    i32.const 1060236
     i32.const 9
     i32.const 1077035
     i32.const 7
     local.get 0
     i32.const 12
     i32.add
-    i32.const 1060244
-    i32.const 1060260
+    i32.const 1060248
+    i32.const 1060264
     i32.const 3
     local.get 0
     i32.const 8
     i32.add
-    i32.const 1059904
-    i32.const 1060263
+    i32.const 1059908
+    i32.const 1060267
     i32.const 3
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1060268
+    i32.const 1060272
     call $_ZN4core3fmt9Formatter26debug_struct_field3_finish17h5c23943d43e5665aE
     local.set 0
     local.get 2
@@ -133183,12 +133183,12 @@
     local.get 0
     i32.store offset=12
     local.get 1
-    i32.const 1066164
+    i32.const 1066168
     i32.const 5
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1060284
+    i32.const 1060288
     call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
     local.set 0
     local.get 2
@@ -133405,7 +133405,7 @@
     i32.const 1
     i32.store offset=12
     local.get 2
-    i32.const 1060788
+    i32.const 1060792
     i32.store offset=8
     local.get 2
     i32.const 1085728
@@ -133413,16 +133413,16 @@
     local.get 2
     i32.const 8
     i32.add
-    i32.const 1060796
+    i32.const 1060800
     call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
     unreachable)
   (func $_ZN16fluentbase_rwasm6engine12func_builder10translator14FuncTranslator9max_depth17h1abc971e7e60c35dE (type 16) (param i32) (result i32)
     block  ;; label = @1
       local.get 0
       br_if 0 (;@1;)
-      i32.const 1060668
+      i32.const 1060672
       i32.const 42
-      i32.const 1060712
+      i32.const 1060716
       call $_ZN4core6option13expect_failed17h28f8a7f5bbeea2deE
       unreachable
     end
@@ -133590,7 +133590,7 @@
           i32.const 3
           i32.store offset=28
           local.get 3
-          i32.const 1060628
+          i32.const 1060632
           i32.store offset=24
           local.get 3
           i32.const 4
@@ -133613,7 +133613,7 @@
           local.get 3
           i32.const 24
           i32.add
-          i32.const 1060652
+          i32.const 1060656
           call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
           unreachable
         end
@@ -133706,7 +133706,7 @@
       i32.const 3
       i32.store offset=12
       local.get 3
-      i32.const 1065608
+      i32.const 1065612
       i32.store offset=8
       local.get 3
       i32.const 4
@@ -133727,7 +133727,7 @@
       local.get 3
       i32.const 8
       i32.add
-      i32.const 1065632
+      i32.const 1065636
       call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
       unreachable
     end
@@ -133807,7 +133807,7 @@
         i32.const 2
         i32.store offset=28
         local.get 2
-        i32.const 1060524
+        i32.const 1060528
         i32.store offset=24
         local.get 2
         i32.const 4
@@ -133830,13 +133830,13 @@
         local.get 2
         i32.const 24
         i32.add
-        i32.const 1060540
+        i32.const 1060544
         call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
         unreachable
       end
-      i32.const 1060420
+      i32.const 1060424
       i32.const 18
-      i32.const 1060440
+      i32.const 1060444
       call $_ZN4core6option13expect_failed17h28f8a7f5bbeea2deE
       unreachable
     end
@@ -133881,20 +133881,20 @@
     local.get 0
     i32.store offset=12
     local.get 1
-    i32.const 1061916
+    i32.const 1061920
     i32.const 10
-    i32.const 1061926
+    i32.const 1061930
     i32.const 13
     local.get 0
     i32.const 8
     i32.add
-    i32.const 1061940
-    i32.const 1061956
+    i32.const 1061944
+    i32.const 1061960
     i32.const 13
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1061972
+    i32.const 1061976
     call $_ZN4core3fmt9Formatter26debug_struct_field2_finish17hd61bcc2b2549c3b5E
     local.set 0
     local.get 2
@@ -133914,12 +133914,12 @@
     i32.load
     i32.store offset=12
     local.get 1
-    i32.const 1066140
+    i32.const 1066144
     i32.const 6
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1061988
+    i32.const 1061992
     call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
     local.set 0
     local.get 2
@@ -133962,12 +133962,12 @@
             i32.add
             i32.store offset=12
             local.get 1
-            i32.const 1066115
+            i32.const 1066119
             i32.const 6
             local.get 2
             i32.const 12
             i32.add
-            i32.const 1061708
+            i32.const 1061712
             call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
             local.set 0
             br 3 (;@1;)
@@ -133976,12 +133976,12 @@
           local.get 0
           i32.store offset=12
           local.get 1
-          i32.const 1066164
+          i32.const 1066168
           i32.const 5
           local.get 2
           i32.const 12
           i32.add
-          i32.const 1061724
+          i32.const 1061728
           call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
           local.set 0
           br 2 (;@1;)
@@ -133992,12 +133992,12 @@
         i32.add
         i32.store offset=12
         local.get 1
-        i32.const 1066140
+        i32.const 1066144
         i32.const 6
         local.get 2
         i32.const 12
         i32.add
-        i32.const 1061740
+        i32.const 1061744
         call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
         local.set 0
         br 1 (;@1;)
@@ -134008,12 +134008,12 @@
       i32.add
       i32.store offset=12
       local.get 1
-      i32.const 1066292
+      i32.const 1066296
       i32.const 4
       local.get 2
       i32.const 12
       i32.add
-      i32.const 1061756
+      i32.const 1061760
       call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
       local.set 0
     end
@@ -134046,12 +134046,12 @@
             i32.add
             i32.store offset=12
             local.get 1
-            i32.const 1066115
+            i32.const 1066119
             i32.const 6
             local.get 2
             i32.const 12
             i32.add
-            i32.const 1061644
+            i32.const 1061648
             call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
             local.set 0
             br 3 (;@1;)
@@ -134062,12 +134062,12 @@
           i32.add
           i32.store offset=12
           local.get 1
-          i32.const 1066164
+          i32.const 1066168
           i32.const 5
           local.get 2
           i32.const 12
           i32.add
-          i32.const 1061660
+          i32.const 1061664
           call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
           local.set 0
           br 2 (;@1;)
@@ -134078,12 +134078,12 @@
         i32.add
         i32.store offset=12
         local.get 1
-        i32.const 1066140
+        i32.const 1066144
         i32.const 6
         local.get 2
         i32.const 12
         i32.add
-        i32.const 1061676
+        i32.const 1061680
         call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
         local.set 0
         br 1 (;@1;)
@@ -134094,12 +134094,12 @@
       i32.add
       i32.store offset=12
       local.get 1
-      i32.const 1066292
+      i32.const 1066296
       i32.const 4
       local.get 2
       i32.const 12
       i32.add
-      i32.const 1061692
+      i32.const 1061696
       call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
       local.set 0
     end
@@ -134120,14 +134120,14 @@
     i32.load
     i32.store offset=12
     local.get 1
-    i32.const 1061612
+    i32.const 1061616
     i32.const 12
-    i32.const 1061624
+    i32.const 1061628
     i32.const 4
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1061628
+    i32.const 1061632
     call $_ZN4core3fmt9Formatter26debug_struct_field1_finish17h2080ea68b25fc420E
     local.set 0
     local.get 2
@@ -134147,12 +134147,12 @@
     i32.load
     i32.store offset=12
     local.get 1
-    i32.const 1061891
+    i32.const 1061895
     i32.const 9
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1061900
+    i32.const 1061904
     call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
     local.set 0
     local.get 2
@@ -134193,7 +134193,7 @@
                 end
                 local.get 1
                 i32.load offset=20
-                i32.const 1061772
+                i32.const 1061776
                 i32.const 21
                 local.get 1
                 i32.const 24
@@ -134206,7 +134206,7 @@
               end
               local.get 1
               i32.load offset=20
-              i32.const 1061793
+              i32.const 1061797
               i32.const 17
               local.get 1
               i32.const 24
@@ -134219,7 +134219,7 @@
             end
             local.get 1
             i32.load offset=20
-            i32.const 1061810
+            i32.const 1061814
             i32.const 17
             local.get 1
             i32.const 24
@@ -134232,7 +134232,7 @@
           end
           local.get 1
           i32.load offset=20
-          i32.const 1061827
+          i32.const 1061831
           i32.const 17
           local.get 1
           i32.const 24
@@ -134249,25 +134249,25 @@
         i32.add
         i32.store offset=12
         local.get 1
-        i32.const 1061844
+        i32.const 1061848
         i32.const 14
         i32.const 1078809
         i32.const 2
         local.get 0
-        i32.const 1061860
-        i32.const 1063520
+        i32.const 1061864
+        i32.const 1063524
         i32.const 5
         local.get 2
         i32.const 12
         i32.add
-        i32.const 1061740
+        i32.const 1061744
         call $_ZN4core3fmt9Formatter26debug_struct_field2_finish17hd61bcc2b2549c3b5E
         local.set 1
         br 1 (;@1;)
       end
       local.get 1
       i32.load offset=20
-      i32.const 1061876
+      i32.const 1061880
       i32.const 15
       local.get 1
       i32.const 24
@@ -134318,7 +134318,7 @@
           br_if 0 (;@3;)
           local.get 1
           i32.load offset=4
-          call $_ZN4core3ptr71drop_in_place$LT$wasmparser_nostd..binary_reader..BinaryReaderError$GT$17h02eddda50efba3ddE
+          call $_ZN4core3ptr71drop_in_place$LT$wasmparser_nostd..binary_reader..BinaryReaderError$GT$17h1105c73f15c24f31E
         end
         local.get 1
         call $free
@@ -134326,7 +134326,7 @@
       return
     end
     local.get 1
-    call $_ZN4core3ptr71drop_in_place$LT$wasmparser_nostd..binary_reader..BinaryReaderError$GT$17h02eddda50efba3ddE)
+    call $_ZN4core3ptr71drop_in_place$LT$wasmparser_nostd..binary_reader..BinaryReaderError$GT$17h1105c73f15c24f31E)
   (func $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h121fefbd8dd4a0a4E (type 3) (param i32 i32) (result i32)
     local.get 0
     i32.load
@@ -134345,18 +134345,18 @@
     i32.add
     i32.store offset=12
     local.get 1
-    i32.const 1063648
+    i32.const 1063652
     i32.const 10
     i32.const 1085440
     i32.const 6
     local.get 0
-    i32.const 1063660
-    i32.const 1063676
+    i32.const 1063664
+    i32.const 1063680
     i32.const 5
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1063684
+    i32.const 1063688
     call $_ZN4core3fmt9Formatter26debug_struct_field2_finish17hd61bcc2b2549c3b5E
     local.set 0
     local.get 2
@@ -134391,14 +134391,14 @@
                   i32.add
                   i32.store offset=12
                   local.get 1
-                  i32.const 1063284
+                  i32.const 1063288
                   i32.const 19
-                  i32.const 1063303
+                  i32.const 1063307
                   i32.const 11
                   local.get 2
                   i32.const 12
                   i32.add
-                  i32.const 1063316
+                  i32.const 1063320
                   call $_ZN4core3fmt9Formatter26debug_struct_field1_finish17h2080ea68b25fc420E
                   local.set 0
                   br 6 (;@1;)
@@ -134409,20 +134409,20 @@
                 i32.add
                 i32.store offset=12
                 local.get 1
-                i32.const 1063332
+                i32.const 1063336
                 i32.const 17
-                i32.const 1063349
+                i32.const 1063353
                 i32.const 4
                 local.get 0
                 i32.const 4
                 i32.add
-                i32.const 1063356
+                i32.const 1063360
                 i32.const 1078809
                 i32.const 2
                 local.get 2
                 i32.const 12
                 i32.add
-                i32.const 1063372
+                i32.const 1063376
                 call $_ZN4core3fmt9Formatter26debug_struct_field2_finish17hd61bcc2b2549c3b5E
                 local.set 0
                 br 5 (;@1;)
@@ -134433,26 +134433,26 @@
               i32.add
               i32.store offset=12
               local.get 1
-              i32.const 1063388
+              i32.const 1063392
               i32.const 21
-              i32.const 1063349
+              i32.const 1063353
               i32.const 4
               local.get 0
               i32.const 4
               i32.add
-              i32.const 1063356
-              i32.const 1066439
+              i32.const 1063360
+              i32.const 1066443
               i32.const 8
               local.get 0
               i32.const 20
               i32.add
-              i32.const 1063412
-              i32.const 1063428
+              i32.const 1063416
+              i32.const 1063432
               i32.const 5
               local.get 2
               i32.const 12
               i32.add
-              i32.const 1063372
+              i32.const 1063376
               call $_ZN4core3fmt9Formatter26debug_struct_field3_finish17h5c23943d43e5665aE
               local.set 0
               br 4 (;@1;)
@@ -134463,26 +134463,26 @@
             i32.add
             i32.store offset=12
             local.get 1
-            i32.const 1063433
+            i32.const 1063437
             i32.const 16
-            i32.const 1063349
+            i32.const 1063353
             i32.const 4
             local.get 0
             i32.const 4
             i32.add
-            i32.const 1063356
-            i32.const 1066439
+            i32.const 1063360
+            i32.const 1066443
             i32.const 8
             local.get 0
             i32.const 20
             i32.add
-            i32.const 1063452
-            i32.const 1063428
+            i32.const 1063456
+            i32.const 1063432
             i32.const 5
             local.get 2
             i32.const 12
             i32.add
-            i32.const 1063468
+            i32.const 1063472
             call $_ZN4core3fmt9Formatter26debug_struct_field3_finish17h5c23943d43e5665aE
             local.set 0
             br 3 (;@1;)
@@ -134493,26 +134493,26 @@
           i32.add
           i32.store offset=12
           local.get 1
-          i32.const 1063484
+          i32.const 1063488
           i32.const 19
-          i32.const 1063349
+          i32.const 1063353
           i32.const 4
           local.get 0
           i32.const 4
           i32.add
-          i32.const 1063356
+          i32.const 1063360
           i32.const 1078809
           i32.const 2
           local.get 0
           i32.const 20
           i32.add
-          i32.const 1063504
-          i32.const 1063520
+          i32.const 1063508
+          i32.const 1063524
           i32.const 5
           local.get 2
           i32.const 12
           i32.add
-          i32.const 1063528
+          i32.const 1063532
           call $_ZN4core3fmt9Formatter26debug_struct_field3_finish17h5c23943d43e5665aE
           local.set 0
           br 2 (;@1;)
@@ -134523,26 +134523,26 @@
         i32.add
         i32.store offset=12
         local.get 1
-        i32.const 1063544
+        i32.const 1063548
         i32.const 20
-        i32.const 1063349
+        i32.const 1063353
         i32.const 4
         local.get 0
         i32.const 4
         i32.add
-        i32.const 1063356
+        i32.const 1063360
         i32.const 1078809
         i32.const 2
         local.get 0
         i32.const 20
         i32.add
-        i32.const 1063564
-        i32.const 1063520
+        i32.const 1063568
+        i32.const 1063524
         i32.const 5
         local.get 2
         i32.const 12
         i32.add
-        i32.const 1063580
+        i32.const 1063584
         call $_ZN4core3fmt9Formatter26debug_struct_field3_finish17h5c23943d43e5665aE
         local.set 0
         br 1 (;@1;)
@@ -134553,26 +134553,26 @@
       i32.add
       i32.store offset=12
       local.get 1
-      i32.const 1063596
+      i32.const 1063600
       i32.const 18
-      i32.const 1063349
+      i32.const 1063353
       i32.const 4
       local.get 0
       i32.const 8
       i32.add
-      i32.const 1063356
-      i32.const 1066439
+      i32.const 1063360
+      i32.const 1066443
       i32.const 8
       local.get 0
       i32.const 1
       i32.add
-      i32.const 1063616
-      i32.const 1063428
+      i32.const 1063620
+      i32.const 1063432
       i32.const 5
       local.get 2
       i32.const 12
       i32.add
-      i32.const 1063632
+      i32.const 1063636
       call $_ZN4core3fmt9Formatter26debug_struct_field3_finish17h5c23943d43e5665aE
       local.set 0
     end
@@ -134625,12 +134625,12 @@
     local.get 2
     i32.const 24
     i32.add
-    i32.const 1062200
+    i32.const 1062204
     i32.const 6
     local.get 2
     i32.const 32
     i32.add
-    i32.const 1062208
+    i32.const 1062212
     call $_ZN4core3fmt8builders11DebugStruct5field17h4af156b7662621b0E
     local.set 1
     local.get 2
@@ -134643,12 +134643,12 @@
     i64.load offset=8
     i64.store offset=40
     local.get 1
-    i32.const 1062224
+    i32.const 1062228
     i32.const 7
     local.get 2
     i32.const 40
     i32.add
-    i32.const 1062208
+    i32.const 1062212
     call $_ZN4core3fmt8builders11DebugStruct5field17h4af156b7662621b0E
     call $_ZN4core3fmt8builders11DebugStruct6finish17h9e7be3346899f253E
     local.set 1
@@ -134672,7 +134672,7 @@
     local.set 0
     local.get 1
     i32.load offset=20
-    i32.const 1049006
+    i32.const 1049010
     i32.const 1
     local.get 1
     i32.const 24
@@ -134850,8 +134850,8 @@
       local.get 2
       i32.const 24
       i32.add
-      i32.const 1062184
-      i32.const 1064536
+      i32.const 1062188
+      i32.const 1064540
       call $_ZN4core6result13unwrap_failed17hcf1901b89327a38aE
       unreachable
     end
@@ -134948,7 +134948,7 @@
     i32.const 2
     i32.store offset=4
     local.get 2
-    i32.const 1063048
+    i32.const 1063052
     i32.store
     local.get 2
     i32.const 66
@@ -134962,7 +134962,7 @@
     i32.add
     i32.store offset=8
     local.get 2
-    i32.const 1063064
+    i32.const 1063068
     call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
     unreachable)
   (func $_ZN16fluentbase_rwasm5rwasm8compiler8Compiler13extract_table17hc27d1491182320ceE (type 16) (param i32) (result i32)
@@ -135013,7 +135013,7 @@
     i32.const 2
     i32.store offset=4
     local.get 1
-    i32.const 1063048
+    i32.const 1063052
     i32.store
     local.get 1
     i32.const 66
@@ -135027,7 +135027,7 @@
     i32.add
     i32.store offset=8
     local.get 1
-    i32.const 1063080
+    i32.const 1063084
     call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
     unreachable)
   (func $_ZN4core6option15Option$LT$T$GT$6unwrap17he01d13d5080f2ad7E (type 3) (param i32 i32) (result i32)
@@ -135078,19 +135078,19 @@
                       local.get 0
                       i32.store offset=12
                       local.get 1
-                      i32.const 1063700
+                      i32.const 1063704
                       i32.const 11
                       local.get 2
                       i32.const 12
                       i32.add
-                      i32.const 1063712
+                      i32.const 1063716
                       call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                       local.set 1
                       br 8 (;@1;)
                     end
                     local.get 1
                     i32.load offset=20
-                    i32.const 1063728
+                    i32.const 1063732
                     i32.const 17
                     local.get 1
                     i32.const 24
@@ -135103,7 +135103,7 @@
                   end
                   local.get 1
                   i32.load offset=20
-                  i32.const 1063745
+                  i32.const 1063749
                   i32.const 15
                   local.get 1
                   i32.const 24
@@ -135120,19 +135120,19 @@
                 i32.add
                 i32.store offset=12
                 local.get 1
-                i32.const 1063760
+                i32.const 1063764
                 i32.const 12
                 local.get 2
                 i32.const 12
                 i32.add
-                i32.const 1063772
+                i32.const 1063776
                 call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                 local.set 1
                 br 5 (;@1;)
               end
               local.get 1
               i32.load offset=20
-              i32.const 1063788
+              i32.const 1063792
               i32.const 11
               local.get 1
               i32.const 24
@@ -135149,19 +135149,19 @@
             i32.add
             i32.store offset=12
             local.get 1
-            i32.const 1063799
+            i32.const 1063803
             i32.const 12
             local.get 2
             i32.const 12
             i32.add
-            i32.const 1063812
+            i32.const 1063816
             call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
             local.set 1
             br 3 (;@1;)
           end
           local.get 1
           i32.load offset=20
-          i32.const 1063828
+          i32.const 1063832
           i32.const 18
           local.get 1
           i32.const 24
@@ -135178,19 +135178,19 @@
         i32.add
         i32.store offset=12
         local.get 1
-        i32.const 1063846
+        i32.const 1063850
         i32.const 13
         local.get 2
         i32.const 12
         i32.add
-        i32.const 1063316
+        i32.const 1063320
         call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
         local.set 1
         br 1 (;@1;)
       end
       local.get 1
       i32.load offset=20
-      i32.const 1063859
+      i32.const 1063863
       i32.const 17
       local.get 1
       i32.const 24
@@ -135243,7 +135243,7 @@
       local.get 2
       i32.const 12
       i32.add
-      i32.const 1064584
+      i32.const 1064588
       call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
       local.set 1
     end
@@ -135290,7 +135290,7 @@
       local.get 2
       i32.const 12
       i32.add
-      i32.const 1064568
+      i32.const 1064572
       call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
       local.set 1
     end
@@ -135391,12 +135391,12 @@
         i32.add
         i32.store offset=8
         local.get 1
-        i32.const 1065016
+        i32.const 1065020
         i32.const 7
         local.get 2
         i32.const 8
         i32.add
-        i32.const 1065024
+        i32.const 1065028
         call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
         local.set 1
         br 1 (;@1;)
@@ -135412,7 +135412,7 @@
       local.get 2
       i32.const 12
       i32.add
-      i32.const 1065040
+      i32.const 1065044
       call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
       local.set 1
     end
@@ -135457,7 +135457,7 @@
       local.get 2
       i32.const 12
       i32.add
-      i32.const 1064552
+      i32.const 1064556
       call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
       local.set 0
     end
@@ -135477,14 +135477,14 @@
     local.get 0
     i32.store offset=12
     local.get 1
-    i32.const 1064988
+    i32.const 1064992
     i32.const 9
     i32.const 1072397
     i32.const 5
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1065000
+    i32.const 1065004
     call $_ZN4core3fmt9Formatter26debug_struct_field1_finish17h2080ea68b25fc420E
     local.set 0
     local.get 2
@@ -135534,12 +135534,12 @@
                       i32.add
                       i32.store offset=12
                       local.get 1
-                      i32.const 1066115
+                      i32.const 1066119
                       i32.const 6
                       local.get 2
                       i32.const 12
                       i32.add
-                      i32.const 1066124
+                      i32.const 1066128
                       call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                       local.set 1
                       br 8 (;@1;)
@@ -135550,12 +135550,12 @@
                     i32.add
                     i32.store offset=12
                     local.get 1
-                    i32.const 1066140
+                    i32.const 1066144
                     i32.const 6
                     local.get 2
                     i32.const 12
                     i32.add
-                    i32.const 1066148
+                    i32.const 1066152
                     call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                     local.set 1
                     br 7 (;@1;)
@@ -135566,12 +135566,12 @@
                   i32.add
                   i32.store offset=12
                   local.get 1
-                  i32.const 1066164
+                  i32.const 1066168
                   i32.const 5
                   local.get 2
                   i32.const 12
                   i32.add
-                  i32.const 1066172
+                  i32.const 1066176
                   call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                   local.set 1
                   br 6 (;@1;)
@@ -135580,12 +135580,12 @@
                 local.get 0
                 i32.store offset=12
                 local.get 1
-                i32.const 1066188
+                i32.const 1066192
                 i32.const 6
                 local.get 2
                 i32.const 12
                 i32.add
-                i32.const 1066196
+                i32.const 1066200
                 call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                 local.set 1
                 br 5 (;@1;)
@@ -135596,12 +135596,12 @@
               i32.add
               i32.store offset=12
               local.get 1
-              i32.const 1066212
+              i32.const 1066216
               i32.const 13
               local.get 2
               i32.const 12
               i32.add
-              i32.const 1066228
+              i32.const 1066232
               call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
               local.set 1
               br 4 (;@1;)
@@ -135612,12 +135612,12 @@
             i32.add
             i32.store offset=12
             local.get 1
-            i32.const 1066244
+            i32.const 1066248
             i32.const 6
             local.get 2
             i32.const 12
             i32.add
-            i32.const 1066252
+            i32.const 1066256
             call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
             local.set 1
             br 3 (;@1;)
@@ -135628,12 +135628,12 @@
           i32.add
           i32.store offset=12
           local.get 1
-          i32.const 1066268
+          i32.const 1066272
           i32.const 5
           local.get 2
           i32.const 12
           i32.add
-          i32.const 1066276
+          i32.const 1066280
           call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
           local.set 1
           br 2 (;@1;)
@@ -135644,12 +135644,12 @@
         i32.add
         i32.store offset=12
         local.get 1
-        i32.const 1066292
+        i32.const 1066296
         i32.const 4
         local.get 2
         i32.const 12
         i32.add
-        i32.const 1066296
+        i32.const 1066300
         call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
         local.set 1
         br 1 (;@1;)
@@ -135660,12 +135660,12 @@
       i32.add
       i32.store offset=12
       local.get 1
-      i32.const 1066312
+      i32.const 1066316
       i32.const 4
       local.get 2
       i32.const 12
       i32.add
-      i32.const 1066316
+      i32.const 1066320
       call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
       local.set 1
     end
@@ -135677,8 +135677,8 @@
   (func $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h7e424eeed5ef6ad7E (type 3) (param i32 i32) (result i32)
     local.get 1
     i32.load offset=20
-    i32.const 1066686
-    i32.const 1066666
+    i32.const 1066690
+    i32.const 1066670
     local.get 0
     i32.load
     i32.load8_u
@@ -135717,12 +135717,12 @@
           i32.add
           i32.store offset=4
           local.get 1
-          i32.const 1066332
+          i32.const 1066336
           i32.const 4
           local.get 2
           i32.const 4
           i32.add
-          i32.const 1066336
+          i32.const 1066340
           call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
           local.set 0
           br 2 (;@1;)
@@ -135733,12 +135733,12 @@
         i32.add
         i32.store offset=8
         local.get 1
-        i32.const 1066352
+        i32.const 1066356
         i32.const 6
         local.get 2
         i32.const 8
         i32.add
-        i32.const 1065912
+        i32.const 1065916
         call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
         local.set 0
         br 1 (;@1;)
@@ -135749,12 +135749,12 @@
       i32.add
       i32.store offset=12
       local.get 1
-      i32.const 1066358
+      i32.const 1066362
       i32.const 11
       local.get 2
       i32.const 12
       i32.add
-      i32.const 1066372
+      i32.const 1066376
       call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
       local.set 0
     end
@@ -135779,14 +135779,14 @@
     local.get 0
     i32.store offset=12
     local.get 1
-    i32.const 1065872
+    i32.const 1065876
     i32.const 16
     i32.const 1072397
     i32.const 5
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1065888
+    i32.const 1065892
     call $_ZN4core3fmt9Formatter26debug_struct_field1_finish17h2080ea68b25fc420E
     local.set 0
     local.get 2
@@ -135797,8 +135797,8 @@
   (func $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hc194bf1b9f84dea3E (type 3) (param i32 i32) (result i32)
     local.get 1
     i32.load offset=20
-    i32.const 1066646
-    i32.const 1066635
+    i32.const 1066650
+    i32.const 1066639
     local.get 0
     i32.load
     i32.load8_u
@@ -135839,7 +135839,7 @@
                       end
                       local.get 1
                       i32.load offset=20
-                      i32.const 1066388
+                      i32.const 1066392
                       i32.const 27
                       local.get 1
                       i32.const 24
@@ -135856,20 +135856,20 @@
                     i32.add
                     i32.store offset=12
                     local.get 1
-                    i32.const 1066415
+                    i32.const 1066419
                     i32.const 24
-                    i32.const 1066439
+                    i32.const 1066443
                     i32.const 8
                     local.get 0
                     i32.const 4
                     i32.add
-                    i32.const 1066448
-                    i32.const 1066464
+                    i32.const 1066452
+                    i32.const 1066468
                     i32.const 6
                     local.get 2
                     i32.const 12
                     i32.add
-                    i32.const 1066472
+                    i32.const 1066476
                     call $_ZN4core3fmt9Formatter26debug_struct_field2_finish17hd61bcc2b2549c3b5E
                     local.set 1
                     br 7 (;@1;)
@@ -135880,20 +135880,20 @@
                   i32.add
                   i32.store offset=12
                   local.get 1
-                  i32.const 1066488
+                  i32.const 1066492
                   i32.const 17
-                  i32.const 1066439
+                  i32.const 1066443
                   i32.const 8
                   local.get 0
                   i32.const 4
                   i32.add
-                  i32.const 1066508
-                  i32.const 1066464
+                  i32.const 1066512
+                  i32.const 1066468
                   i32.const 6
                   local.get 2
                   i32.const 12
                   i32.add
-                  i32.const 1066524
+                  i32.const 1066528
                   call $_ZN4core3fmt9Formatter26debug_struct_field2_finish17hd61bcc2b2549c3b5E
                   local.set 1
                   br 6 (;@1;)
@@ -135904,12 +135904,12 @@
                 i32.add
                 i32.store offset=12
                 local.get 1
-                i32.const 1066164
+                i32.const 1066168
                 i32.const 5
                 local.get 2
                 i32.const 12
                 i32.add
-                i32.const 1066172
+                i32.const 1066176
                 call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
                 local.set 1
                 br 5 (;@1;)
@@ -135920,12 +135920,12 @@
               i32.add
               i32.store offset=12
               local.get 1
-              i32.const 1066140
+              i32.const 1066144
               i32.const 6
               local.get 2
               i32.const 12
               i32.add
-              i32.const 1066148
+              i32.const 1066152
               call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
               local.set 1
               br 4 (;@1;)
@@ -135936,12 +135936,12 @@
             i32.add
             i32.store offset=12
             local.get 1
-            i32.const 1066115
+            i32.const 1066119
             i32.const 6
             local.get 2
             i32.const 12
             i32.add
-            i32.const 1066124
+            i32.const 1066128
             call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
             local.set 1
             br 3 (;@1;)
@@ -135952,26 +135952,26 @@
           i32.add
           i32.store offset=12
           local.get 1
-          i32.const 1066540
+          i32.const 1066544
           i32.const 24
           i32.const 1080481
           i32.const 5
           local.get 0
           i32.const 12
           i32.add
-          i32.const 1066564
+          i32.const 1066568
           i32.const 1078457
           i32.const 6
           local.get 0
           i32.const 4
           i32.add
-          i32.const 1066580
-          i32.const 1066596
+          i32.const 1066584
+          i32.const 1066600
           i32.const 6
           local.get 2
           i32.const 12
           i32.add
-          i32.const 1065856
+          i32.const 1065860
           call $_ZN4core3fmt9Formatter26debug_struct_field3_finish17h5c23943d43e5665aE
           local.set 1
           br 2 (;@1;)
@@ -135982,21 +135982,21 @@
         i32.add
         i32.store offset=12
         local.get 1
-        i32.const 1066602
+        i32.const 1066606
         i32.const 12
-        i32.const 1066614
+        i32.const 1066618
         i32.const 5
         local.get 2
         i32.const 12
         i32.add
-        i32.const 1065856
+        i32.const 1065860
         call $_ZN4core3fmt9Formatter26debug_struct_field1_finish17h2080ea68b25fc420E
         local.set 1
         br 1 (;@1;)
       end
       local.get 1
       i32.load offset=20
-      i32.const 1066619
+      i32.const 1066623
       i32.const 16
       local.get 1
       i32.const 24
@@ -136051,12 +136051,12 @@
     i32.load
     i32.store offset=12
     local.get 1
-    i32.const 1065848
+    i32.const 1065852
     i32.const 8
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1065856
+    i32.const 1065860
     call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
     local.set 0
     local.get 2
@@ -136075,12 +136075,12 @@
     local.get 0
     i32.store offset=12
     local.get 1
-    i32.const 1066658
+    i32.const 1066662
     i32.const 8
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1065856
+    i32.const 1065860
     call $_ZN4core3fmt9Formatter25debug_tuple_field1_finish17h5c3967680e69824aE
     local.set 0
     local.get 2
@@ -136133,7 +136133,7 @@
     i32.store offset=4
     local.get 1
     i32.load offset=20
-    i32.const 1052999
+    i32.const 1053003
     i32.const 6
     local.get 1
     i32.const 24
@@ -136154,19 +136154,19 @@
     local.get 2
     i32.const 8
     i32.add
-    i32.const 1053005
+    i32.const 1053009
     i32.const 4
     local.get 0
     i32.const 4
     i32.add
-    i32.const 1052116
+    i32.const 1052120
     call $_ZN4core3fmt8builders11DebugStruct5field17h4af156b7662621b0E
     i32.const 1078426
     i32.const 5
     local.get 2
     i32.const 4
     i32.add
-    i32.const 1053012
+    i32.const 1053016
     call $_ZN4core3fmt8builders11DebugStruct5field17h4af156b7662621b0E
     local.set 3
     local.get 2
@@ -136201,7 +136201,7 @@
         br_if 0 (;@2;)
         local.get 1
         i32.load offset=20
-        i32.const 1049333
+        i32.const 1049337
         i32.const 2
         local.get 1
         i32.const 24
@@ -136214,7 +136214,7 @@
       end
       local.get 1
       i32.load offset=20
-      i32.const 1049332
+      i32.const 1049336
       i32.const 1
       local.get 1
       i32.const 24
@@ -136243,7 +136243,7 @@
         br_if 0 (;@2;)
         local.get 1
         i32.load offset=20
-        i32.const 1066695
+        i32.const 1066699
         i32.const 16
         local.get 1
         i32.const 24
@@ -136258,14 +136258,14 @@
       local.get 0
       i32.store offset=12
       local.get 1
-      i32.const 1066711
+      i32.const 1066715
       i32.const 8
-      i32.const 1066719
+      i32.const 1066723
       i32.const 6
       local.get 2
       i32.const 12
       i32.add
-      i32.const 1066728
+      i32.const 1066732
       call $_ZN4core3fmt9Formatter26debug_struct_field1_finish17h2080ea68b25fc420E
       local.set 0
     end
@@ -136290,7 +136290,7 @@
     i32.const 1
     i32.store offset=12
     local.get 0
-    i32.const 1066900
+    i32.const 1066904
     i32.store offset=8
     local.get 0
     i32.const 1085728
@@ -136298,7 +136298,7 @@
     local.get 0
     i32.const 8
     i32.add
-    i32.const 1066908
+    i32.const 1066912
     call $_ZN4core9panicking9panic_fmt17h754f90710991b24cE
     unreachable)
   (func $_ZN3std2io5Write9write_fmt17h3f19bb87b88a63b7E (type 6) (param i32 i32 i32)
@@ -136317,7 +136317,7 @@
     block  ;; label = @1
       block  ;; label = @2
         local.get 3
-        i32.const 1067092
+        i32.const 1067096
         local.get 2
         call $_ZN4core3fmt5write17hde0916006d41451aE
         i32.eqz
@@ -136329,7 +136329,7 @@
           i32.ne
           br_if 0 (;@3;)
           local.get 0
-          i32.const 1067080
+          i32.const 1067084
           i32.store offset=4
           local.get 0
           i32.const 2
@@ -136584,7 +136584,7 @@
                   br_if 1 (;@6;)
                   i32.const 2
                   local.set 2
-                  i32.const 1067036
+                  i32.const 1067040
                   local.set 5
                   br 5 (;@2;)
                 end
@@ -136621,7 +136621,7 @@
         end
         local.get 5
         local.get 2
-        i32.const 1067048
+        i32.const 1067052
         call $_ZN4core5slice5index26slice_start_index_len_fail17h59fa6bdf0dc3c782E
         unreachable
       end
@@ -136859,7 +136859,7 @@
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1066744
+    i32.const 1066748
     local.get 1
     call $_ZN4core3fmt5write17hde0916006d41451aE
     local.set 0
@@ -137018,7 +137018,7 @@
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1066744
+    i32.const 1066748
     local.get 1
     call $_ZN4core3fmt5write17hde0916006d41451aE
     local.set 0
@@ -137079,7 +137079,7 @@
     local.tee 2
     global.set $__stack_pointer
     local.get 2
-    i32.const 1066792
+    i32.const 1066796
     i32.store offset=12
     local.get 2
     local.get 0
@@ -137088,13 +137088,13 @@
     local.get 2
     i32.const 8
     i32.add
-    i32.const 1066796
+    i32.const 1066800
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1066796
+    i32.const 1066800
     local.get 1
-    i32.const 1067252
+    i32.const 1067256
     call $_ZN4core9panicking19assert_failed_inner17h47bbfee8758cd513E
     unreachable)
   (func $_ZN3std9panicking11panic_count17is_zero_slow_path17h3ab32d5f4a638981E (type 22) (result i32)
@@ -137748,7 +137748,7 @@
     local.get 2
     i32.const 40
     i32.add
-    i32.const 1067092
+    i32.const 1067096
     local.get 2
     call $_ZN4core3fmt5write17hde0916006d41451aE
     local.set 3
@@ -137870,7 +137870,7 @@
     i32.const 3
     i32.store offset=4
     local.get 2
-    i32.const 1049008
+    i32.const 1049012
     i32.store
     local.get 2
     local.get 0
@@ -137949,7 +137949,7 @@
       i32.const 1
       i32.store offset=12
       local.get 3
-      i32.const 1066940
+      i32.const 1066944
       i32.store offset=8
       local.get 3
       i32.const 67
@@ -138008,7 +138008,7 @@
     i32.const 1
     i32.store offset=12
     local.get 3
-    i32.const 1067188
+    i32.const 1067192
     i32.store offset=8
     local.get 3
     i32.const 32
@@ -138226,7 +138226,7 @@
           local.get 5
           i32.const 40
           i32.add
-          i32.const 1067092
+          i32.const 1067096
           local.get 5
           i32.const 96
           i32.add
@@ -138342,7 +138342,7 @@
         local.get 5
         i32.const 72
         i32.add
-        i32.const 1067092
+        i32.const 1067096
         local.get 5
         i32.const 96
         i32.add
@@ -138475,7 +138475,7 @@
                       end
                       i32.const 1086122
                       i32.const 40
-                      i32.const 1067140
+                      i32.const 1067144
                       call $_ZN4core9panicking5panic17hdbe31037f0d3cf26E
                       unreachable
                     end
@@ -138492,11 +138492,11 @@
                 i32.store8 offset=110
                 local.get 5
                 i32.const 0
-                i64.load offset=1066930 align=1
+                i64.load offset=1066934 align=1
                 i64.store offset=102 align=2
                 local.get 5
                 i32.const 0
-                i64.load offset=1066924 align=1
+                i64.load offset=1066928 align=1
                 i64.store offset=96
                 local.get 5
                 i32.const 72
@@ -138798,12 +138798,12 @@
                   unreachable
                   unreachable
                 end
-                i32.const 1066948
+                i32.const 1066952
                 i32.const 16
                 local.get 5
                 i32.const 40
                 i32.add
-                i32.const 1066964
+                i32.const 1066968
                 i32.const 1067504
                 call $_ZN4core6result13unwrap_failed17hcf1901b89327a38aE
                 unreachable
@@ -139232,7 +139232,7 @@
       local.get 2
       i32.const 44
       i32.add
-      i32.const 1066768
+      i32.const 1066772
       local.get 4
       call $_ZN4core3fmt5write17hde0916006d41451aE
       drop
@@ -139352,7 +139352,7 @@
       local.get 2
       i32.const 28
       i32.add
-      i32.const 1066768
+      i32.const 1066772
       local.get 1
       call $_ZN4core3fmt5write17hde0916006d41451aE
       drop
@@ -139623,7 +139623,7 @@
     local.get 2
     i32.const 12
     i32.add
-    i32.const 1066768
+    i32.const 1066772
     local.get 1
     call $_ZN4core3fmt5write17hde0916006d41451aE
     local.set 0
@@ -151354,7 +151354,7 @@
         end
         local.get 1
         i32.load offset=12
-        call $_ZN4core3ptr71drop_in_place$LT$wasmparser_nostd..binary_reader..BinaryReaderError$GT$17h02eddda50efba3ddE
+        call $_ZN4core3ptr71drop_in_place$LT$wasmparser_nostd..binary_reader..BinaryReaderError$GT$17h1105c73f15c24f31E
       end
       local.get 2
       i32.const 2
@@ -152377,7 +152377,7 @@
     local.set 0
     local.get 1
     i32.load offset=20
-    i32.const 1049006
+    i32.const 1049010
     i32.const 1
     local.get 1
     i32.const 24
@@ -152764,7 +152764,7 @@
     global.set $__stack_pointer
     local.get 2
     i32.load offset=20
-    i32.const 1049006
+    i32.const 1049010
     i32.const 1
     local.get 2
     i32.const 24
@@ -152943,7 +152943,7 @@
           br_if 1 (;@2;)
           local.get 1
           i32.const 1
-          i32.const 1049339
+          i32.const 1049343
           i32.const 2
           local.get 2
           local.get 0
@@ -152965,7 +152965,7 @@
       end
       local.get 3
       i32.const 128
-      i32.const 1049368
+      i32.const 1049372
       call $_ZN4core5slice5index26slice_start_index_len_fail17h59fa6bdf0dc3c782E
       unreachable
     end
@@ -153779,7 +153779,7 @@
       i32.eqz
       br_if 0 (;@1;)
       local.get 0
-      call $_ZN4core3ptr71drop_in_place$LT$wasmparser_nostd..binary_reader..BinaryReaderError$GT$17h02eddda50efba3ddE
+      call $_ZN4core3ptr71drop_in_place$LT$wasmparser_nostd..binary_reader..BinaryReaderError$GT$17h1105c73f15c24f31E
     end)
   (func $_ZN4core3ptr133drop_in_place$LT$core..option..Option$LT$core..result..Result$LT$u32$C$wasmparser_nostd..binary_reader..BinaryReaderError$GT$$GT$$GT$17hfb81b90ae32a5e82E (type 4) (param i32 i32)
     block  ;; label = @1
@@ -153788,7 +153788,7 @@
         br_table 1 (;@1;) 0 (;@2;) 1 (;@1;) 0 (;@2;)
       end
       local.get 1
-      call $_ZN4core3ptr71drop_in_place$LT$wasmparser_nostd..binary_reader..BinaryReaderError$GT$17h02eddda50efba3ddE
+      call $_ZN4core3ptr71drop_in_place$LT$wasmparser_nostd..binary_reader..BinaryReaderError$GT$17h1105c73f15c24f31E
     end)
   (func $malloc (type 16) (param i32) (result i32)
     local.get 0
@@ -161476,6 +161476,6 @@
   (global $__stack_pointer (mut i32) (i32.const 1048576))
   (export "memory" (memory 0))
   (export "main" (func $main.command_export))
-  (elem (;0;) (i32.const 1) func $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hb2744fa4f48c6e75E $_ZN44_$LT$$RF$T$u20$as$u20$core..fmt..Display$GT$3fmt17h0e5ef5e7663d3aedE $_ZN59_$LT$core..fmt..Arguments$u20$as$u20$core..fmt..Display$GT$3fmt17h14091dff8c8cb207E $_ZN4core3fmt3num3imp52_$LT$impl$u20$core..fmt..Display$u20$for$u20$u32$GT$3fmt17h82beb5817857a422E $_ZN44_$LT$$RF$T$u20$as$u20$core..fmt..Display$GT$3fmt17h8152f6a9aca0465dE $_ZN4core3fmt3num53_$LT$impl$u20$core..fmt..LowerHex$u20$for$u20$i32$GT$3fmt17h05680e369b59a184E $_ZN122_$LT$fluentbase_rwasm..module..init_expr..EmptyEvalContext$u20$as$u20$fluentbase_rwasm..module..init_expr..EvalContext$GT$10get_global17h9220c4e2821e55d1E $_ZN122_$LT$fluentbase_rwasm..module..init_expr..EmptyEvalContext$u20$as$u20$fluentbase_rwasm..module..init_expr..EvalContext$GT$8get_func17hd0081b6daec97d86E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h7b4e3176182c0fd5E $_ZN4core3ops8function6FnOnce9call_once17haeab2dcc5dbeceecE $_ZN44_$LT$$RF$T$u20$as$u20$core..fmt..Display$GT$3fmt17h340c7c8061c143e7E $_ZN44_$LT$$RF$T$u20$as$u20$core..fmt..Display$GT$3fmt17h6615c85ca2dbb80cE $_ZN71_$LT$core..ops..range..Range$LT$Idx$GT$$u20$as$u20$core..fmt..Debug$GT$3fmt17hab3b5eff07cc7fabE $_ZN41_$LT$char$u20$as$u20$core..fmt..Debug$GT$3fmt17hb50ce4a01f25f454E $_ZN4core3fmt3num50_$LT$impl$u20$core..fmt..Debug$u20$for$u20$u32$GT$3fmt17h91cbdc71e9faf38dE $_ZN69_$LT$core..num..nonzero..NonZeroUsize$u20$as$u20$core..fmt..Debug$GT$3fmt17h7d3557d8b950762cE $_ZN89_$LT$wasmparser_nostd..binary_reader..BinaryReaderError$u20$as$u20$core..fmt..Display$GT$3fmt17hbcbccc07259553f7E $_ZN60_$LT$alloc..string..String$u20$as$u20$core..fmt..Display$GT$3fmt17h3cc30d0300090b61E.3509 $_ZN16fluentbase_rwasm6common7untyped12UntypedValue7i32_add17hd07b816a0f6b79aaE $_ZN16fluentbase_rwasm6common7untyped12UntypedValue7i32_sub17h2022409064cc2ad0E $_ZN16fluentbase_rwasm6common7untyped12UntypedValue7i32_mul17h6d955e25cc42fa8dE $_ZN16fluentbase_rwasm6common7untyped12UntypedValue7i64_add17hb9085c2683fe284eE $_ZN16fluentbase_rwasm6common7untyped12UntypedValue7i64_sub17h9f0f809d3d32b1cbE $_ZN16fluentbase_rwasm6common7untyped12UntypedValue7i64_mul17h7245ecfe5cd0f786E $_ZN84_$LT$wasmparser_nostd..readers..core..types..ValType$u20$as$u20$core..fmt..Debug$GT$3fmt17h52ef596d7ade251cE $_ZN89_$LT$wasmparser_nostd..readers..core..operators..Operator$u20$as$u20$core..fmt..Debug$GT$3fmt17h9094481520ab8b38E $_ZN91_$LT$fluentbase_rwasm..engine..func_types..DedupFuncTypeIdx$u20$as$u20$core..fmt..Debug$GT$3fmt17h63a8437c5761523eE $_ZN4core3fmt3num52_$LT$impl$u20$core..fmt..LowerHex$u20$for$u20$i8$GT$3fmt17habd368d00bdefecdE $_ZN4core3fmt3num53_$LT$impl$u20$core..fmt..LowerHex$u20$for$u20$i16$GT$3fmt17hd255cb0f092db876E $_ZN44_$LT$$RF$T$u20$as$u20$core..fmt..Display$GT$3fmt17h5415456d4e417bc5E $_ZN4core3fmt3num3imp51_$LT$impl$u20$core..fmt..Display$u20$for$u20$u8$GT$3fmt17h1109674619c5221bE $_ZN97_$LT$fluentbase_rwasm..engine..func_builder..labels..LabelError$u20$as$u20$core..fmt..Display$GT$3fmt17h8c6a7854cf5bbe22E $_ZN85_$LT$fluentbase_rwasm..engine..code_map..CompiledFunc$u20$as$u20$core..fmt..Debug$GT$3fmt17h6adc3f62659ebc0bE $_ZN78_$LT$fluentbase_rwasm..module..export..FuncIdx$u20$as$u20$core..fmt..Debug$GT$3fmt17h948e78f8e6550fd2E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17he42790d8a590f4daE $_ZN84_$LT$wasmparser_nostd..readers..core..types..TagType$u20$as$u20$core..fmt..Debug$GT$3fmt17hea7d3bc0c8d5c24fE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hbfed57279ec5bdedE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hc6bc4ade4a11b793E $_ZN104_$LT$fluentbase_rwasm..engine..func_builder..control_frame..ControlFrame$u20$as$u20$core..fmt..Debug$GT$3fmt17hfba0b92171b83bd4E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction10I64Store3217h890006904ce5c87eE $_ZN16fluentbase_rwasm6engine8bytecode11Instruction10I64Store1617h182e483b5d1f061aE $_ZN16fluentbase_rwasm6engine8bytecode11Instruction9I64Store817h526612246d9ddf21E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction10I32Store1617hca8b523d1ae5f2e3E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction9I32Store817he0b442fd3078aee6E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction8F64Store17h1bef5e54231bb250E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction8F32Store17hec2ebb21e504cd67E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction8I64Store17h89ab85ee60d19babE $_ZN16fluentbase_rwasm6engine8bytecode11Instruction8I32Store17h872f9c7871ebacebE $_ZN16fluentbase_rwasm6engine8bytecode11Instruction10I64Load32U17h23d09f885a5937adE $_ZN16fluentbase_rwasm6engine8bytecode11Instruction10I64Load32S17h49f25e93182a6d7fE $_ZN16fluentbase_rwasm6engine8bytecode11Instruction10I64Load16U17h45752f27e52015c3E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction10I64Load16S17h4c99115fc890b4f1E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction9I64Load8U17he714b46eb51fdb6aE $_ZN16fluentbase_rwasm6engine8bytecode11Instruction9I64Load8S17hca5c17ae3d5df630E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction10I32Load16U17h8028c1c708344e30E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction10I32Load16S17hf1cf8b6c8e1439a9E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction9I32Load8U17h1efe4ffdd729a034E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction9I32Load8S17had8308ee0bfca844E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction7F64Load17h228cacdfaab7c45cE $_ZN16fluentbase_rwasm6engine8bytecode11Instruction7F32Load17ha53cf358c4faf33aE $_ZN16fluentbase_rwasm6engine8bytecode11Instruction7I64Load17h446992715d987c27E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction7I32Load17hc9962224fb36c9caE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hd58ee1a0be384b2eE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hc09e5225ffecc81cE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hf865673e65a90d34E $_ZN84_$LT$fluentbase_rwasm..engine..bytecode..Instruction$u20$as$u20$core..fmt..Debug$GT$3fmt17h707ac925193ceefaE $_ZN91_$LT$std..sys_common..backtrace.._print..DisplayBacktrace$u20$as$u20$core..fmt..Display$GT$3fmt17h4df41d0179c18cf3E $_ZN73_$LT$core..panic..panic_info..PanicInfo$u20$as$u20$core..fmt..Display$GT$3fmt17h86779b9539a63d8bE $_ZN44_$LT$$RF$T$u20$as$u20$core..fmt..Display$GT$3fmt17hb6c950e5d15a8b30E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h7e98d80d8d202b4fE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hb896ea0ca002cd75E $_ZN4core3ptr69drop_in_place$LT$fluentbase_rwasm..rwasm..compiler..CompilerError$GT$17h4fbc066a32be12e9E $_ZN85_$LT$fluentbase_rwasm..rwasm..compiler..CompilerError$u20$as$u20$core..fmt..Debug$GT$3fmt17h17e8488211b843e1E $_ZN4core3ptr103drop_in_place$LT$$RF$fluentbase_rwasm..engine..func_builder..control_frame..UnreachableControlFrame$GT$17hb2b463c12da4cf6aE $_ZN4core3ptr100drop_in_place$LT$$RF$mut$u20$std..io..Write..write_fmt..Adapter$LT$alloc..vec..Vec$LT$u8$GT$$GT$$GT$17h0c80455d5d509305E $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$9write_str17h8a1e7fc0812d7d64E $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$10write_char17hf0002c36f4f11c08E $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$9write_fmt17h530c2aef9c2caaffE $_ZN4core3ptr29drop_in_place$LT$$LP$$RP$$GT$17h0f91acbaae6504b7E $_ZN53_$LT$core..fmt..Error$u20$as$u20$core..fmt..Debug$GT$3fmt17h484b916f08202a4dE $_ZN69_$LT$core..alloc..layout..LayoutError$u20$as$u20$core..fmt..Debug$GT$3fmt17h91f8a91f50c06451E $_ZN36_$LT$T$u20$as$u20$core..any..Any$GT$7type_id17h76292dc508a8239cE $_ZN68_$LT$core..fmt..builders..PadAdapter$u20$as$u20$core..fmt..Write$GT$9write_str17h0ca1332271675c3dE $_ZN4core3fmt5Write10write_char17h211114306681f799E $_ZN4core3fmt5Write9write_fmt17h6b0857945e2fb1fbE $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$9write_str17h5ade3ccc425e9316E $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$10write_char17h23999495c2903dadE $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$9write_fmt17h46f8102f59f8d877E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h66a98f6b1b88a1b2E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h0378a3134a292d2fE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hb1ad24e9e9f5c7bfE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hf8ed2ae475a16a7eE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hdc692a1425852325E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hb258c103a893c409E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h4c21798534f0b662E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h3b08d0613b32a2cbE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h081a2c5ccb5806fcE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h0170325fd6ac7ed1E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h0148759916278cccE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h25bc9e43976bee3aE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hdf8e778951fa138eE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hbcdd8cd74f79a19dE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hb1e9077d1ae8175dE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hb9f783d76b756f1dE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hb5fee1a5cbac4022E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h03a3d0658f2ce9b8E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hdde188e0bcd649feE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h499ddf15f5b70aa6E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h02f0e90ae429f35fE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hef3655b183b2ad61E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h9090aa2dd0575361E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hacd031d9e54fd2a2E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hea510ef7f7130083E $_ZN4core3ptr71drop_in_place$LT$wasmparser_nostd..binary_reader..BinaryReaderError$GT$17h2a70c990122cc2f1E.356 $_ZN87_$LT$wasmparser_nostd..binary_reader..BinaryReaderError$u20$as$u20$core..fmt..Debug$GT$3fmt17hbe26464cceb4f06eE $_ZN65_$LT$smallvec..CollectionAllocErr$u20$as$u20$core..fmt..Debug$GT$3fmt17he8e37867c3011d8eE $_ZN4core3ptr24drop_in_place$LT$u16$GT$17h8385e94ec0ed86deE.317 $_ZN4core3fmt3num50_$LT$impl$u20$core..fmt..Debug$u20$for$u20$u16$GT$3fmt17h3f5759c205a5e1fbE.318 $_ZN4core3ptr110drop_in_place$LT$fluentbase_rwasm..module..init_expr..ConstExpr..new..expr_op..$u7b$$u7b$closure$u7d$$u7d$$GT$17h4b79f35b1df40ed5E $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17hbe9a9f3a4cd24f90E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h91d83eda753a1e78E $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17h099d164f699ff7ccE $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h8c92fa13465c5ae4E $_ZN4core3ptr110drop_in_place$LT$fluentbase_rwasm..module..init_expr..ConstExpr..new..expr_op..$u7b$$u7b$closure$u7d$$u7d$$GT$17h8721ebcc5f766bcaE $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17hca43164467cd1ec7E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17hb75cb8ff5cb93b7aE $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17h912d4ac471248251E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h81691b102ef7fc84E $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17h511467d094c35410E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h96911e251348e7a0E $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17h5d320bc725169591E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17hd1e6badcfd988a27E $_ZN4core3ptr110drop_in_place$LT$fluentbase_rwasm..module..init_expr..ConstExpr..new..expr_op..$u7b$$u7b$closure$u7d$$u7d$$GT$17h4af162153c163ae8E $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17h5ee7e09c7a1b77acE $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17hee7fda8b1db85421E $_ZN4core3ptr110drop_in_place$LT$fluentbase_rwasm..module..init_expr..ConstExpr..new..expr_op..$u7b$$u7b$closure$u7d$$u7d$$GT$17h9e84c246ab8a647dE $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17hee41a416bb235e20E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h620376e968220fb6E $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17h9f6c90cc19b48078E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17hfb85e2c1110e6322E $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17h483deb75d9ccc091E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h995ab1ee7814acc4E $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17hdaffb0294091f95aE $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h77cf8c40a2bf3b4dE $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17h213cbefe7c7ce482E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h6bb14d46683bc887E $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17h7c75c0a7b7f5a8fbE $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h2014c61a8f2fe9ccE $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17hdb3c9606caef5903E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h06eaa6f6ff0730afE $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17h8f5a74d1db135092E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h7b3bd5147a4a56c5E $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17he8e85357122ce2caE $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h184b460c8ad48f80E $_ZN4core3ptr51drop_in_place$LT$core..array..TryFromSliceError$GT$17h643c9033224ba658E.1971 $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hdb5b5203262e97b8E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hb1a48d662dc724f2E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hc8ea651f767efe44E $_ZN70_$LT$fluentbase_rwasm..store..StoreIdx$u20$as$u20$core..fmt..Debug$GT$3fmt17hc60fa7aad60a21d7E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h0db3538e3e9bb8b6E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hdd47725d03cf9c54E $_ZN72_$LT$fluentbase_rwasm..engine..EngineIdx$u20$as$u20$core..fmt..Debug$GT$3fmt17h62d85859bf3a9867E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h08b15b51dc9cddb2E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h2e221eb68a637839E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h40f0948eb4c81bd5E $_ZN4core3ptr23drop_in_place$LT$u8$GT$17h3a4573856f59c242E $_ZN79_$LT$fluentbase_rwasm..common..value..ValueType$u20$as$u20$core..fmt..Debug$GT$3fmt17he5ce659d4b46f18cE $_ZN73_$LT$fluentbase_rwasm..global..GlobalType$u20$as$u20$core..fmt..Debug$GT$3fmt17h97c51383e9bb384dE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17ha65f3acab33edd0bE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hf4d6b98bcb767b71E $_ZN4core3fmt3num50_$LT$impl$u20$core..fmt..Debug$u20$for$u20$u32$GT$3fmt17h91cbdc71e9faf38dE.1995 $_ZN71_$LT$fluentbase_rwasm..table..TableType$u20$as$u20$core..fmt..Debug$GT$3fmt17h30fa8df3458bcadaE $_ZN93_$LT$fluentbase_rwasm..module..compile..block_type..BlockType$u20$as$u20$core..fmt..Debug$GT$3fmt17hb1e666b05dc99917E $_ZN93_$LT$fluentbase_rwasm..engine..func_builder..labels..LabelRef$u20$as$u20$core..fmt..Debug$GT$3fmt17h67a9c5045182bbe3E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h0637bacf599acbb7E $_ZN66_$LT$core..option..Option$LT$T$GT$$u20$as$u20$core..fmt..Debug$GT$3fmt17h13aced3c6a22a469E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hb09d39a474e58c5dE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h1967771f4a1027faE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hc659c07c3675fedfE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hb536c572e509790fE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h7fb46356be0881dfE $_ZN4core3ptr84drop_in_place$LT$fluentbase_rwasm..engine..func_builder..error..TranslationError$GT$17h16cfcc8f57cfb321E $_ZN100_$LT$fluentbase_rwasm..engine..func_builder..error..TranslationError$u20$as$u20$core..fmt..Debug$GT$3fmt17h95a4016c8ffe7a06E $_ZN70_$LT$core..num..error..TryFromIntError$u20$as$u20$core..fmt..Debug$GT$3fmt17hf185e907f5f74c13E $_ZN81_$LT$fluentbase_rwasm..memory..error..MemoryError$u20$as$u20$core..fmt..Debug$GT$3fmt17hb13334e8ba4346a2E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h54dab14f4daf63e9E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17ha75c1c41a40fe11fE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hc6e9625cf19874efE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h3365e3f51cf233b0E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hcd69c654c698941aE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h0859aae40be31b86E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hd0d6d143607f93cfE $_ZN73_$LT$fluentbase_rwasm..memory..MemoryType$u20$as$u20$core..fmt..Debug$GT$3fmt17heed7d287948cb3a9E $_ZN75_$LT$fluentbase_rwasm..common..units..Pages$u20$as$u20$core..fmt..Debug$GT$3fmt17he9c2b29f4d546000E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h0760c681f4ad3a5dE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hdef462c67a318e00E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17ha4da91920300f715E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h121fefbd8dd4a0a4E $_ZN4core3ptr65drop_in_place$LT$fluentbase_rwasm..module..import..ImportName$GT$17h1aba85dbc2885b19E.1647 $_ZN81_$LT$fluentbase_rwasm..module..import..ImportName$u20$as$u20$core..fmt..Debug$GT$3fmt17h6f8f2b716169a2b9E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h4c2f3a9c25272f6dE $_ZN4core3ptr68drop_in_place$LT$fluentbase_rwasm..instance..exports..ExternType$GT$17hb1744ec93d4a22e6E.1676 $_ZN84_$LT$fluentbase_rwasm..instance..exports..ExternType$u20$as$u20$core..fmt..Debug$GT$3fmt17haa2f71cee4f3f40bE $_ZN4core3ptr64drop_in_place$LT$fluentbase_rwasm..func..func_type..FuncType$GT$17h1dbe3c6aaca339d3E.1675 $_ZN80_$LT$fluentbase_rwasm..func..func_type..FuncType$u20$as$u20$core..fmt..Debug$GT$3fmt17h4a9de787880133e7E $_ZN4core3ptr49drop_in_place$LT$alloc..boxed..Box$LT$str$GT$$GT$17h0cbd59b3afa88a66E.1648 $_ZN67_$LT$alloc..boxed..Box$LT$T$C$A$GT$$u20$as$u20$core..fmt..Debug$GT$3fmt17h6468c076b27aab01E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h4b2b539bd9045c28E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hc4b5e7db3926e347E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17he74cc1f17f9f8512E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h53804bd2a1f675a0E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h1ac9fd1a2b5a1fd0E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hc703d0fb53580b34E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h8b9cbd77a05809e4E $_ZN67_$LT$core..array..TryFromSliceError$u20$as$u20$core..fmt..Debug$GT$3fmt17hd401be752eec5d67E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h321d1d44b7013e57E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hcbbfef2417d4de67E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h46e0a46262f10759E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h49ccc86bd1e5fb74E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h640a9492c19f1433E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h5814f6be6d69eb12E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hece50b1a6808c37aE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h4262e96776c6b30bE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h45efd7aee88babcaE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h4eee5d8d4daf1686E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h4fa57ff2cabd1e8fE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h7e424eeed5ef6ad7E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h7478fd0b83666e4cE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hf65a655b4b20684dE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hc194bf1b9f84dea3E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h507b7d048b2fe5f3E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17haccaa7a2c81b13b5E $_ZN67_$LT$fluentbase_rwasm..table..Table$u20$as$u20$core..fmt..Debug$GT$3fmt17h9515c2abb4c6d1aeE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h4aba34259b1d6a7fE $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$9write_str17h5c2cadee90d56143E $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$10write_char17h27ae87b3f0502e89E $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$9write_fmt17he5623557b46c9f14E $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$9write_str17h5410255f6f1cffdaE $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$10write_char17h8df6ad3e47b3db09E $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$9write_fmt17h767e3951140485daE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h6b56010a9b83cff1E $_ZN63_$LT$core..cell..BorrowMutError$u20$as$u20$core..fmt..Debug$GT$3fmt17h5ff608d31843f647E $_ZN4core3ptr76drop_in_place$LT$std..io..Write..write_fmt..Adapter$LT$std..fs..File$GT$$GT$17h52728ec968f0276fE $_ZN80_$LT$std..io..Write..write_fmt..Adapter$LT$T$GT$$u20$as$u20$core..fmt..Write$GT$9write_str17h76eedc75bb6378d5E $_ZN4core3fmt5Write10write_char17h90909c5802b59668E $_ZN4core3fmt5Write9write_fmt17h75360e1f99a757d6E $_ZN4core3ptr39drop_in_place$LT$std..path..PathBuf$GT$17h6ddd639a8c9f68b6E $_ZN36_$LT$T$u20$as$u20$core..any..Any$GT$7type_id17h24282cfc60af2fb7E $_ZN36_$LT$T$u20$as$u20$core..any..Any$GT$7type_id17h044f21d32d5b283dE $_ZN93_$LT$std..panicking..begin_panic_handler..StrPanicPayload$u20$as$u20$core..panic..BoxMeUp$GT$8take_box17h58336960329d5a64E $_ZN93_$LT$std..panicking..begin_panic_handler..StrPanicPayload$u20$as$u20$core..panic..BoxMeUp$GT$3get17hf405242ca3f796feE $_ZN4core3ptr70drop_in_place$LT$std..panicking..begin_panic_handler..PanicPayload$GT$17h6edfa35ffe77d6beE $_ZN90_$LT$std..panicking..begin_panic_handler..PanicPayload$u20$as$u20$core..panic..BoxMeUp$GT$8take_box17h30aba30642f939fcE $_ZN90_$LT$std..panicking..begin_panic_handler..PanicPayload$u20$as$u20$core..panic..BoxMeUp$GT$3get17h9957b7b945acc8d5E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h208b043fcfec43f0E $_ZN4core3ptr42drop_in_place$LT$alloc..string..String$GT$17hf11d503c921946e0E $_ZN58_$LT$alloc..string..String$u20$as$u20$core..fmt..Debug$GT$3fmt17h88fcaab311e9b73dE.3544 $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17he4c12901fd4cd8bfE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h780a16c012e0fd5fE $_ZN4core3ptr47drop_in_place$LT$alloc..vec..Vec$LT$u32$GT$$GT$17h47a857cc3cd9c8beE.5200 $_ZN65_$LT$alloc..vec..Vec$LT$T$C$A$GT$$u20$as$u20$core..fmt..Debug$GT$3fmt17hdec5e08820101b7cE $_ZN82_$LT$wasmparser_nostd..binary_reader..BinaryReader$u20$as$u20$core..fmt..Debug$GT$3fmt17h4040d2268f6b1330E $_ZN4core3fmt3num49_$LT$impl$u20$core..fmt..Debug$u20$for$u20$u8$GT$3fmt17h0001a1d69e28c78dE.5190 $_ZN4core3fmt3num50_$LT$impl$u20$core..fmt..Debug$u20$for$u20$u64$GT$3fmt17h171e99e1d5244df8E.5180 $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17he7e1b62ff7851983E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hf5340a237ad1f147E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hc582bd54d13d9c12E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h083cd599ef8140e8E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h0ef1e5691ca9f318E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hdc6caab6de8d5919E $_ZN87_$LT$wasmparser_nostd..readers..core..operators..MemArg$u20$as$u20$core..fmt..Debug$GT$3fmt17hacb32007675e1abaE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hfe40f6c79af4295dE $_ZN84_$LT$wasmparser_nostd..readers..core..types..TagKind$u20$as$u20$core..fmt..Debug$GT$3fmt17hdc28e68258eb4ad4E)
-  (data $.rodata (i32.const 1048576) "H\00\00\004\00\00\00\04\00\00\00I\00\00\00J\00\00\00\04\00\00\00\04\00\00\00F\00\00\00\00\04\00\00runtime/examples/src/lib.rs\00$\00\10\00\1b\00\00\00\1a\00\00\00\05\00\00\00$\00\10\00\1b\00\00\00\1b\00\00\006\00\00\00$\00\10\00\1b\00\00\00\1c\00\00\00.\00\00\00K\00\00\00\04\00\00\00\04\00\00\00L\00\00\00M\00\00\00N\00\00\00library/alloc/src/raw_vec.rs\88\00\10\00\1c\00\00\00\16\02\00\00\05\00\00\00a formatting trait implementation returned an error\00O\00\00\00\00\00\00\00\01\00\00\00P\00\00\00library/alloc/src/fmt.rs\f8\00\10\00\18\00\00\00b\02\00\00 \00\00\00O\00\00\00\00\00\00\00\01\00\00\00Q\00\00\00library/alloc/src/sync.rs\00\00\000\01\10\00\19\00\00\00o\01\00\002\00\00\00 (1 << \00 \91\10\00\00\00\00\00\5c\01\10\00\07\00\00\00vX\10\00\01\00\00\00library/core/src/fmt/mod.rs\006#\10\00\02\00\00\00BorrowMutError[\00 \91\10\00\00\00\00\00\18\93\10\00\01\00\00\00\18\93\10\00\01\00\00\00panicked at '\00\00\00\d4\01\10\00\01\00\00\00|J\10\00\03\00\00\00O\00\00\00\00\00\00\00\01\00\00\00R\00\00\00index out of bounds: the len is  but the index is \00\00\f8\01\10\00 \00\00\00\18\02\10\00\12\00\00\00==!=assertion failed: `(left  right)`\0a  left: ``,\0a right: `\00@\02\10\00\19\00\00\00Y\02\10\00\12\00\00\00k\02\10\00\0c\00\00\00R^\10\00\01\00\00\00`: \00@\02\10\00\19\00\00\00Y\02\10\00\12\00\00\00k\02\10\00\0c\00\00\00\98\02\10\00\03\00\00\00: \00\00 \91\10\00\00\00\00\00\bc\02\10\00\02\00\00\00K\00\00\00\0c\00\00\00\04\00\00\00S\00\00\00T\00\00\00U\00\00\00     {  {\0a,\0a} }((\0a,0xlibrary/core/src/fmt/num.rs\fd\02\10\00\1b\00\00\00i\00\00\00\14\00\00\0000010203040506070809101112131415161718192021222324252627282930313233343536373839404142434445464748495051525354555657585960616263646566676869707172737475767778798081828384858687888990919293949596979899K\00\00\00\04\00\00\00\04\00\00\00V\00\00\00W\00\00\00X\00\00\00K\00\00\00\08\00\00\00\04\00\00\00\01\00\00\00falsetrue\00\00\00|\01\10\00\1b\00\00\00\1b\09\00\00\16\00\00\00|\01\10\00\1b\00\00\00\14\09\00\00\1e\00\00\00()range start index  out of range for slice of length \00\00F\04\10\00\12\00\00\00X\04\10\00\22\00\00\00range end index \8c\04\10\00\10\00\00\00X\04\10\00\22\00\00\00slice index starts at  but ends at \00\ac\04\10\00\16\00\00\00\c2\04\10\00\0d\00\00\00source slice length () does not match destination slice length (\e0\04\10\00\15\00\00\00\f5\04\10\00+\00\00\00vX\10\00\01\00\00\00\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\03\03\03\03\03\03\03\03\03\03\03\03\03\03\03\03\04\04\04\04\04\00\00\00\00\00\00\00\00\00\00\00[...]byte index  is not a char boundary; it is inside  (bytes ) of `=\06\10\00\0b\00\00\00H\06\10\00&\00\00\00n\06\10\00\08\00\00\00v\06\10\00\06\00\00\00R^\10\00\01\00\00\00begin <= end ( <= ) when slicing `\00\00\a4\06\10\00\0e\00\00\00\b2\06\10\00\04\00\00\00\b6\06\10\00\10\00\00\00R^\10\00\01\00\00\00 is out of bounds of `\00\00=\06\10\00\0b\00\00\00\e8\06\10\00\16\00\00\00R^\10\00\01\00\00\00library/core/src/str/mod.rs\00\18\07\10\00\1b\00\00\00\03\01\00\00\1d\00\00\00library/core/src/unicode/printable.rs\00\00\00D\07\10\00%\00\00\00\1a\00\00\006\00\00\00D\07\10\00%\00\00\00\0a\00\00\00\1c\00\00\00\00\06\01\01\03\01\04\02\05\07\07\02\08\08\09\02\0a\05\0b\02\0e\04\10\01\11\02\12\05\13\11\14\01\15\02\17\02\19\0d\1c\05\1d\08\1f\01$\01j\04k\02\af\03\b1\02\bc\02\cf\02\d1\02\d4\0c\d5\09\d6\02\d7\02\da\01\e0\05\e1\02\e7\04\e8\02\ee \f0\04\f8\02\fa\03\fb\01\0c';>NO\8f\9e\9e\9f{\8b\93\96\a2\b2\ba\86\b1\06\07\096=>V\f3\d0\d1\04\14\1867VW\7f\aa\ae\af\bd5\e0\12\87\89\8e\9e\04\0d\0e\11\12)14:EFIJNOde\5c\b6\b7\1b\1c\07\08\0a\0b\14\1769:\a8\a9\d8\d9\097\90\91\a8\07\0a;>fi\8f\92\11o_\bf\ee\efZb\f4\fc\ffST\9a\9b./'(U\9d\a0\a1\a3\a4\a7\a8\ad\ba\bc\c4\06\0b\0c\15\1d:?EQ\a6\a7\cc\cd\a0\07\19\1a\22%>?\e7\ec\ef\ff\c5\c6\04 #%&(38:HJLPSUVXZ\5c^`cefksx}\7f\8a\a4\aa\af\b0\c0\d0\ae\afno\be\93^\22{\05\03\04-\03f\03\01/.\80\82\1d\031\0f\1c\04$\09\1e\05+\05D\04\0e*\80\aa\06$\04$\04(\084\0bNC\817\09\16\0a\08\18;E9\03c\08\090\16\05!\03\1b\05\01@8\04K\05/\04\0a\07\09\07@ '\04\0c\096\03:\05\1a\07\04\0c\07PI73\0d3\07.\08\0a\81&RK+\08*\16\1a&\1c\14\17\09N\04$\09D\0d\19\07\0a\06H\08'\09u\0bB>*\06;\05\0a\06Q\06\01\05\10\03\05\80\8bb\1eH\08\0a\80\a6^\22E\0b\0a\06\0d\13:\06\0a6,\04\17\80\b9<dS\0cH\09\0aFE\1bH\08S\0dI\07\0a\80\f6F\0a\1d\03GI7\03\0e\08\0a\069\07\0a\816\19\07;\03\1cV\01\0f2\0d\83\9bfu\0b\80\c4\8aLc\0d\840\10\16\8f\aa\82G\a1\b9\829\07*\04\5c\06&\0aF\0a(\05\13\82\b0[eK\049\07\11@\05\0b\02\0e\97\f8\08\84\d6*\09\a2\e7\813\0f\01\1d\06\0e\04\08\81\8c\89\04k\05\0d\03\09\07\10\92`G\09t<\80\f6\0as\08p\15Fz\14\0c\14\0cW\09\19\80\87\81G\03\85B\0f\15\84P\1f\06\06\80\d5+\05>!\01p-\03\1a\04\02\81@\1f\11:\05\01\81\d0*\82\e6\80\f7)L\04\0a\04\02\83\11DL=\80\c2<\06\01\04U\05\1b4\02\81\0e,\04d\0cV\0a\80\ae8\1d\0d,\04\09\07\02\0e\06\80\9a\83\d8\04\11\03\0d\03w\04_\06\0c\04\01\0f\0c\048\08\0a\06(\08\22N\81T\0c\1d\03\09\076\08\0e\04\09\07\09\07\80\cb%\0a\84\06\00\01\03\05\05\06\06\02\07\06\08\07\09\11\0a\1c\0b\19\0c\1a\0d\10\0e\0c\0f\04\10\03\12\12\13\09\16\01\17\04\18\01\19\03\1a\07\1b\01\1c\02\1f\16 \03+\03-\0b.\010\031\022\01\a7\02\a9\02\aa\04\ab\08\fa\02\fb\05\fd\02\fe\03\ff\09\adxy\8b\8d\a20WX\8b\8c\90\1c\dd\0e\0fKL\fb\fc./?\5c]_\e2\84\8d\8e\91\92\a9\b1\ba\bb\c5\c6\c9\ca\de\e4\e5\ff\00\04\11\12)147:;=IJ]\84\8e\92\a9\b1\b4\ba\bb\c6\ca\ce\cf\e4\e5\00\04\0d\0e\11\12)14:;EFIJ^de\84\91\9b\9d\c9\ce\cf\0d\11):;EIW[\5c^_de\8d\91\a9\b4\ba\bb\c5\c9\df\e4\e5\f0\0d\11EIde\80\84\b2\bc\be\bf\d5\d7\f0\f1\83\85\8b\a4\a6\be\bf\c5\c7\cf\da\dbH\98\bd\cd\c6\ce\cfINOWY^_\89\8e\8f\b1\b6\b7\bf\c1\c6\c7\d7\11\16\17[\5c\f6\f7\fe\ff\80mq\de\df\0e\1fno\1c\1d_}~\ae\af\7f\bb\bc\16\17\1e\1fFGNOXZ\5c^~\7f\b5\c5\d4\d5\dc\f0\f1\f5rs\8ftu\96&./\a7\af\b7\bf\c7\cf\d7\df\9a@\97\980\8f\1f\d2\d4\ce\ffNOZ[\07\08\0f\10'/\ee\efno7=?BE\90\91Sgu\c8\c9\d0\d1\d8\d9\e7\fe\ff\00 _\22\82\df\04\82D\08\1b\04\06\11\81\ac\0e\80\ab\05\1f\09\81\1b\03\19\08\01\04/\044\04\07\03\01\07\06\07\11\0aP\0f\12\07U\07\03\04\1c\0a\09\03\08\03\07\03\02\03\03\03\0c\04\05\03\0b\06\01\0e\15\05N\07\1b\07W\07\02\06\17\0cP\04C\03-\03\01\04\11\06\0f\0c:\04\1d%_ m\04j%\80\c8\05\82\b0\03\1a\06\82\fd\03Y\07\16\09\18\09\14\0c\14\0cj\06\0a\06\1a\06Y\07+\05F\0a,\04\0c\04\01\031\0b,\04\1a\06\0b\03\80\ac\06\0a\06/1M\03\80\a4\08<\03\0f\03<\078\08+\05\82\ff\11\18\08/\11-\03!\0f!\0f\80\8c\04\82\97\19\0b\15\88\94\05/\05;\07\02\0e\18\09\80\be\22t\0c\80\d6\1a\0c\05\80\ff\05\80\df\0c\f2\9d\037\09\81\5c\14\80\b8\08\80\cb\05\0a\18;\03\0a\068\08F\08\0c\06t\0b\1e\03Z\04Y\09\80\83\18\1c\0a\16\09L\04\80\8a\06\ab\a4\0c\17\041\a1\04\81\da&\07\0c\05\05\80\a6\10\81\f5\07\01 *\06L\04\80\8d\04\80\be\03\1b\03\0f\0dlibrary/core/src/unicode/unicode_data.rs\08\0d\10\00(\00\00\00P\00\00\00(\00\00\00\08\0d\10\00(\00\00\00\5c\00\00\00\16\00\00\000123456789abcdeflibrary/core/src/escape.rs\00\00`\0d\10\00\1a\00\00\004\00\00\00\05\00\00\00\5cu{\00`\0d\10\00\1a\00\00\00b\00\00\00#\00\00\00TryFromIntError\00K\00\00\00\04\00\00\00\04\00\00\00Y\00\00\00TryFromSliceError\00\00\00K\00\00\00\04\00\00\00\04\00\00\00\0f\00\00\00Error\00\00\00\00\03\00\00\83\04 \00\91\05`\00]\13\a0\00\12\17 \1f\0c `\1f\ef,\a0+*0 ,o\a6\e0,\02\a8`-\1e\fb`.\00\fe 6\9e\ff`6\fd\01\e16\01\0a!7$\0d\e17\ab\0ea9/\18\a190\1caH\f3\1e\a1L@4aP\f0j\a1QOo!R\9d\bc\a1R\00\cfaSe\d1\a1S\00\da!T\00\e0\e1U\ae\e2aW\ec\e4!Y\d0\e8\a1Y \00\eeY\f0\01\7fZ\00p\00\07\00-\01\01\01\02\01\02\01\01H\0b0\15\10\01e\07\02\06\02\02\01\04#\01\1e\1b[\0b:\09\09\01\18\04\01\09\01\03\01\05+\03<\08*\18\01 7\01\01\01\04\08\04\01\03\07\0a\02\1d\01:\01\01\01\02\04\08\01\09\01\0a\02\1a\01\02\029\01\04\02\04\02\02\03\03\01\1e\02\03\01\0b\029\01\04\05\01\02\04\01\14\02\16\06\01\01:\01\01\02\01\04\08\01\07\03\0a\02\1e\01;\01\01\01\0c\01\09\01(\01\03\017\01\01\03\05\03\01\04\07\02\0b\02\1d\01:\01\02\01\02\01\03\01\05\02\07\02\0b\02\1c\029\02\01\01\02\04\08\01\09\01\0a\02\1d\01H\01\04\01\02\03\01\01\08\01Q\01\02\07\0c\08b\01\02\09\0b\07I\02\1b\01\01\01\01\017\0e\01\05\01\02\05\0b\01$\09\01f\04\01\06\01\02\02\02\19\02\04\03\10\04\0d\01\02\02\06\01\0f\01\00\03\00\03\1d\02\1e\02\1e\02@\02\01\07\08\01\02\0b\09\01-\03\01\01u\02\22\01v\03\04\02\09\01\06\03\db\02\02\01:\01\01\07\01\01\01\01\02\08\06\0a\02\010\1f1\040\07\01\01\05\01(\09\0c\02 \04\02\02\01\038\01\01\02\03\01\01\03:\08\02\02\98\03\01\0d\01\07\04\01\06\01\03\02\c6@\00\01\c3!\00\03\8d\01` \00\06i\02\00\04\01\0a \02P\02\00\01\03\01\04\01\19\02\05\01\97\02\1a\12\0d\01&\08\19\0b.\030\01\02\04\02\02'\01C\06\02\02\02\02\0c\01\08\01/\013\01\01\03\02\02\05\02\01\01*\02\08\01\ee\01\02\01\04\01\00\01\00\10\10\10\00\02\00\01\e2\01\95\05\00\03\01\02\05\04(\03\04\01\a5\02\00\04\00\02P\03F\0b1\04{\016\0f)\01\02\02\0a\031\04\02\02\07\01=\03$\05\01\08>\01\0c\024\09\0a\04\02\01_\03\02\01\01\02\06\01\02\01\9d\01\03\08\15\029\02\01\01\01\01\16\01\0e\07\03\05\c3\08\02\03\01\01\17\01Q\01\02\06\01\01\02\01\01\02\01\02\eb\01\02\04\06\02\01\02\1b\02U\08\02\01\01\02j\01\01\01\02\06\01\01e\03\02\04\01\05\00\09\01\02\f5\01\0a\02\01\01\04\01\90\04\02\02\04\01 \0a(\06\02\04\08\01\09\06\02\03.\0d\01\02\00\07\01\06\01\01R\16\02\07\01\02\01\02z\06\03\01\01\02\01\07\01\01H\02\03\01\01\01\00\02\0b\024\05\05\01\01\01\00\01\06\0f\00\05;\07\00\01?\04Q\01\00\02\00.\02\17\00\01\01\03\04\05\08\08\02\07\1e\04\94\03\007\042\08\01\0e\01\16\05\01\0f\00\07\01\11\02\07\01\02\01\05d\01\a0\07\00\01=\04\00\04\00\07m\07\00`\80\f0\00Layoutsize\00\00\00K\00\00\00\04\00\00\00\04\00\00\00Z\00\00\00LayoutErrorassertion failed: old_left_len >= count\00\00\e0L\10\00[\00\00\00\ca\05\00\00\0d\00\00\00assertion failed: len > 0\00\00\00\e0L\10\00[\00\00\00e\01\00\00\09\00\00\00rwasm/src/engine/bytecode/mod.rsexpected Instruction::ConsumeFuel but found: \00\00\00\f4\11\10\00-\00\00\00\d4\11\10\00 \00\00\00\a3\01\00\00\16\00\00\00tried to update call index of a non-call instruction: \00\00<\12\10\006\00\00\00h$\10\00-\00\00\00\0e\01\00\00\12\00\00\00tried to update branch offset of a non-branch instruction: \00\8c\12\10\00;\00\00\00h$\10\00-\00\00\00\1e\01\00\00\12\00\00\00rwasm/src/rwasm/binary_format/instruction.rsinternal error: entered unreachable code: not supported opcode: \0c\13\10\00@\00\00\00\e0\12\10\00,\00\00\00\06\01\00\00\12\00\00\00J\00\00\00\04\00\00\00\04\00\00\00[\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\5c\00\00\00BrIfEqzBrIfNezBrAdjustBrAdjustIfNez\00J\00\00\00\04\00\00\00\04\00\00\00]\00\00\00ConsumeFuel\00J\00\00\00\04\00\00\00\04\00\00\00^\00\00\00J\00\00\00\04\00\00\00\04\00\00\00_\00\00\00ReturnIfNezReturnCallInternal\00\00\00J\00\00\00\04\00\00\00\04\00\00\00`\00\00\00J\00\00\00\04\00\00\00\04\00\00\00a\00\00\00J\00\00\00\04\00\00\00\04\00\00\00b\00\00\00ReturnCallIndirectUnsafeJ\00\00\00\04\00\00\00\04\00\00\00c\00\00\00CallInternalCallIndirectUnsafe\00\00J\00\00\00\04\00\00\00\04\00\00\00d\00\00\00J\00\00\00\04\00\00\00\04\00\00\00e\00\00\00J\00\00\00\04\00\00\00\04\00\00\00f\00\00\00J\00\00\00\04\00\00\00\04\00\00\00g\00\00\00J\00\00\00\04\00\00\00\04\00\00\00h\00\00\00J\00\00\00\04\00\00\00\04\00\00\00i\00\00\00J\00\00\00\04\00\00\00\04\00\00\00j\00\00\00J\00\00\00\04\00\00\00\04\00\00\00k\00\00\00J\00\00\00\04\00\00\00\04\00\00\00l\00\00\00ReachedUnreachableNeedMoreIllegalOpcode\00J\00\00\00\04\00\00\00\04\00\00\00G\00\00\00@\1d\10\00\11\00\00\00/rustc/8771282d4e7a5c4569e49d1f878fb3ba90a974d0/library/alloc/src/vec/spec_from_iter_nested.rs\00\00L\15\10\00^\00\00\00;\00\00\00\12\00\00\00\bcj\10\00L\00\00\00\1a\0b\00\00\0d\00\00\00\ac\1d\10\00\1c\00\00\00\f5\00\00\00\0d\00\00\00\ac\1d\10\00\1c\00\00\00\f6\00\00\00\0d\00\00\00rwasm/src/module/builder.rs\00\ec\15\10\00\1b\00\00\00V\00\00\00\0a\00\00\00\ec\15\10\00\1b\00\00\00[\00\00\00\0a\00\00\00\ec\15\10\00\1b\00\00\00`\00\00\00\09\00\00\00\ec\15\10\00\1b\00\00\00l\00\00\00\0e\00\00\00\ec\15\10\00\1b\00\00\00y\00\00\00\1e\00\00\00tried to initialize module function types twice\00X\16\10\00/\00\00\00\ec\15\10\00\1b\00\00\00\a5\00\00\00\09\00\00\00\ec\15\10\00\1b\00\00\00\ca\00\00\00%\00\00\00\ec\15\10\00\1b\00\00\00\fd\00\00\00\1d\00\00\00tried to initialize module function declarations twice\00\00\c0\16\10\006\00\00\00\ec\15\10\00\1b\00\00\00\f6\00\00\00\09\00\00\00tried to initialize module table declarations twice\00\10\17\10\003\00\00\00\ec\15\10\00\1b\00\00\00\11\01\00\00\09\00\00\00tried to initialize module linear memory declarations twice\00\5c\17\10\00;\00\00\00\ec\15\10\00\1b\00\00\00*\01\00\00\09\00\00\00tried to initialize module global variable declarations twice\00\00\00\b0\17\10\00=\00\00\00\ec\15\10\00\1b\00\00\00M\01\00\00\09\00\00\00tried to initialize module export declarations twice\08\18\10\004\00\00\00\ec\15\10\00\1b\00\00\00y\01\00\00\09\00\00\00encountered multiple start functions: , T\18\10\00&\00\00\00z\18\10\00\02\00\00\00\ec\15\10\00\1b\00\00\00\90\01\00\00\0d\00\00\00\ec\15\10\00\1b\00\00\00\a6\01\00\00\09\00\00\00tried to initialize module linear memory data segments twice\ac\18\10\00<\00\00\00\ec\15\10\00\1b\00\00\00\bb\01\00\00\09\00\00\00\08\00\00\00\04\00\00\00\02\00\00\00\01\00\00\00internal error: entered unreachable code: missing [drop_locals] call/s somewhere\10\19\10\00P\00\00\00\e8B\10\00\22\00\00\00\ad\00\00\00\0d\00\00\00reason\00\00J\00\00\00\04\00\00\00\04\00\00\00m\00\00\00InstructionTrap\00J\00\00\00\04\00\00\00\04\00\00\00n\00\00\00I32Exit\00J\00\00\00\04\00\00\00\04\00\00\00o\00\00\00Message\00J\00\00\00\04\00\00\00\04\00\00\00p\00\00\00HostJ\00\00\00\04\00\00\00\04\00\00\00q\00\00\00UnreachableCodeReachedMemoryOutOfBoundsTableOutOfBoundsIndirectCallToNullIntegerDivisionByZeroIntegerOverflowBadConversionToIntegerStackOverflowBadSignatureGrowthOperationLimitedEngineIdx\00J\00\00\00\04\00\00\00\04\00\00\00F\00\00\00assertion failed: 8 <= buf.len()\94@\10\00]\00\00\00\f1\07\00\00\09\00\00\00wasmi does not support the `exception-handling` Wasm proposal\00\00\00\f0\1a\10\00=\00\00\00rwasm/src/module/export.rs\00\008\1b\10\00\1a\00\00\00w\00\00\00\11\00\00\00rwasm/src/rwasm/binary_format/reader_writer.rs\00\00d\1b\10\00.\00\00\00\11\00\00\00\09\00\00\00d\1b\10\00.\00\00\00/\00\00\00#\00\00\00assertion failed: self.sink.len() >= self.pos + n\00\00\00d\1b\10\00.\00\00\00F\00\00\00\09\00\00\00d\1b\10\00.\00\00\00L\00\00\00\09\00\00\00J\00\00\00\04\00\00\00\04\00\00\00F\00\00\00r\00\00\00\04\00\00\00\04\00\00\00s\00\00\00J\00\00\00\08\00\00\00\04\00\00\00t\00\00\00Too many lock readers, cannot safely proceed/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/spin-0.9.8/src/rwlock.rs\00d\1c\10\00[\00\00\00\0d\01\00\00\0d\00\00\00/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/smallvec-1.11.0/src/lib.rs\00\00\00\d0\1c\10\00]\00\00\00V\01\00\00.\00\00\00capacity overflow\00\00\00\d0\1c\10\00]\00\00\00E\01\00\006\00\00\00assertion failed: new_cap >= len\d0\1c\10\00]\00\00\00\9e\04\00\00\0d\00\00\00dropu\00\00\00\02\00\00\00\02\00\00\00v\00\00\00keeprwasm/src/engine/code_map.rsmust initialize with a proper non-zero index\c8\1d\10\00,\00\00\00\ac\1d\10\00\1c\00\00\006\00\00\00\09\00\00\00invalid maximum stack height for function\00\00\00\0c\1e\10\00)\00\00\00\ac\1d\10\00\1c\00\00\00[\00\00\00 \00\00\00\ac\1d\10\00\1c\00\00\00\cb\00\00\00\09\00\00\00func  is already initialized`\1e\10\00\05\00\00\00e\1e\10\00\17\00\00\00\ac\1d\10\00\1c\00\00\00\c3\00\00\00\09\00\00\00\ac\1d\10\00\1c\00\00\00\ff\00\00\00\0a\00\00\00w\00\00\00\10\00\00\00\08\00\00\00x\00\00\00y\00\00\00y\00\00\00J\00\00\00\0c\00\00\00\04\00\00\00z\00\00\00{\00\00\00{\00\00\00|\00\00\00\10\00\00\00\04\00\00\00}\00\00\00~\00\00\00~\00\00\00w\00\00\00\10\00\00\00\08\00\00\00\7f\00\00\00\80\00\00\00\80\00\00\00|\00\00\00\10\00\00\00\04\00\00\00\81\00\00\00\82\00\00\00\82\00\00\00J\00\00\00\0c\00\00\00\04\00\00\00\83\00\00\00\84\00\00\00\84\00\00\00\85\00\00\00\18\00\00\00\08\00\00\00\86\00\00\00\87\00\00\00\87\00\00\00\88\00\00\00\14\00\00\00\04\00\00\00\89\00\00\00\8a\00\00\00\8a\00\00\00|\00\00\00\10\00\00\00\04\00\00\00\8b\00\00\00\8c\00\00\00\8c\00\00\00|\00\00\00\10\00\00\00\04\00\00\00\8d\00\00\00\8e\00\00\00\8e\00\00\00w\00\00\00\10\00\00\00\08\00\00\00\8f\00\00\00\90\00\00\00\90\00\00\00w\00\00\00\10\00\00\00\08\00\00\00\91\00\00\00\92\00\00\00\92\00\00\00J\00\00\00\0c\00\00\00\04\00\00\00\93\00\00\00\94\00\00\00\94\00\00\00w\00\00\00\18\00\00\00\08\00\00\00\95\00\00\00\96\00\00\00\96\00\00\00J\00\00\00\0c\00\00\00\04\00\00\00\97\00\00\00\98\00\00\00\98\00\00\00\85\00\00\00\18\00\00\00\08\00\00\00\99\00\00\00\9a\00\00\00\9a\00\00\00due to Wasm validation this is guaranteed to suceedrwasm/src/module/init_expr.rs_ \10\00\1d\00\00\002\01\00\00\0e\00\00\00due to Wasm validation must have one operator on the stack\00\00_ \10\00\1d\00\00\005\01\00\00\0e\00\00\00due to Wasm validation operator stack must be empty now\00\d8 \10\007\00\00\00_ \10\00\1d\00\00\006\01\00\00\09\00\00\00encountered invalid value type for RefNull: (!\10\00,\00\00\00_ \10\00\1d\00\00\00\1f\01\00\00\1f\00\00\00encountered invalid Wasm const expression operator: l!\10\004\00\00\00_ \10\00\1d\00\00\00-\01\00\00\17\00\00\00must have rhs operator on the stack due to Wasm validation\00\00_ \10\00\1d\00\00\00\ea\00\00\00\12\00\00\00must have lhs operator on the stack due to Wasm validation\00\00_ \10\00\1d\00\00\00\ed\00\00\00\12\00\00\00unexpectedly encountered invalid const expression operator: P\22\10\00<\00\00\00_ \10\00\1d\00\00\00\09\01\00\00\11\00\00\00\9b\00\00\00\00\00\00\00\01\00\00\00\07\00\00\00\08\00\00\00rwasm/src/module/parser.rs\00\00\b8\22\10\00\1a\00\00\00\94\00\00\00+\00\00\00\b8\22\10\00\1a\00\00\00\e2\01\00\00\1d\00\00\00wasmi does not support the `component-model` Wasm proposal: bytes[..]\00\00\00\f4\22\10\00B\00\00\006#\10\00\02\00\00\008#\10\00\01\00\00\00\b8\22\10\00\1a\00\00\00\0d\02\00\00\09\00\00\00Pages\00\00\00J\00\00\00\04\00\00\00\04\00\00\00F\00\00\00FuncIdxSignatureIdxLocalDepthDataSegmentIdxElementSegmentIdxBranchTableTargetsBlockFuelAddressOffsetBranchOffsetJ\00\00\00\04\00\00\00\04\00\00\00o\00\00\00KeepOutOfBoundsDropOutOfBoundsCompiledFunc\00\00J\00\00\00\04\00\00\00\04\00\00\00\9c\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\9d\00\00\00J\00\00\00\04\00\00\00\04\00\00\00A\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\9e\00\00\00rwasm/src/engine/func_builder/inst_builder.rsfailed to pin label: \00\00\95$\10\00\15\00\00\00h$\10\00-\00\00\00\82\00\00\00#\00\00\00h$\10\00-\00\00\00\d3\00\00\00\09\00\00\00h$\10\00-\00\00\00\e5\00\00\00\0d\00\00\00h$\10\00-\00\00\00\f7\00\00\00\09\00\00\00trying to pin already pinned label  (pinned to \00\f4$\10\00#\00\00\00\17%\10\00\0c\00\00\00vX\10\00\01\00\00\00trying to resolve unpinned label: \00\00<%\10\00\22\00\00\00rwasm/src/engine/func_builder/labels.rs\00h%\10\00'\00\00\00e\00\00\00\0a\00\00\00h%\10\00'\00\00\00k\00\00\00\0e\00\00\00failed to resolve user: \b0%\10\00\18\00\00\00h%\10\00'\00\00\00\cc\00\00\00#\00\00\00tried to register too many local variables for function: got , additional \00\00\e0%\10\00=\00\00\00\1d&\10\00\0d\00\00\00rwasm/src/engine/func_builder/locals_registry.rs<&\10\000\00\00\000\00\00\00\0d\00\00\00rwasm/src/engine/func_types.rsencountered foreign entity in func type registry: \9a&\10\002\00\00\00|&\10\00\1e\00\00\00c\00\00\00\0d\00\00\00failed to resolve stored function type: \e4&\10\00(\00\00\00|&\10\00\1e\00\00\00|\00\00\00 \00\00\00GuardedEntityguard_idx\00\00J\00\00\00\04\00\00\00\04\00\00\00\9f\00\00\00entity_idx\00\00J\00\00\00\04\00\00\00\04\00\00\00\a0\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\a1\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\a2\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\a3\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\a4\00\00\00Instr\00\00\00J\00\00\00\04\00\00\00\04\00\00\00F\00\00\00LabelRefDedupFuncTypeIdxDedupFuncType\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\a5\00\00\00GlobalIdxImmutableWriteTypeMismatch\00\a6\00\00\00\01\00\00\00\01\00\00\00\a7\00\00\00encounteredUnsatisfyingGlobalTypeunsatisfying\00\00\00\a6\00\00\00\02\00\00\00\01\00\00\00\a8\00\00\00requiredConstVarGlobalTypecontentmutability\00J\00\00\00\04\00\00\00\04\00\00\00\a9\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\aa\00\00\00GrowOutOfBoundsmaximum\00\00J\00\00\00\04\00\00\00\04\00\00\00\ab\00\00\00currentdeltaElementTypeMismatchAccessOutOfBoundsCopyOutOfBounds\00J\00\00\00\10\00\00\00\04\00\00\00\ac\00\00\00TooManyTablesend and else labels must be different\00\00=)\10\00%\00\00\00rwasm/src/engine/func_builder/control_frame.rs\00\00l)\10\00.\00\00\00\b9\00\00\00\09\00\00\00assertion failed: self.end_of_then_is_reachable.is_none()\00\00\00l)\10\00.\00\00\00\ea\00\00\00\09\00\00\00can only update the consume fuel instruction if it existed before\00\00\00\f8)\10\00A\00\00\00l)\10\00.\00\00\00\08\01\00\00\09\00\00\00tried to get `branch_destination` for an unreachable control frame: T*\10\00D\00\00\00l)\10\00.\00\00\00k\01\00\00)\00\00\00tried to get `end_label` for a loop control frame: \00\b0*\10\003\00\00\00l)\10\00.\00\00\00{\01\00\00\11\00\00\00tried to get `end_label` for an unreachable control frame: \00\fc*\10\00;\00\00\00l)\10\00.\00\00\00~\01\00\00\11\00\00\00assertion failed: new_height <= self.heightrwasm/src/engine/func_builder/value_stack.rs\00{+\10\00,\00\00\00T\00\00\00\09\00\00\00rwasm/src/table/mod.rsassertion failed: min <= max\00\00\b8+\10\00\16\00\00\00@\00\00\00\0d\00\00\00consume_fuelBlockControlFrameblock_type\00J\00\00\00\0c\00\00\00\04\00\00\00\ad\00\00\00stack_heightJ\00\00\00\04\00\00\00\04\00\00\00\ab\00\00\00end_label\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\ae\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\af\00\00\00LoopControlFramehead_labelelse_labelend_of_then_is_reachable\19,\10\00\0a\00\00\004,\10\00\0c\00\00\00P,\10\00\09\00\00\00\96,\10\00\0a\00\00\00\a0,\10\00\18\00\00\00\fc+\10\00\0c\00\00\00\a6\00\00\00\01\00\00\00\01\00\00\00\b0\00\00\00IfControlFrameUnreachableControlFrame\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\b1\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\b2\00\00\00J\00\00\00\04\00\00\00\04\00\00\00?\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\b3\00\00\00J\00\00\00\04\00\00\00\04\00\00\00@\00\00\00J\00\00\00\04\00\00\00\04\00\00\00F\00\00\00TableIdxTableType\00\00\00\a6\00\00\00\01\00\00\00\01\00\00\00\a7\00\00\00minmax\00\00J\00\00\00\04\00\00\00\04\00\00\00\b4\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\b5\00\00\00\b6\00\00\00\04\00\00\00\04\00\00\00\b7\00\00\00J\00\00\00\04\00\00\00\04\00\00\00&\00\00\00rwasm/src/engine/func_builder/translator.rsbase fuel costs must be valid\ec-\10\00+\00\00\00\de\00\00\00;\00\00\00frame is reachable\00\00\ec-\10\00+\00\00\00:\01\00\002\00\00\00encountered value stack underflow: current height , original height h.\10\002\00\00\00\9a.\10\00\12\00\00\00\ec-\10\00+\00\00\00;\01\00\00\09\00\00\00tried to keep  values while having only  values available on the frame\00\00\cc.\10\00\0e\00\00\00\da.\10\00\1a\00\00\00\f4.\10\00\1e\00\00\00\ec-\10\00+\00\00\00T\01\00\00\09\00\00\00control flow frame stack must not be empty\00\00\ec-\10\00+\00\00\00c\01\00\00\0e\00\00\00drop_keep_return cannot be called with the frame stack emptyx/\10\00<\00\00\00\ec-\10\00+\00\00\00n\01\00\00\09\00\00\00cannot convert local index into local depth: \00\00\00\cc/\10\00-\00\00\00\ec-\10\00+\00\00\00\85\01\00\00 \00\00\00encountered emulated value stack underflow with stack height  and  block parameters\00\140\10\00=\00\00\00Q0\10\00\05\00\00\00V0\10\00\11\00\00\00\ec-\10\00+\00\00\00\9e\01\00\00\0d\00\00\00\ec-\10\00+\00\00\00\01\03\00\00\09\00\00\00expected `if` control flow frame on top for `else` but found: \00\00\a00\10\00>\00\00\00\ec-\10\00+\00\00\00\b7\03\00\00\1b\00\00\00encountered unexpected invalid relative depth for `br_table` target: \00\00\00\f80\10\00E\00\00\00\ec-\10\00+\00\00\00\8a\04\00\00\19\00\00\00\9b\00\00\00\00\00\00\00\01\00\00\00\b8\00\00\00J\00\00\00\18\00\00\00\04\00\00\00\b9\00\00\00wasm32 memories must have a valid u32 minimum size\00\00\84?\10\00\19\00\00\00&\00\00\00\0e\00\00\00wasm32 memories must have a valid u32 maximum size if any\00\00\00\84?\10\00\19\00\00\00+\00\00\00\0e\00\00\00encountered invalid wasmparser::MemoryType after validation\00\84?\10\00\19\00\00\00-\00\00\00\0e\00\00\00wasmi does not support the `threads` Wasm proposal\00\00T2\10\002\00\00\00\84?\10\00\19\00\00\00\1f\00\00\00\09\00\00\00wasmi does not support the `memory64` Wasm proposal\00\a02\10\003\00\00\00\84?\10\00\19\00\00\00\1b\00\00\00\09\00\00\00UntypedValuebitsJ\00\00\00\04\00\00\00\04\00\00\00\ba\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\bb\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\bc\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\bd\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\be\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\9d\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\9e\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\bf\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\c0\00\00\00OutOfBoundsAllocationOutOfBoundsGrowthOutOfBoundsAccessInvalidMemoryTypeInvalidSubtype\00\00J\00\00\00\0c\00\00\00\04\00\00\00\c1\00\00\00TooManyMemoriesMemoryIdxJ\00\00\00\04\00\00\00\04\00\00\00F\00\00\00MemoryTypeinitial_pages\00J\00\00\00\04\00\00\00\04\00\00\00\c2\00\00\00maximum_pages\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\c3\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\c4\00\00\00/rustc/8771282d4e7a5c4569e49d1f878fb3ba90a974d0/library/core/src/slice/cmp.rs\00\00\00t4\10\00M\00\00\00\ac\00\00\00\14\00\00\00t4\10\00M\00\00\00\ad\00\00\00\14\00\00\00t4\10\00M\00\00\00\b0\00\00\00\13\00\00\00t4\10\00M\00\00\00\b0\00\00\00\1f\00\00\00assertion failed: mid <= self.len()\00\9b\00\00\00\00\00\00\00\01\00\00\00Q\00\00\00params\00\00J\00\00\00\08\00\00\00\04\00\00\00\c5\00\00\00resultsrwasm/src/func/func_type.rs\00\00W5\10\00\1b\00\00\00A\00\00\00\0a\00\00\00W5\10\00\1b\00\00\00F\00\00\00\0a\00\00\00W5\10\00\1b\00\00\00K\00\00\00\1d\00\00\00wasmi does not support the `exception-handling` Wasm proposal but found: \00\00\00\a45\10\00I\00\00\00rwasm/src/module/import.rs\00\00\f85\10\00\1a\00\00\00F\00\00\00\11\00\00\00rwasm/src/rwasm/compiler/mod.rsmainpassive mode is not supportedcan't eval offsetnot zero index\00$6\10\00\1f\00\00\00\91\00\00\00\18\00\00\00assertion failed: global_index < global_inits.len() as u32\00\00$6\10\00\1f\00\00\00\94\00\00\00\09\00\00\00assertion failed: global_index < globals.len() as u32\00\00\00$6\10\00\1f\00\00\00\92\00\00\00\09\00\00\00only static global variables supportedonly funcref type is supported for element segmentspassive or declared mode for element segments is not supportedonly funcref type is supported for tablesassertion failed: table_index < self.module.tables.len() as u32\00$6\10\00\1f\00\00\00\a7\00\00\00\09\00\00\00internal error: entered unreachable code: incorrect instr after break adjust (\00\0088\10\00N\00\00\00vX\10\00\01\00\00\00$6\10\00\1f\00\00\00\0e\01\00\00\12\00\00\00$6\10\00\1f\00\00\00\17\01\00\00\12\00\00\00$6\10\00\1f\00\00\001\01\00\00\16\00\00\00$6\10\00\1f\00\00\00S\01\00\00\16\00\00\00internal error: entered unreachable code: wait, should it call translate host call?\00\d88\10\00S\00\00\00$6\10\00\1f\00\00\00=\01\00\00\11\00\00\00$6\10\00\1f\00\00\00c\01\00\00K\00\00\00$6\10\00\1f\00\00\00\9e\01\00\00\22\00\00\00$6\10\00\1f\00\00\00\a7\01\00\00\22\00\00\00DuplicateDefinitionimport_name\00\00J\00\00\00\04\00\00\00\04\00\00\00\c6\00\00\00MissingDefinitionname\00\00\00\c7\00\00\00\10\00\00\00\04\00\00\00\c8\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\c9\00\00\00InvalidTypeDefinition\00\00\00\ca\00\00\00\10\00\00\00\04\00\00\00\cb\00\00\00foundFuncTypeMismatch\00\00\00\cc\00\00\00\0c\00\00\00\04\00\00\00\cd\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\c0\00\00\00InvalidTableSubtype\00J\00\00\00\10\00\00\00\04\00\00\00\ac\00\00\00other\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\9e\00\00\00InvalidMemorySubtypeJ\00\00\00\0c\00\00\00\04\00\00\00\c1\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\bf\00\00\00GlobalTypeMismatch\00\00\a6\00\00\00\02\00\00\00\01\00\00\00\a8\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\9d\00\00\00ImportName\00\00\ce\00\00\00\08\00\00\00\04\00\00\00\cf\00\00\00field\00\00\00J\00\00\00\04\00\00\00\04\00\00\00p\00\00\00ModuleError\00J\00\00\00\04\00\00\00\04\00\00\00\d0\00\00\00MissingEntrypointMissingFunctionNotSupportedJ\00\00\00\04\00\00\00\04\00\00\00\d1\00\00\00OutOfBufferBinaryFormat\00J\00\00\00\04\00\00\00\04\00\00\00\d2\00\00\00NotSupportedImportUnknownImportMemoryUsageTooBigIndex out of bounds\00\c4;\10\00\13\00\00\00/rustc/8771282d4e7a5c4569e49d1f878fb3ba90a974d0/library/core/src/slice/mod.rs\00\00\00\e0;\10\00M\00\00\00\ce\03\00\00 \00\00\00\e0;\10\00M\00\00\00\ce\03\00\00-\00\00\00\e0;\10\00M\00\00\00\d2\03\00\00 \00\00\00\e0;\10\00M\00\00\00\d2\03\00\00+\00\00\00/rustc/8771282d4e7a5c4569e49d1f878fb3ba90a974d0/library/core/src/slice/sort.rs\00\00p<\10\00N\00\00\004\04\00\00\0d\00\00\00p<\10\00N\00\00\00A\04\00\00\18\00\00\00p<\10\00N\00\00\00B\04\00\00\19\00\00\00p<\10\00N\00\00\00C\04\00\00$\00\00\00p<\10\00N\00\00\00I\04\00\00\0d\00\00\00p<\10\00N\00\00\00\87\04\00\00@\00\00\00p<\10\00N\00\00\00\ad\04\00\00N\00\00\00p<\10\00N\00\00\00\bb\04\00\00V\00\00\00p<\10\00N\00\00\00\cf\04\00\00\11\00\00\00p<\10\00N\00\00\007\05\00\00(\00\00\00assertion failed: end >= start && end <= lenp<\10\00N\00\00\00&\05\00\00\05\00\00\00p<\10\00N\00\00\00\a3\00\00\00\1e\00\00\00assertion failed: offset != 0 && offset <= len\00\00p<\10\00N\00\00\00\9b\00\00\00\05\00\00\00\9b\00\00\00\00\00\00\00\01\00\00\00Q\00\00\00/rustc/8771282d4e7a5c4569e49d1f878fb3ba90a974d0/library/alloc/src/sync.rs\00\00\00\fc=\10\00I\00\00\00]\07\00\00)\00\00\00\fc=\10\00I\00\00\00\ab\07\00\00)\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\d3\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\d4\00\00\00J\00\00\00\04\00\00\00\04\00\00\00%\00\00\00failed to parse element item: \00\00\98>\10\00\1e\00\00\00rwasm/src/module/element.rs\00\c0>\10\00\1b\00\00\00$\00\00\001\00\00\00\c0>\10\00\1b\00\00\00,\00\00\001\00\00\00only reftypes are allowed as element types but found: \00\00\fc>\10\006\00\00\00\c0>\10\00\1b\00\00\00p\00\00\00\09\00\00\00wasmi does not support the `simd` Wasm proposal\00L?\10\00/\00\00\00rwasm/src/module/utils.rs\00\00\00\84?\10\00\19\00\00\00u\00\00\00*\00\00\00ExportedFuncNotFoundMismatchingParameterTypeMismatchingParameterLenMismatchingResultTypeMismatchingResultLenBlockType\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\d5\00\00\00Returns\00J\00\00\00\04\00\00\00\04\00\00\00A\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\d6\00\00\00chunk size must be non-zero\00`@\10\00\1b\00\00\00\9b\00\00\00\00\00\00\00\01\00\00\00\d7\00\00\00/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/byteorder-1.4.3/src/lib.rs\00\00\00\94@\10\00]\00\00\00\8d\08\00\00\1c\00\00\00\94@\10\00]\00\00\00\8d\08\00\000\00\00\00\94@\10\00]\00\00\00\92\08\00\00\1c\00\00\00\94@\10\00]\00\00\00\92\08\00\000\00\00\00\94@\10\00]\00\00\00\97\08\00\00\1c\00\00\00\94@\10\00]\00\00\00\97\08\00\000\00\00\00tried to pop control flow frame from empty control flow stackrwasm/src/engine/func_builder/control_stack.rs\00\91A\10\00.\00\00\000\00\00\00\0e\00\00\00tried to exclusively peek the last control flow frame from an empty control flow stack\00\00\91A\10\00.\00\00\005\00\00\00\1c\00\00\00tried to peek the -th control flow frame but there are only  control flow frames8B\10\00\12\00\00\00JB\10\00*\00\00\00tB\10\00\14\00\00\00\91A\10\00.\00\00\00H\00\00\00\11\00\00\00rwasm/src/module/read.rs\b0B\10\00\18\00\00\00A\00\00\00-\00\00\00\b0B\10\00\18\00\00\00A\00\00\00\1c\00\00\00rwasm/src/rwasm/instruction_set.rs\00\00\e8B\10\00\22\00\00\00z\00\00\00 \00\00\00internal error: entered unreachable code: not supported chunk size: \1cC\10\00D\00\00\00\e8B\10\00\22\00\00\00\81\00\00\00\1a\00\00\00ConstRefJ\00\00\00\04\00\00\00\04\00\00\00F\00\00\00TranslationErrorJ\00\00\00\04\00\00\00\04\00\00\00\d8\00\00\00ValidateJ\00\00\00\04\00\00\00\04\00\00\00\d9\00\00\00UnsupportedBlockTypeJ\00\00\00\04\00\00\00\04\00\00\00\da\00\00\00UnsupportedValueTypeJ\00\00\00\04\00\00\00\04\00\00\00\db\00\00\00DropKeepJ\00\00\00\04\00\00\00\04\00\00\00\dc\00\00\00BranchTableTargetsOutOfBoundsBranchOffsetOutOfBoundsBlockFuelOutOfBoundsConstRefOutOfBoundsGlobal\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\dd\00\00\00Memory\00\00J\00\00\00\04\00\00\00\04\00\00\00\de\00\00\00Table\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\df\00\00\00Linker\00\00J\00\00\00\04\00\00\00\04\00\00\00\e0\00\00\00Instantiation\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\e1\00\00\00Module\00\00J\00\00\00\04\00\00\00\04\00\00\00\e2\00\00\00Store\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\e3\00\00\00FuncJ\00\00\00\04\00\00\00\04\00\00\00\e4\00\00\00TrapJ\00\00\00\04\00\00\00\04\00\00\00\e5\00\00\00ReadJ\00\00\00\04\00\00\00\04\00\00\00\e6\00\00\00ParserTranslation\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\e7\00\00\00ImportsExternalsLenMismatchImportsExternalsMismatchexpected\00\ca\00\00\00\10\00\00\00\04\00\00\00\cb\00\00\00actual\00\00J\00\00\00\04\00\00\00\04\00\00\00\e8\00\00\00SignatureMismatch\00\00\00\cc\00\00\00\0c\00\00\00\04\00\00\00\cd\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\c0\00\00\00ElementSegmentDoesNotFitJ\00\00\00\08\00\00\00\04\00\00\00\e9\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\ab\00\00\00amountFoundStartFnindexTooManyInstancesEndOfStreamUnknownErrorStoreIdxFuelMeteringDisabledOutOfFuelCapacityOverflowAllocErrlayout\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\ea\00\00\00K\00\00\00\04\00\00\00\04\00\00\00\eb\00\00\00\ec\00\00\00\ed\00\00\00K\00\00\00\04\00\00\00\04\00\00\00\ee\00\00\00\ef\00\00\00\f0\00\00\00\00\00\00\00K\00\00\00\04\00\00\00\04\00\00\00\f1\00\00\00\0alibrary/std/src/thread/mod.rsfailed to generate unique thread ID: bitspace exhausted\00\00\00ZG\10\007\00\00\00=G\10\00\1d\00\00\00J\04\00\00\0d\00\00\00RUST_BACKTRACE\00\00 \91\10\00\00\00\00\00already borrowedO\00\00\00\00\00\00\00\01\00\00\00\f2\00\00\00library/std/src/io/mod.rsfailed to write whole buffer\00\00\00\fdG\10\00\1c\00\00\00\17\00\00\00\e4G\10\00\19\00\00\00-\06\00\00!\00\00\00formatter error\008H\10\00\0f\00\00\00(\00\00\00\f3\00\00\00\0c\00\00\00\04\00\00\00\f4\00\00\00\f5\00\00\00\f6\00\00\00library/std/src/panic.rslH\10\00\18\00\00\00\f5\00\00\00\12\00\00\00cannot recursively acquire mutex\94H\10\00 \00\00\00library/std/src/sys/wasi/../unsupported/locks/mutex.rs\00\00\bcH\10\006\00\00\00\14\00\00\00\09\00\00\00file name contained an unexpected NUL byte\00\00\04I\10\00*\00\00\00\14\00\00\00\00\00\00\00\02\00\00\000I\10\00stack backtrace:\0a\00\00\00HI\10\00\11\00\00\00note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.\0adI\10\00X\00\00\00library/std/src/sys_common/thread_info.rs\00\00\00\c4I\10\00)\00\00\00\16\00\00\003\00\00\00memory allocation of  bytes failed\0a\00\00J\10\00\15\00\00\00\15J\10\00\0e\00\00\00library/std/src/panicking.rsBox<dyn Any><unnamed>thread '' panicked at '', \00eJ\10\00\08\00\00\00mJ\10\00\0f\00\00\00|J\10\00\03\00\00\00<G\10\00\01\00\00\00note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\0a\00\00\a0J\10\00N\00\00\004J\10\00\1c\00\00\00h\02\00\00\1e\00\00\00\f7\00\00\00\0c\00\00\00\04\00\00\00\f8\00\00\00K\00\00\00\08\00\00\00\04\00\00\00\f9\00\00\00K\00\00\00\08\00\00\00\04\00\00\00\fa\00\00\00\fb\00\00\00\fc\00\00\00\10\00\00\00\04\00\00\00\fd\00\00\00\fe\00\00\00O\00\00\00\00\00\00\00\01\00\00\00R\00\00\00\0apanicked after panic::always_abort(), aborting.\0a\00\00\00 \91\10\00\00\00\00\00`K\10\001\00\00\00thread panicked while processing panic. aborting.\0a\00\00\a4K\10\002\00\00\00thread caused non-unwinding panic. aborting.\0a\00\00\00\e0K\10\00-\00\00\00fatal runtime error: rwlock locked for writing\0a\00\18L\10\00/\00\00\00/rustc/8771282d4e7a5c4569e49d1f878fb3ba90a974d0/library/alloc/src/collections/btree/map/entry.rsPL\10\00`\00\00\00p\01\00\006\00\00\00assertion failed: idx < CAPACITY/rustc/8771282d4e7a5c4569e49d1f878fb3ba90a974d0/library/alloc/src/collections/btree/node.rs\00\e0L\10\00[\00\00\00\8f\02\00\00\09\00\00\00\e0L\10\00[\00\00\00\a0\02\00\00\09\00\00\00assertion failed: edge.height == self.height - 1\e0L\10\00[\00\00\00\9c\02\00\00\09\00\00\00assertion failed: src.len() == dst.len()\e0L\10\00[\00\00\00\1c\07\00\00\05\00\00\00\e0L\10\00[\00\00\00\9c\04\00\00\16\00\00\00\e0L\10\00[\00\00\00\a0\04\00\00\16\00\00\00\e0L\10\00[\00\00\00\dc\04\00\00\16\00\00\00assertion failed: edge.height == self.node.height - 1\00\00\00\e0L\10\00[\00\00\00\dd\03\00\00\09\00\00\00/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wasmparser-nostd-0.100.1/src/validator/operators.rstoo many locals: locals exceed maximumLN\10\00v\00\00\00+\01\00\005\00\00\00control frames remain at end of function: END opcode expected\00\00\00\f8N\10\00=\00\00\00operators remaining after end of function\00\00\00@O\10\00)\00\00\00LN\10\00v\00\00\00\aa\01\00\00!\00\00\00a typetype mismatch: expected  but nothing on stack\00\8aO\10\00\18\00\00\00\a2O\10\00\15\00\00\00, found \8aO\10\00\18\00\00\00\c8O\10\00\08\00\00\00unknown local : local index out of bounds\00\00\00\e0O\10\00\0e\00\00\00\eeO\10\00\1b\00\00\00LN\10\00v\00\00\00\09\02\00\00\1f\00\00\00type mismatch: values remaining on stack at end of block,P\10\008\00\00\00unknown label: branch depth too large\00\00\00lP\10\00%\00\00\00LN\10\00v\00\00\00\16\02\00\00\1e\00\00\00\9ch\10\00\0f\00\00\00offset out of range: must be <= 2**32\00\00\00\b4P\10\00%\00\00\00alignment must not be larger than natural\00\00\00\e4P\10\00)\00\00\00floating-point instruction disallowed\00\00\00\18Q\10\00%\00\00\00atomic instructions must always specify maximum alignment\00\00\00HQ\10\009\00\00\00SIMD index out of bounds\8cQ\10\00\18\00\00\00blocks, loops, and ifs may only produce a resulttype when multi-value is not enabled\acQ\10\00T\00\00\00\e8g\10\00\11\00\00\00L`\10\00\1e\00\00\00unknown table: table index out of bounds\18R\10\00(\00\00\00indirect calls must go through a table of funcref\00\00\00HR\10\001\00\00\00LN\10\00v\00\00\00\97\02\00\00 \00\00\00unknown type: type index out of bounds\00\00\94R\10\00&\00\00\00unknown tag : tag index out of bounds\00\00\00\c4R\10\00\0c\00\00\00\d0R\10\00\19\00\00\00i32i64f32f64v128funcrefexternref support is not enabled\00 \91\10\00\00\00\00\00\1cS\10\00\17\00\00\00else found outside of an `if` block\00DS\10\00#\00\00\00catch found outside of an `try` block\00\00\00pS\10\00%\00\00\00result type expected to be empty for exception\00\00\a0S\10\00.\00\00\00invalid rethrow label: target was not a `catch` block\00\00\00\d8S\10\005\00\00\00delegate found outside of an `try` block\18T\10\00(\00\00\00catch_all found outside of a `try` blockHT\10\00(\00\00\00only one catch_all allowed per `try` block\00\00xT\10\00*\00\00\00\00\00\00\00LN\10\00v\00\00\00K\04\00\00\0d\00\00\00type mismatch: br_table target labels have different number of types\c0T\10\00D\00\00\00reference-types not enabled: zero byte expected\00\0cU\10\00/\00\00\00type mismatch: select operands have different types\00DU\10\003\00\00\00type mismatch: select only takes integral types\00\80U\10\00/\00\00\00unknown global: global index out of bounds\00\00\b8U\10\00*\00\00\00global is immutable: cannot modify it with `global.set`\00\ecU\10\007\00\00\00multi-memory not enabled: zero byte expected,V\10\00,\00\00\00invalid non-reference type in ref.null\00\00`V\10\00&\00\00\00type mismatch: invalid reference type in ref.is_null\90V\10\004\00\00\00undeclared function reference\00\00\00\ccV\10\00\1d\00\00\00data count section required\00\f4V\10\00\1b\00\00\00unknown data segment \00\00\00\18W\10\00\15\00\00\00unknown elem segment : segment index out of bounds\00\008W\10\00\15\00\00\00MW\10\00\1d\00\00\00type mismatch\00\00\00|W\10\00\0d\00\00\00table index out of bounds\00\00\00\94W\10\00\19\00\00\00LN\10\00v\00\00\00\9b\0c\00\00$\00\00\00exceptionstail callsreference typessign extension operationssaturating float to int conversionsbulk memorymemory controlthreadsSIMDrelaxed SIMD\00\9b\00\00\00\00\00\00\00\01\00\00\00\d7\00\00\00 (at offset 0x)\00 \91\10\00\00\00\00\00hX\10\00\0e\00\00\00vX\10\00\01\00\00\00/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wasmparser-nostd-0.100.1/src/binary_reader.rs\90X\10\00p\00\00\00\a4\00\00\00\0a\00\00\00external kind size is out of bounds\00 \91\10\00\00\00\00\00\1dY\10\00\16\00\00\00\90X\10\00p\00\00\00\fd\00\00\00\0d\00\00\00alignment too largebr_table\00\90X\10\00p\00\00\00$\01\00\004\00\00\00\90X\10\00p\00\00\00E\01\00\00\0d\00\00\00\90X\10\00p\00\00\00e\01\00\00\0d\00\00\00\90X\10\00p\00\00\00g\01\00\00\12\00\00\00\90X\10\00p\00\00\00s\01\00\00\0d\00\00\00\90X\10\00p\00\00\00u\01\00\00\12\00\00\00invalid var_u32: integer too largeinvalid var_u32: integer representation too longinvalid var_u64: integer too largeinvalid var_u64: integer representation too long\90X\10\00p\00\00\00\e7\01\00\00\0e\00\00\00string size out of boundsinvalid var_i32: integer too largeinvalid var_i32: integer representation too longinvalid var_s33: integer representation too longinvalid var_i64: integer too largeinvalid var_i64: integer representation too longinvalid UTF-8 encodinginvalid leading byte (0x) for \00\00\00\87[\10\00\18\00\00\00\9f[\10\00\06\00\00\00invalid function typeinvalid result arityillegal opcode: 0x\00\e1[\10\00\12\00\00\00unknown 0xfc subopcode: 0x\00\00\fc[\10\00\1a\00\00\00unknown 0xfd subopcode: 0x\00\00 \5c\10\00\1a\00\00\00nonzero byte after `atomic.fence`\00\00\00D\5c\10\00!\00\00\00unknown 0xfe subopcode: 0x\00\00p\5c\10\00\1a\00\00\00invalid lane index\00\00\90X\10\00p\00\00\00\d4\05\00\00\0f\00\00\00magic header not detected: bad magic numbertrailing data in br_tableBinaryReaderErrorinner\00\00J\00\00\00\04\00\00\00\04\00\00\00\ff\00\00\00BinaryReaderErrorInnermessage\00\00\00\00\01\00\00\0c\00\00\00\04\00\00\00\01\01\00\00J\00\00\00\04\00\00\00\04\00\00\00\ab\00\00\00needed_hint\00J\00\00\00\04\00\00\00\04\00\00\00\02\01\00\00BinaryReaderbuffer\00\00J\00\00\00\08\00\00\00\04\00\00\00\03\01\00\00positionoriginal_offsetallow_memarg64\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\d3\00\00\00/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wasmparser-nostd-0.100.1/src/validator/component.rs`\00\dc]\10\00v\00\00\00\e8\03\00\00\1b\00\00\00\dc]\10\00v\00\00\00\e8\03\00\00B\00\00\00 type mismatch for export `` of module instantiation argument `\00 \91\10\00\00\00\00\00t^\10\00\1b\00\00\00\8f^\10\00$\00\00\00R^\10\00\01\00\00\00module instantiation argument `` exports an item named `` but it is not a \00\00\d4^\10\00\1f\00\00\00\f3^\10\00\19\00\00\00\0c_\10\00\12\00\00\00\dc]\10\00v\00\00\00\df\03\00\00)\00\00\00\dc]\10\00v\00\00\00\e1\03\00\00\1a\00\00\00duplicate module instantiation argument named `\00X_\10\00/\00\00\00R^\10\00\01\00\00\00missing module instantiation argument named `\00\00\00\98_\10\00-\00\00\00R^\10\00\01\00\00\00` does not export an item named `\00\00\00\d4^\10\00\1f\00\00\00\d8_\10\00!\00\00\00R^\10\00\01\00\00\00duplicate instantiation export name `\00\00\00\14`\10\00%\00\00\00\03e\10\00\11\00\00\00: function index out of bounds: instance index out of boundsunknown core function \00\00\88`\10\00\16\00\00\00L`\10\00\1e\00\00\00unknown module : module index out of bounds\00\b0`\10\00\0f\00\00\00\bf`\10\00\1c\00\00\00unknown core instance \00\00\ec`\10\00\16\00\00\00j`\10\00\1e\00\00\00/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wasmparser-nostd-0.100.1/src/validator/types.rs\00\00\14a\10\00r\00\00\00V\02\00\00\11\00\00\00\14a\10\00r\00\00\00V\02\00\00'\00\00\00\14a\10\00r\00\00\00V\02\00\003\00\00\00\14a\10\00r\00\00\00V\02\00\00I\00\00\00\14a\10\00r\00\00\00`\02\00\00\11\00\00\00\14a\10\00r\00\00\00`\02\00\00'\00\00\00\14a\10\00r\00\00\00`\02\00\003\00\00\00\14a\10\00r\00\00\00`\02\00\00I\00\00\00\14a\10\00r\00\00\00\f9\02\00\004\00\00\00\14a\10\00r\00\00\00\f9\02\00\00P\00\00\00\14a\10\00r\00\00\00\eb\07\00\00\19\00\00\00\14a\10\00r\00\00\00\ec\07\00\00\0f\00\00\00section out of orderdata count and data section have inconsistent lengths\00\00\00 \91\10\00q\00\00\00\84\00\00\00\12\00\00\00code section entry exceeds number of functionsinvalid element type for table typetype mismatch: segment does not have funcref typebulk memory must be enabledmalformed reference typenumber of elements is out of boundsassertion failed: !validator.uninserted_funcref\00 \91\10\00q\00\00\00\15\01\00\00\09\00\00\00constant expression required: non-constant operatorconstant expression required: global.get of mutable globalconstant expression required: global.get of locally defined globalfunc type returns multiple values but the multi-value feature is not enabledmutable global support is not enabled \91\10\00q\00\00\00\0c\02\00\00 \00\00\00duplicate export name `` already defined\ecd\10\00\17\00\00\00\03e\10\00\11\00\00\00 \91\10\00q\00\00\00n\02\00\00\18\00\00\00unknown type : type index out of bounds\004e\10\00\0d\00\00\00Ae\10\00\1a\00\00\00 \91\10\00q\00\00\00\7f\02\00\00\09\00\00\00type index  is not a function type\00\00|e\10\00\0b\00\00\00\87e\10\00\17\00\00\00 \91\10\00q\00\00\00\8e\02\00\00\22\00\00\00 \91\10\00q\00\00\00\9a\02\00\00!\00\00\00minimum table size is out of boundselement is not reference typememory size must be at most 65536 pages (4GiB)memory size must be at most 2**48 pagesshared memory must have maximum sizethreads must be enabled for shared memoriesmemory64 must be enabled for 64-bit memoriesinvalid exception type: non-empty tag result typesize minimum must not be greater than maximum\00\00 \91\10\00q\00\00\00W\03\00\00-\00\00\00 \91\10\00q\00\00\00W\03\00\00\22\00\00\00 \91\10\00q\00\00\00[\03\00\00#\00\00\00 \91\10\00q\00\00\00_\03\00\00$\00\00\00 \91\10\00q\00\00\00c\03\00\00$\00\00\00 \91\10\00q\00\00\00g\03\00\00!\00\00\00unknown  : exported  index out of bounds\a0g\10\00\08\00\00\00\a8g\10\00\01\00\00\00\a9g\10\00\0b\00\00\00\b4g\10\00\14\00\00\00unknown function : func index out of bounds\00\e8g\10\00\11\00\00\00\f9g\10\00\1a\00\00\00unknown global : global index out of bounds\00$h\10\00\0f\00\00\003h\10\00\1c\00\00\00unknown table : table index out of bounds\00\00\00`h\10\00\0e\00\00\00nh\10\00\1b\00\00\00unknown memory : memory index out of bounds\00\9ch\10\00\0f\00\00\00\abh\10\00\1c\00\00\00 \91\10\00q\00\00\00\ce\03\00\00\0d\00\00\00 \91\10\00q\00\00\00\d0\03\00\00\12\00\00\00 \91\10\00q\00\00\00\fa\03\00\00&\00\00\00 \91\10\00q\00\00\00\fa\03\00\00\0d\00\00\00 \91\10\00q\00\00\00\fc\03\00\00\12\00\00\00 \91\10\00q\00\00\00\06\04\00\00&\00\00\00 \91\10\00q\00\00\00\06\04\00\00\0d\00\00\00 \91\10\00q\00\00\00\08\04\00\00\12\00\00\00unexpected end of section or function: data segment extends past end of the sectioninvalid flags byte in data segmentsection size mismatch: unexpected data at the end of the section/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wasmparser-nostd-0.100.1/src/resources.rs\00\00\00\0dj\10\00l\00\00\00b\00\00\001\00\00\00\0dj\10\00l\00\00\00q\00\00\001\00\00\00\0dj\10\00l\00\00\00\98\00\00\002\00\00\00\0dj\10\00l\00\00\00\a7\00\00\002\00\00\00/rustc/8771282d4e7a5c4569e49d1f878fb3ba90a974d0/library/alloc/src/vec/mod.rs\bcj\10\00L\00\00\00\c9\07\00\00$\00\00\00 \91\10\00q\00\00\00F\04\00\00\1b\00\00\00multiple \00\00\00(k\10\00\09\00\00\00 count exceeds limit of  \91\10\00\00\00\00\00<k\10\00\18\00\00\00effective type size exceeds the limit of \00\00\00dk\10\00)\00\00\00\a0\86\01\00unexpected section before header was parsedunexpected section after parsing has completedunexpected module  section while parsing a component\00\00\00\f5k\10\00\12\00\00\00\07l\10\00\22\00\00\00/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wasmparser-nostd-0.100.1/src/validator.rs<l\10\00l\00\00\00\b0\00\00\00\12\00\00\00unexpected component  section while parsing a module\b8l\10\00\15\00\00\00\cdl\10\00\1f\00\00\00<l\10\00l\00\00\00\bd\00\00\00\12\00\00\00floating-point support is disabledSIMD support is not enabledreference types support is not enabledexpected a version header for a \00om\10\00 \00\00\00componentassertion failed: self.module.is_none()<l\10\00l\00\00\00\fc\01\00\00\15\00\00\00unknown component version: \00\d8m\10\00\1b\00\00\00unsupported component version: \00\fcm\10\00\1f\00\00\00, note: the WebAssembly component model feature is not enabled\00\00\b8\8f\10\00\18\00\00\00$n\10\00>\00\00\00wasm version header out of ordertypesimportfunctionfunctionstablesmemoriestagexceptions proposal not enabledtagsglobalglobalsexportexports\00\00<l\10\00l\00\00\00\ef\02\00\00*\00\00\00invalid start function typeelementelement segments\00\00<l\10\00l\00\00\00!\03\00\00*\00\00\00data count section specifies too many data segmentscode\00<l\10\00l\00\00\006\03\00\00*\00\00\00code section without function sectionfunction and code section have inconsistent lengths<l\10\00l\00\00\00f\03\00\00*\00\00\00datadata segments\00\00\00<l\10\00l\00\00\00\a0\03\00\005\00\00\00instances\00\00\00<l\10\00l\00\00\00\ae\03\00\00\16\00\00\00malformed section id: \00\00Dp\10\00\16\00\00\00cannot call `end` before a header has been parsed\00\00\00<l\10\00l\00\00\00\c1\04\00\004\00\00\00<l\10\00l\00\00\00\d1\04\00\00;\00\00\00value index  was not used as part of an instantiation, start function, or export\b8p\10\00\0c\00\00\00\c4p\10\00D\00\00\00cannot call `end` after parsing has completed\00\00\00<l\10\00l\00\00\00\01\05\00\00*\00\00\00component model feature is not enabledcalled `Result::unwrap()` on an `Err` value\00\00\00r\00\00\00\04\00\00\00\04\00\00\00s\00\00\00BrTablecountJ\00\00\00\04\00\00\00\04\00\00\00\ab\00\00\00defaulttargets\00\00\04\01\00\00\0c\00\00\00\04\00\00\00\05\01\00\00reader\00\00J\00\00\00\14\00\00\00\04\00\00\00\06\01\00\00malformed mutability\10r\10\00\14\00\00\00invalid memory limits flags\00,r\10\00\1b\00\00\00unexpected data at the end of operatorsinvalid table resizable limits flags\00wr\10\00$\00\00\00invalid tag attributes\00\00\a4r\10\00\16\00\00\00invalid value type\00\00\c4r\10\00\12\00\00\00/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wasmparser-nostd-0.100.1/src/readers/core/types.rsFuncTypeassertion failed: len_params <= params_results.len()\00\00\00\e0r\10\00u\00\00\00{\00\00\00\09\00\00\00\e0r\10\00u\00\00\00\85\00\00\00\0a\00\00\00\e0r\10\00u\00\00\00\8b\00\00\00\0a\00\00\00typefunction paramsfunction returns/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wasmparser-nostd-0.100.1/src/validator/func.rs\e7s\10\00q\00\00\00;\00\00\00Q\00\00\00EmptyType\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\db\00\00\00J\00\00\00\04\00\00\00\04\00\00\00F\00\00\00MemArgalign\00\a6\00\00\00\01\00\00\00\01\00\00\00\07\01\00\00max_alignoffset\00w\00\00\00\08\00\00\00\08\00\00\00\08\01\00\00memoryIeee32Ieee64\00\00J\00\00\00\04\00\00\00\04\00\00\00\ba\00\00\00V128J\00\00\00\04\00\00\00\04\00\00\00\09\01\00\00UnreachableNopBlockblockty\00\00J\00\00\00\04\00\00\00\04\00\00\00\da\00\00\00LoopIfElseTryCatchtag_indexThrowRethrowrelative_depthEndBrBrIf\00\00J\00\00\00\04\00\00\00\04\00\00\00\0a\01\00\00ReturnCallfunction_indexCallIndirecttype_indextable_indextable_byte\00J\00\00\00\04\00\00\00\04\00\00\00G\00\00\00ReturnCallReturnCallIndirectDelegateCatchAllDropSelectTypedSelecttyLocalGetlocal_indexLocalSetLocalTeeGlobalGetglobal_indexGlobalSetI32Loadmemarg\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\0b\01\00\00I64LoadF32LoadF64LoadI32Load8SI32Load8UI32Load16SI32Load16UI64Load8SI64Load8UI64Load16SI64Load16UI64Load32SI64Load32UI32StoreI64StoreF32StoreF64StoreI32Store8I32Store16I64Store8I64Store16I64Store32MemorySizememmem_byteMemoryGrowI32Constvalue\00\00\00J\00\00\00\04\00\00\00\04\00\00\00o\00\00\00I64ConstJ\00\00\00\04\00\00\00\04\00\00\00\0c\01\00\00F32ConstJ\00\00\00\04\00\00\00\04\00\00\00\0d\01\00\00F64ConstJ\00\00\00\04\00\00\00\04\00\00\00\0e\01\00\00RefNullRefIsNullRefFuncI32EqzI32EqI32NeI32LtSI32LtUI32GtSI32GtUI32LeSI32LeUI32GeSI32GeUI64EqzI64EqI64NeI64LtSI64LtUI64GtSI64GtUI64LeSI64LeUI64GeSI64GeUF32EqF32NeF32LtF32GtF32LeF32GeF64EqF64NeF64LtF64GtF64LeF64GeI32ClzI32CtzI32PopcntI32AddI32SubI32MulI32DivSI32DivUI32RemSI32RemUI32AndI32OrI32XorI32ShlI32ShrSI32ShrUI32RotlI32RotrI64ClzI64CtzI64PopcntI64AddI64SubI64MulI64DivSI64DivUI64RemSI64RemUI64AndI64OrI64XorI64ShlI64ShrSI64ShrUI64RotlI64RotrF32AbsF32NegF32CeilF32FloorF32TruncF32NearestF32SqrtF32AddF32SubF32MulF32DivF32MinF32MaxF32CopysignF64AbsF64NegF64CeilF64FloorF64TruncF64NearestF64SqrtF64AddF64SubF64MulF64DivF64MinF64MaxF64CopysignI32WrapI64I32TruncF32SI32TruncF32UI32TruncF64SI32TruncF64UI64ExtendI32SI64ExtendI32UI64TruncF32SI64TruncF32UI64TruncF64SI64TruncF64UF32ConvertI32SF32ConvertI32UF32ConvertI64SF32ConvertI64UF32DemoteF64F64ConvertI32SF64ConvertI32UF64ConvertI64SF64ConvertI64UF64PromoteF32I32ReinterpretF32I64ReinterpretF64F32ReinterpretI32F64ReinterpretI64I32Extend8SI32Extend16SI64Extend8SI64Extend16SI64Extend32SI32TruncSatF32SI32TruncSatF32UI32TruncSatF64SI32TruncSatF64UI64TruncSatF32SI64TruncSatF32UI64TruncSatF64SI64TruncSatF64UMemoryInitdata_indexDataDropMemoryCopydst_memsrc_memMemoryFillTableInitelem_indextableElemDropTableCopydst_tablesrc_tableTableFillTableGetTableSetTableGrowTableSizeMemoryDiscardMemoryAtomicNotifyMemoryAtomicWait32MemoryAtomicWait64AtomicFenceI32AtomicLoadI64AtomicLoadI32AtomicLoad8UI32AtomicLoad16UI64AtomicLoad8UI64AtomicLoad16UI64AtomicLoad32UI32AtomicStoreI64AtomicStoreI32AtomicStore8I32AtomicStore16I64AtomicStore8I64AtomicStore16I64AtomicStore32I32AtomicRmwAddI64AtomicRmwAddI32AtomicRmw8AddUI32AtomicRmw16AddUI64AtomicRmw8AddUI64AtomicRmw16AddUI64AtomicRmw32AddUI32AtomicRmwSubI64AtomicRmwSubI32AtomicRmw8SubUI32AtomicRmw16SubUI64AtomicRmw8SubUI64AtomicRmw16SubUI64AtomicRmw32SubUI32AtomicRmwAndI64AtomicRmwAndI32AtomicRmw8AndUI32AtomicRmw16AndUI64AtomicRmw8AndUI64AtomicRmw16AndUI64AtomicRmw32AndUI32AtomicRmwOrI64AtomicRmwOrI32AtomicRmw8OrUI32AtomicRmw16OrUI64AtomicRmw8OrUI64AtomicRmw16OrUI64AtomicRmw32OrUI32AtomicRmwXorI64AtomicRmwXorI32AtomicRmw8XorUI32AtomicRmw16XorUI64AtomicRmw8XorUI64AtomicRmw16XorUI64AtomicRmw32XorUI32AtomicRmwXchgI64AtomicRmwXchgI32AtomicRmw8XchgUI32AtomicRmw16XchgUI64AtomicRmw8XchgUI64AtomicRmw16XchgUI64AtomicRmw32XchgUI32AtomicRmwCmpxchgI64AtomicRmwCmpxchgI32AtomicRmw8CmpxchgUI32AtomicRmw16CmpxchgUI64AtomicRmw8CmpxchgUI64AtomicRmw16CmpxchgUI64AtomicRmw32CmpxchgUV128LoadV128Load8x8SV128Load8x8UV128Load16x4SV128Load16x4UV128Load32x2SV128Load32x2UV128Load8SplatV128Load16SplatV128Load32SplatV128Load64SplatV128Load32ZeroV128Load64ZeroV128StoreV128Load8Lane\00w\00\00\00\10\00\00\00\08\00\00\00\0f\01\00\00laneV128Load16LaneV128Load32LaneV128Load64LaneV128Store8LaneV128Store16LaneV128Store32LaneV128Store64LaneV128Const\00\00J\00\00\00\04\00\00\00\04\00\00\00\10\01\00\00I8x16ShufflelanesI8x16ExtractLaneSI8x16ExtractLaneUI8x16ReplaceLaneI16x8ExtractLaneSI16x8ExtractLaneUI16x8ReplaceLaneI32x4ExtractLaneI32x4ReplaceLaneI64x2ExtractLaneI64x2ReplaceLaneF32x4ExtractLaneF32x4ReplaceLaneF64x2ExtractLaneF64x2ReplaceLaneI8x16SwizzleI8x16SplatI16x8SplatI32x4SplatI64x2SplatF32x4SplatF64x2SplatI8x16EqI8x16NeI8x16LtSI8x16LtUI8x16GtSI8x16GtUI8x16LeSI8x16LeUI8x16GeSI8x16GeUI16x8EqI16x8NeI16x8LtSI16x8LtUI16x8GtSI16x8GtUI16x8LeSI16x8LeUI16x8GeSI16x8GeUI32x4EqI32x4NeI32x4LtSI32x4LtUI32x4GtSI32x4GtUI32x4LeSI32x4LeUI32x4GeSI32x4GeUI64x2EqI64x2NeI64x2LtSI64x2GtSI64x2LeSI64x2GeSF32x4EqF32x4NeF32x4LtF32x4GtF32x4LeF32x4GeF64x2EqF64x2NeF64x2LtF64x2GtF64x2LeF64x2GeV128NotV128AndV128AndNotV128OrV128XorV128BitselectV128AnyTrueI8x16AbsI8x16NegI8x16PopcntI8x16AllTrueI8x16BitmaskI8x16NarrowI16x8SI8x16NarrowI16x8UI8x16ShlI8x16ShrSI8x16ShrUI8x16AddI8x16AddSatSI8x16AddSatUI8x16SubI8x16SubSatSI8x16SubSatUI8x16MinSI8x16MinUI8x16MaxSI8x16MaxUI8x16AvgrUI16x8ExtAddPairwiseI8x16SI16x8ExtAddPairwiseI8x16UI16x8AbsI16x8NegI16x8Q15MulrSatSI16x8AllTrueI16x8BitmaskI16x8NarrowI32x4SI16x8NarrowI32x4UI16x8ExtendLowI8x16SI16x8ExtendHighI8x16SI16x8ExtendLowI8x16UI16x8ExtendHighI8x16UI16x8ShlI16x8ShrSI16x8ShrUI16x8AddI16x8AddSatSI16x8AddSatUI16x8SubI16x8SubSatSI16x8SubSatUI16x8MulI16x8MinSI16x8MinUI16x8MaxSI16x8MaxUI16x8AvgrUI16x8ExtMulLowI8x16SI16x8ExtMulHighI8x16SI16x8ExtMulLowI8x16UI16x8ExtMulHighI8x16UI32x4ExtAddPairwiseI16x8SI32x4ExtAddPairwiseI16x8UI32x4AbsI32x4NegI32x4AllTrueI32x4BitmaskI32x4ExtendLowI16x8SI32x4ExtendHighI16x8SI32x4ExtendLowI16x8UI32x4ExtendHighI16x8UI32x4ShlI32x4ShrSI32x4ShrUI32x4AddI32x4SubI32x4MulI32x4MinSI32x4MinUI32x4MaxSI32x4MaxUI32x4DotI16x8SI32x4ExtMulLowI16x8SI32x4ExtMulHighI16x8SI32x4ExtMulLowI16x8UI32x4ExtMulHighI16x8UI64x2AbsI64x2NegI64x2AllTrueI64x2BitmaskI64x2ExtendLowI32x4SI64x2ExtendHighI32x4SI64x2ExtendLowI32x4UI64x2ExtendHighI32x4UI64x2ShlI64x2ShrSI64x2ShrUI64x2AddI64x2SubI64x2MulI64x2ExtMulLowI32x4SI64x2ExtMulHighI32x4SI64x2ExtMulLowI32x4UI64x2ExtMulHighI32x4UF32x4CeilF32x4FloorF32x4TruncF32x4NearestF32x4AbsF32x4NegF32x4SqrtF32x4AddF32x4SubF32x4MulF32x4DivF32x4MinF32x4MaxF32x4PMinF32x4PMaxF64x2CeilF64x2FloorF64x2TruncF64x2NearestF64x2AbsF64x2NegF64x2SqrtF64x2AddF64x2SubF64x2MulF64x2DivF64x2MinF64x2MaxF64x2PMinF64x2PMaxI32x4TruncSatF32x4SI32x4TruncSatF32x4UF32x4ConvertI32x4SF32x4ConvertI32x4UI32x4TruncSatF64x2SZeroI32x4TruncSatF64x2UZeroF64x2ConvertLowI32x4SF64x2ConvertLowI32x4UF32x4DemoteF64x2ZeroF64x2PromoteLowF32x4I8x16RelaxedSwizzleI32x4RelaxedTruncSatF32x4SI32x4RelaxedTruncSatF32x4UI32x4RelaxedTruncSatF64x2SZeroI32x4RelaxedTruncSatF64x2UZeroF32x4RelaxedFmaF32x4RelaxedFnmaF64x2RelaxedFmaF64x2RelaxedFnmaI8x16RelaxedLaneselectI16x8RelaxedLaneselectI32x4RelaxedLaneselectI64x2RelaxedLaneselectF32x4RelaxedMinF32x4RelaxedMaxF64x2RelaxedMinF64x2RelaxedMaxI16x8RelaxedQ15mulrSI16x8DotI8x16I7x16SI32x4DotI8x16I7x16AddSF32x4RelaxedDotBf16x8AddF32x4I32I64F32F64FuncRefExternRefExceptionTagTypekind\9b\00\00\00\00\00\00\00\01\00\00\00\11\01\00\00func_type_idx/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/indexmap-nostd-0.4.0/src/map.rs\00q\8e\10\00b\00\00\00\b1\00\00\00-\00\00\00q\8e\10\00b\00\00\00\d3\00\00\00\1a\00\00\00q\8e\10\00b\00\00\00\ff\02\00\00\0e\00\00\00q\8e\10\00b\00\00\007\03\00\00\0e\00\00\00J\00\00\00\04\00\00\00\04\00\00\00j\00\00\00NoneSomeJ\00\00\00\04\00\00\00\04\00\00\00F\00\00\00/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wasmparser-nostd-0.100.1/src/parser.rs\00\00\00<\8f\10\00i\00\00\00\df\01\00\00\0f\00\00\00unknown binary version: \b8\8f\10\00\18\00\00\00 section is too large\00\00\00 \91\10\00\00\00\00\00\d8\8f\10\00\15\00\00\00modulecomponent startcomponent startdata countsection too largemalformed section idtrailing bytes at end of sectionunexpected content in the  section\00\00\00s\90\10\00\1a\00\00\00\8d\90\10\00\08\00\00\00unexpected end-of-fileonly the function external type is supported in elem segmentinvalid flags byte in element segment\00/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wasmparser-nostd-0.100.1/src/validator/core.rs\00\00\00 \91\10\00q\00\00\00c\04\00\00\0d\00\00\00called `Option::unwrap()` on a `None` value/rustc/8771282d4e7a5c4569e49d1f878fb3ba90a974d0/library/alloc/src/collections/btree/navigate.rs\00\00\cf\91\10\00_\00\00\00Y\02\00\000\00\00\00\cf\91\10\00_\00\00\00\c7\00\00\00'\00\00\00/rustc/8771282d4e7a5c4569e49d1f878fb3ba90a974d0/library/alloc/src/collections/btree/map.rsinternal error: entered unreachable code\00\00P\92\10\00Z\00\00\00\f9\00\00\00?\00\00\00P\92\10\00Z\00\00\00\1e\01\00\00.\00\00\00module has a duplicate import name `:` that is not allowed in components\f4\92\10\00$\00\00\00\18\93\10\00\01\00\00\00\19\93\10\00#\00\00\00core instantiation argumentscore instanceinstantiation arg kindstart function argumentsstart function results\00\00\00\16\00\00\00\11\00\00\00\10\00\00\00\12\00\00\00\15\00\00\00\0f\00\00\00\16\00\00\00\0d\00\00\00\0c\00\00\00\09\00\00\00\16\00\00\00\f4\19\10\00\0a\1a\10\00\1b\1a\10\00+\1a\10\00=\1a\10\00R\1a\10\00a\1a\10\00w\1a\10\00\84\1a\10\00\beF\10\00\90\1a\10\00\05\00\00\00\04\00\00\00\02\00\00\00\16u\10\004u\10\008u\10\00\03\00\00\00\03\00\00\00\03\00\00\00\03\00\00\00\07\00\00\00\09\00\00\00$\8e\10\00'\8e\10\00*\8e\10\00-\8e\10\000\8e\10\007\8e\10\00\14\00\00\00\18\00\00\00\17\00\00\00\15\00\00\00\14\00\00\00\b0?\10\00\c4?\10\00\dc?\10\00\f3?\10\00\08@\10\00\fcR\10\00\ffR\10\00\02S\10\00\05S\10\00\08S\10\00\0cS\10\00\13S\10\00\03\00\00\00\03\00\00\00\03\00\00\00\03\00\00\00\04\00\00\00\07\00\00\00\09\00\00\00\08\00\00\00\05\00\00\00\06\00\00\00\06\00\00\00\03\00\00\00\9fn\10\00\a1|\10\00\d0t\10\00\e4n\10\00\ben\10\00\03\00\00\00\03\00\00\00\03\00\00\00\03\00\00\00\04\00\00\00\07\00\00\00\09\00\00\00$\8e\10\00'\8e\10\00*\8e\10\00-\8e\10\00\f4t\10\000\8e\10\007\8e\10\00/\00\06\05\07\07\07\07\07\07\07\07\07\07\04\03\02\01\00")
+  (elem (;0;) (i32.const 1) func $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hb2744fa4f48c6e75E $_ZN44_$LT$$RF$T$u20$as$u20$core..fmt..Display$GT$3fmt17h0e5ef5e7663d3aedE $_ZN59_$LT$core..fmt..Arguments$u20$as$u20$core..fmt..Display$GT$3fmt17h14091dff8c8cb207E $_ZN4core3fmt3num3imp52_$LT$impl$u20$core..fmt..Display$u20$for$u20$u32$GT$3fmt17h82beb5817857a422E $_ZN44_$LT$$RF$T$u20$as$u20$core..fmt..Display$GT$3fmt17h8152f6a9aca0465dE $_ZN4core3fmt3num53_$LT$impl$u20$core..fmt..LowerHex$u20$for$u20$i32$GT$3fmt17h05680e369b59a184E $_ZN122_$LT$fluentbase_rwasm..module..init_expr..EmptyEvalContext$u20$as$u20$fluentbase_rwasm..module..init_expr..EvalContext$GT$10get_global17h9220c4e2821e55d1E $_ZN122_$LT$fluentbase_rwasm..module..init_expr..EmptyEvalContext$u20$as$u20$fluentbase_rwasm..module..init_expr..EvalContext$GT$8get_func17hd0081b6daec97d86E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h7b4e3176182c0fd5E $_ZN4core3ops8function6FnOnce9call_once17haeab2dcc5dbeceecE $_ZN44_$LT$$RF$T$u20$as$u20$core..fmt..Display$GT$3fmt17h340c7c8061c143e7E $_ZN44_$LT$$RF$T$u20$as$u20$core..fmt..Display$GT$3fmt17h6615c85ca2dbb80cE $_ZN71_$LT$core..ops..range..Range$LT$Idx$GT$$u20$as$u20$core..fmt..Debug$GT$3fmt17hab3b5eff07cc7fabE $_ZN41_$LT$char$u20$as$u20$core..fmt..Debug$GT$3fmt17hb50ce4a01f25f454E $_ZN4core3fmt3num50_$LT$impl$u20$core..fmt..Debug$u20$for$u20$u32$GT$3fmt17h91cbdc71e9faf38dE $_ZN69_$LT$core..num..nonzero..NonZeroUsize$u20$as$u20$core..fmt..Debug$GT$3fmt17h7d3557d8b950762cE $_ZN89_$LT$wasmparser_nostd..binary_reader..BinaryReaderError$u20$as$u20$core..fmt..Display$GT$3fmt17hbcbccc07259553f7E $_ZN60_$LT$alloc..string..String$u20$as$u20$core..fmt..Display$GT$3fmt17h3cc30d0300090b61E.3509 $_ZN16fluentbase_rwasm6common7untyped12UntypedValue7i32_add17hd07b816a0f6b79aaE $_ZN16fluentbase_rwasm6common7untyped12UntypedValue7i32_sub17h2022409064cc2ad0E $_ZN16fluentbase_rwasm6common7untyped12UntypedValue7i32_mul17h6d955e25cc42fa8dE $_ZN16fluentbase_rwasm6common7untyped12UntypedValue7i64_add17hb9085c2683fe284eE $_ZN16fluentbase_rwasm6common7untyped12UntypedValue7i64_sub17h9f0f809d3d32b1cbE $_ZN16fluentbase_rwasm6common7untyped12UntypedValue7i64_mul17h7245ecfe5cd0f786E $_ZN84_$LT$wasmparser_nostd..readers..core..types..ValType$u20$as$u20$core..fmt..Debug$GT$3fmt17h52ef596d7ade251cE $_ZN89_$LT$wasmparser_nostd..readers..core..operators..Operator$u20$as$u20$core..fmt..Debug$GT$3fmt17h9094481520ab8b38E $_ZN91_$LT$fluentbase_rwasm..engine..func_types..DedupFuncTypeIdx$u20$as$u20$core..fmt..Debug$GT$3fmt17h63a8437c5761523eE $_ZN4core3fmt3num52_$LT$impl$u20$core..fmt..LowerHex$u20$for$u20$i8$GT$3fmt17habd368d00bdefecdE $_ZN4core3fmt3num53_$LT$impl$u20$core..fmt..LowerHex$u20$for$u20$i16$GT$3fmt17hd255cb0f092db876E $_ZN44_$LT$$RF$T$u20$as$u20$core..fmt..Display$GT$3fmt17h5415456d4e417bc5E $_ZN4core3fmt3num3imp51_$LT$impl$u20$core..fmt..Display$u20$for$u20$u8$GT$3fmt17h1109674619c5221bE $_ZN97_$LT$fluentbase_rwasm..engine..func_builder..labels..LabelError$u20$as$u20$core..fmt..Display$GT$3fmt17h8c6a7854cf5bbe22E $_ZN85_$LT$fluentbase_rwasm..engine..code_map..CompiledFunc$u20$as$u20$core..fmt..Debug$GT$3fmt17h6adc3f62659ebc0bE $_ZN78_$LT$fluentbase_rwasm..module..export..FuncIdx$u20$as$u20$core..fmt..Debug$GT$3fmt17h948e78f8e6550fd2E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17he42790d8a590f4daE $_ZN84_$LT$wasmparser_nostd..readers..core..types..TagType$u20$as$u20$core..fmt..Debug$GT$3fmt17hea7d3bc0c8d5c24fE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hbfed57279ec5bdedE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hc6bc4ade4a11b793E $_ZN104_$LT$fluentbase_rwasm..engine..func_builder..control_frame..ControlFrame$u20$as$u20$core..fmt..Debug$GT$3fmt17hfba0b92171b83bd4E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction10I64Store3217h890006904ce5c87eE $_ZN16fluentbase_rwasm6engine8bytecode11Instruction10I64Store1617h182e483b5d1f061aE $_ZN16fluentbase_rwasm6engine8bytecode11Instruction9I64Store817h526612246d9ddf21E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction10I32Store1617hca8b523d1ae5f2e3E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction9I32Store817he0b442fd3078aee6E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction8F64Store17h1bef5e54231bb250E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction8F32Store17hec2ebb21e504cd67E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction8I64Store17h89ab85ee60d19babE $_ZN16fluentbase_rwasm6engine8bytecode11Instruction8I32Store17h872f9c7871ebacebE $_ZN16fluentbase_rwasm6engine8bytecode11Instruction10I64Load32U17h23d09f885a5937adE $_ZN16fluentbase_rwasm6engine8bytecode11Instruction10I64Load32S17h49f25e93182a6d7fE $_ZN16fluentbase_rwasm6engine8bytecode11Instruction10I64Load16U17h45752f27e52015c3E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction10I64Load16S17h4c99115fc890b4f1E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction9I64Load8U17he714b46eb51fdb6aE $_ZN16fluentbase_rwasm6engine8bytecode11Instruction9I64Load8S17hca5c17ae3d5df630E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction10I32Load16U17h8028c1c708344e30E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction10I32Load16S17hf1cf8b6c8e1439a9E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction9I32Load8U17h1efe4ffdd729a034E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction9I32Load8S17had8308ee0bfca844E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction7F64Load17h228cacdfaab7c45cE $_ZN16fluentbase_rwasm6engine8bytecode11Instruction7F32Load17ha53cf358c4faf33aE $_ZN16fluentbase_rwasm6engine8bytecode11Instruction7I64Load17h446992715d987c27E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction7I32Load17hc9962224fb36c9caE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hd58ee1a0be384b2eE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hc09e5225ffecc81cE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hf865673e65a90d34E $_ZN84_$LT$fluentbase_rwasm..engine..bytecode..Instruction$u20$as$u20$core..fmt..Debug$GT$3fmt17h707ac925193ceefaE $_ZN91_$LT$std..sys_common..backtrace.._print..DisplayBacktrace$u20$as$u20$core..fmt..Display$GT$3fmt17h4df41d0179c18cf3E $_ZN73_$LT$core..panic..panic_info..PanicInfo$u20$as$u20$core..fmt..Display$GT$3fmt17h86779b9539a63d8bE $_ZN44_$LT$$RF$T$u20$as$u20$core..fmt..Display$GT$3fmt17hb6c950e5d15a8b30E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h7e98d80d8d202b4fE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hb896ea0ca002cd75E $_ZN4core3ptr69drop_in_place$LT$fluentbase_rwasm..rwasm..compiler..CompilerError$GT$17h54b18736eb1ec256E $_ZN85_$LT$fluentbase_rwasm..rwasm..compiler..CompilerError$u20$as$u20$core..fmt..Debug$GT$3fmt17h17e8488211b843e1E $_ZN4core3ptr103drop_in_place$LT$$RF$fluentbase_rwasm..engine..func_builder..control_frame..UnreachableControlFrame$GT$17hb2b463c12da4cf6aE $_ZN4core3ptr100drop_in_place$LT$$RF$mut$u20$std..io..Write..write_fmt..Adapter$LT$alloc..vec..Vec$LT$u8$GT$$GT$$GT$17h0c80455d5d509305E $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$9write_str17h8a1e7fc0812d7d64E $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$10write_char17hf0002c36f4f11c08E $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$9write_fmt17h530c2aef9c2caaffE $_ZN4core3ptr29drop_in_place$LT$$LP$$RP$$GT$17h0f91acbaae6504b7E $_ZN53_$LT$core..fmt..Error$u20$as$u20$core..fmt..Debug$GT$3fmt17h484b916f08202a4dE $_ZN69_$LT$core..alloc..layout..LayoutError$u20$as$u20$core..fmt..Debug$GT$3fmt17h91f8a91f50c06451E $_ZN36_$LT$T$u20$as$u20$core..any..Any$GT$7type_id17h76292dc508a8239cE $_ZN68_$LT$core..fmt..builders..PadAdapter$u20$as$u20$core..fmt..Write$GT$9write_str17h0ca1332271675c3dE $_ZN4core3fmt5Write10write_char17h211114306681f799E $_ZN4core3fmt5Write9write_fmt17h6b0857945e2fb1fbE $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$9write_str17h5ade3ccc425e9316E $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$10write_char17h23999495c2903dadE $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$9write_fmt17h46f8102f59f8d877E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h66a98f6b1b88a1b2E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h0378a3134a292d2fE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hb1ad24e9e9f5c7bfE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hf8ed2ae475a16a7eE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hdc692a1425852325E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hb258c103a893c409E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h4c21798534f0b662E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h3b08d0613b32a2cbE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h081a2c5ccb5806fcE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h0170325fd6ac7ed1E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h0148759916278cccE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h25bc9e43976bee3aE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hdf8e778951fa138eE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hbcdd8cd74f79a19dE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hb1e9077d1ae8175dE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hb9f783d76b756f1dE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hb5fee1a5cbac4022E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h03a3d0658f2ce9b8E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hdde188e0bcd649feE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h499ddf15f5b70aa6E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h02f0e90ae429f35fE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hef3655b183b2ad61E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h9090aa2dd0575361E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hacd031d9e54fd2a2E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hea510ef7f7130083E $_ZN4core3ptr71drop_in_place$LT$wasmparser_nostd..binary_reader..BinaryReaderError$GT$17h2a70c990122cc2f1E.356 $_ZN87_$LT$wasmparser_nostd..binary_reader..BinaryReaderError$u20$as$u20$core..fmt..Debug$GT$3fmt17hbe26464cceb4f06eE $_ZN65_$LT$smallvec..CollectionAllocErr$u20$as$u20$core..fmt..Debug$GT$3fmt17he8e37867c3011d8eE $_ZN4core3ptr24drop_in_place$LT$u16$GT$17h8385e94ec0ed86deE.317 $_ZN4core3fmt3num50_$LT$impl$u20$core..fmt..Debug$u20$for$u20$u16$GT$3fmt17h3f5759c205a5e1fbE.318 $_ZN4core3ptr110drop_in_place$LT$fluentbase_rwasm..module..init_expr..ConstExpr..new..expr_op..$u7b$$u7b$closure$u7d$$u7d$$GT$17h4b79f35b1df40ed5E $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17hbe9a9f3a4cd24f90E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h91d83eda753a1e78E $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17h099d164f699ff7ccE $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h8c92fa13465c5ae4E $_ZN4core3ptr110drop_in_place$LT$fluentbase_rwasm..module..init_expr..ConstExpr..new..expr_op..$u7b$$u7b$closure$u7d$$u7d$$GT$17h8721ebcc5f766bcaE $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17hca43164467cd1ec7E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17hb75cb8ff5cb93b7aE $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17h912d4ac471248251E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h81691b102ef7fc84E $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17h511467d094c35410E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h96911e251348e7a0E $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17h5d320bc725169591E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17hd1e6badcfd988a27E $_ZN4core3ptr110drop_in_place$LT$fluentbase_rwasm..module..init_expr..ConstExpr..new..expr_op..$u7b$$u7b$closure$u7d$$u7d$$GT$17h4af162153c163ae8E $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17h5ee7e09c7a1b77acE $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17hee7fda8b1db85421E $_ZN4core3ptr110drop_in_place$LT$fluentbase_rwasm..module..init_expr..ConstExpr..new..expr_op..$u7b$$u7b$closure$u7d$$u7d$$GT$17h9e84c246ab8a647dE $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17hee41a416bb235e20E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h620376e968220fb6E $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17h9f6c90cc19b48078E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17hfb85e2c1110e6322E $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17h483deb75d9ccc091E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h995ab1ee7814acc4E $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17hdaffb0294091f95aE $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h77cf8c40a2bf3b4dE $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17h213cbefe7c7ce482E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h6bb14d46683bc887E $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17h7c75c0a7b7f5a8fbE $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h2014c61a8f2fe9ccE $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17hdb3c9606caef5903E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h06eaa6f6ff0730afE $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17h8f5a74d1db135092E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h7b3bd5147a4a56c5E $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17he8e85357122ce2caE $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h184b460c8ad48f80E $_ZN4core3ptr51drop_in_place$LT$core..array..TryFromSliceError$GT$17h643c9033224ba658E.1971 $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hdb5b5203262e97b8E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hb1a48d662dc724f2E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hc8ea651f767efe44E $_ZN70_$LT$fluentbase_rwasm..store..StoreIdx$u20$as$u20$core..fmt..Debug$GT$3fmt17hc60fa7aad60a21d7E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h0db3538e3e9bb8b6E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hdd47725d03cf9c54E $_ZN72_$LT$fluentbase_rwasm..engine..EngineIdx$u20$as$u20$core..fmt..Debug$GT$3fmt17h62d85859bf3a9867E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h08b15b51dc9cddb2E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h2e221eb68a637839E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h40f0948eb4c81bd5E $_ZN4core3ptr23drop_in_place$LT$u8$GT$17h3a4573856f59c242E $_ZN79_$LT$fluentbase_rwasm..common..value..ValueType$u20$as$u20$core..fmt..Debug$GT$3fmt17he5ce659d4b46f18cE $_ZN73_$LT$fluentbase_rwasm..global..GlobalType$u20$as$u20$core..fmt..Debug$GT$3fmt17h97c51383e9bb384dE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17ha65f3acab33edd0bE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hf4d6b98bcb767b71E $_ZN4core3fmt3num50_$LT$impl$u20$core..fmt..Debug$u20$for$u20$u32$GT$3fmt17h91cbdc71e9faf38dE.1995 $_ZN71_$LT$fluentbase_rwasm..table..TableType$u20$as$u20$core..fmt..Debug$GT$3fmt17h30fa8df3458bcadaE $_ZN93_$LT$fluentbase_rwasm..module..compile..block_type..BlockType$u20$as$u20$core..fmt..Debug$GT$3fmt17hb1e666b05dc99917E $_ZN93_$LT$fluentbase_rwasm..engine..func_builder..labels..LabelRef$u20$as$u20$core..fmt..Debug$GT$3fmt17h67a9c5045182bbe3E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h0637bacf599acbb7E $_ZN66_$LT$core..option..Option$LT$T$GT$$u20$as$u20$core..fmt..Debug$GT$3fmt17h13aced3c6a22a469E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hb09d39a474e58c5dE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h1967771f4a1027faE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hc659c07c3675fedfE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hb536c572e509790fE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h7fb46356be0881dfE $_ZN4core3ptr84drop_in_place$LT$fluentbase_rwasm..engine..func_builder..error..TranslationError$GT$17h16cfcc8f57cfb321E $_ZN100_$LT$fluentbase_rwasm..engine..func_builder..error..TranslationError$u20$as$u20$core..fmt..Debug$GT$3fmt17h95a4016c8ffe7a06E $_ZN70_$LT$core..num..error..TryFromIntError$u20$as$u20$core..fmt..Debug$GT$3fmt17hf185e907f5f74c13E $_ZN81_$LT$fluentbase_rwasm..memory..error..MemoryError$u20$as$u20$core..fmt..Debug$GT$3fmt17hb13334e8ba4346a2E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h54dab14f4daf63e9E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17ha75c1c41a40fe11fE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hc6e9625cf19874efE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h3365e3f51cf233b0E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hcd69c654c698941aE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h0859aae40be31b86E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hd0d6d143607f93cfE $_ZN73_$LT$fluentbase_rwasm..memory..MemoryType$u20$as$u20$core..fmt..Debug$GT$3fmt17heed7d287948cb3a9E $_ZN75_$LT$fluentbase_rwasm..common..units..Pages$u20$as$u20$core..fmt..Debug$GT$3fmt17he9c2b29f4d546000E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h0760c681f4ad3a5dE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hdef462c67a318e00E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17ha4da91920300f715E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h121fefbd8dd4a0a4E $_ZN4core3ptr65drop_in_place$LT$fluentbase_rwasm..module..import..ImportName$GT$17h1aba85dbc2885b19E.1647 $_ZN81_$LT$fluentbase_rwasm..module..import..ImportName$u20$as$u20$core..fmt..Debug$GT$3fmt17h6f8f2b716169a2b9E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h4c2f3a9c25272f6dE $_ZN4core3ptr68drop_in_place$LT$fluentbase_rwasm..instance..exports..ExternType$GT$17hb1744ec93d4a22e6E.1676 $_ZN84_$LT$fluentbase_rwasm..instance..exports..ExternType$u20$as$u20$core..fmt..Debug$GT$3fmt17haa2f71cee4f3f40bE $_ZN4core3ptr64drop_in_place$LT$fluentbase_rwasm..func..func_type..FuncType$GT$17h1dbe3c6aaca339d3E.1675 $_ZN80_$LT$fluentbase_rwasm..func..func_type..FuncType$u20$as$u20$core..fmt..Debug$GT$3fmt17h4a9de787880133e7E $_ZN4core3ptr49drop_in_place$LT$alloc..boxed..Box$LT$str$GT$$GT$17h0cbd59b3afa88a66E.1648 $_ZN67_$LT$alloc..boxed..Box$LT$T$C$A$GT$$u20$as$u20$core..fmt..Debug$GT$3fmt17h6468c076b27aab01E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h4b2b539bd9045c28E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hc4b5e7db3926e347E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17he74cc1f17f9f8512E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h53804bd2a1f675a0E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h1ac9fd1a2b5a1fd0E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hc703d0fb53580b34E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h8b9cbd77a05809e4E $_ZN67_$LT$core..array..TryFromSliceError$u20$as$u20$core..fmt..Debug$GT$3fmt17hd401be752eec5d67E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h321d1d44b7013e57E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hcbbfef2417d4de67E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h46e0a46262f10759E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h49ccc86bd1e5fb74E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h640a9492c19f1433E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h5814f6be6d69eb12E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hece50b1a6808c37aE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h4262e96776c6b30bE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h45efd7aee88babcaE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h4eee5d8d4daf1686E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h4fa57ff2cabd1e8fE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h7e424eeed5ef6ad7E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h7478fd0b83666e4cE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hf65a655b4b20684dE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hc194bf1b9f84dea3E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h507b7d048b2fe5f3E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17haccaa7a2c81b13b5E $_ZN67_$LT$fluentbase_rwasm..table..Table$u20$as$u20$core..fmt..Debug$GT$3fmt17h9515c2abb4c6d1aeE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h4aba34259b1d6a7fE $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$9write_str17h5c2cadee90d56143E $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$10write_char17h27ae87b3f0502e89E $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$9write_fmt17he5623557b46c9f14E $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$9write_str17h5410255f6f1cffdaE $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$10write_char17h8df6ad3e47b3db09E $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$9write_fmt17h767e3951140485daE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h6b56010a9b83cff1E $_ZN63_$LT$core..cell..BorrowMutError$u20$as$u20$core..fmt..Debug$GT$3fmt17h5ff608d31843f647E $_ZN4core3ptr76drop_in_place$LT$std..io..Write..write_fmt..Adapter$LT$std..fs..File$GT$$GT$17h52728ec968f0276fE $_ZN80_$LT$std..io..Write..write_fmt..Adapter$LT$T$GT$$u20$as$u20$core..fmt..Write$GT$9write_str17h76eedc75bb6378d5E $_ZN4core3fmt5Write10write_char17h90909c5802b59668E $_ZN4core3fmt5Write9write_fmt17h75360e1f99a757d6E $_ZN4core3ptr39drop_in_place$LT$std..path..PathBuf$GT$17h6ddd639a8c9f68b6E $_ZN36_$LT$T$u20$as$u20$core..any..Any$GT$7type_id17h24282cfc60af2fb7E $_ZN36_$LT$T$u20$as$u20$core..any..Any$GT$7type_id17h044f21d32d5b283dE $_ZN93_$LT$std..panicking..begin_panic_handler..StrPanicPayload$u20$as$u20$core..panic..BoxMeUp$GT$8take_box17h58336960329d5a64E $_ZN93_$LT$std..panicking..begin_panic_handler..StrPanicPayload$u20$as$u20$core..panic..BoxMeUp$GT$3get17hf405242ca3f796feE $_ZN4core3ptr70drop_in_place$LT$std..panicking..begin_panic_handler..PanicPayload$GT$17h6edfa35ffe77d6beE $_ZN90_$LT$std..panicking..begin_panic_handler..PanicPayload$u20$as$u20$core..panic..BoxMeUp$GT$8take_box17h30aba30642f939fcE $_ZN90_$LT$std..panicking..begin_panic_handler..PanicPayload$u20$as$u20$core..panic..BoxMeUp$GT$3get17h9957b7b945acc8d5E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h208b043fcfec43f0E $_ZN4core3ptr42drop_in_place$LT$alloc..string..String$GT$17hf11d503c921946e0E $_ZN58_$LT$alloc..string..String$u20$as$u20$core..fmt..Debug$GT$3fmt17h88fcaab311e9b73dE.3544 $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17he4c12901fd4cd8bfE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h780a16c012e0fd5fE $_ZN4core3ptr47drop_in_place$LT$alloc..vec..Vec$LT$u32$GT$$GT$17h47a857cc3cd9c8beE.5200 $_ZN65_$LT$alloc..vec..Vec$LT$T$C$A$GT$$u20$as$u20$core..fmt..Debug$GT$3fmt17hdec5e08820101b7cE $_ZN82_$LT$wasmparser_nostd..binary_reader..BinaryReader$u20$as$u20$core..fmt..Debug$GT$3fmt17h4040d2268f6b1330E $_ZN4core3fmt3num49_$LT$impl$u20$core..fmt..Debug$u20$for$u20$u8$GT$3fmt17h0001a1d69e28c78dE.5190 $_ZN4core3fmt3num50_$LT$impl$u20$core..fmt..Debug$u20$for$u20$u64$GT$3fmt17h171e99e1d5244df8E.5180 $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17he7e1b62ff7851983E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hf5340a237ad1f147E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hc582bd54d13d9c12E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h083cd599ef8140e8E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h0ef1e5691ca9f318E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hdc6caab6de8d5919E $_ZN87_$LT$wasmparser_nostd..readers..core..operators..MemArg$u20$as$u20$core..fmt..Debug$GT$3fmt17hacb32007675e1abaE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hfe40f6c79af4295dE $_ZN84_$LT$wasmparser_nostd..readers..core..types..TagKind$u20$as$u20$core..fmt..Debug$GT$3fmt17hdc28e68258eb4ad4E)
+  (data $.rodata (i32.const 1048576) "H\00\00\004\00\00\00\04\00\00\00I\00\00\00J\00\00\00\04\00\00\00\04\00\00\00F\00\00\00\00\04\00\00runtime/examples/src/rwasm.rs\00\00\00$\00\10\00\1d\00\00\00\07\00\00\00\05\00\00\00$\00\10\00\1d\00\00\00\08\00\00\006\00\00\00$\00\10\00\1d\00\00\00\09\00\00\00.\00\00\00K\00\00\00\04\00\00\00\04\00\00\00L\00\00\00M\00\00\00N\00\00\00library/alloc/src/raw_vec.rs\8c\00\10\00\1c\00\00\00\16\02\00\00\05\00\00\00a formatting trait implementation returned an error\00O\00\00\00\00\00\00\00\01\00\00\00P\00\00\00library/alloc/src/fmt.rs\fc\00\10\00\18\00\00\00b\02\00\00 \00\00\00O\00\00\00\00\00\00\00\01\00\00\00Q\00\00\00library/alloc/src/sync.rs\00\00\004\01\10\00\19\00\00\00o\01\00\002\00\00\00 (1 << \00 \91\10\00\00\00\00\00`\01\10\00\07\00\00\00vX\10\00\01\00\00\00library/core/src/fmt/mod.rs\00:#\10\00\02\00\00\00BorrowMutError[\00 \91\10\00\00\00\00\00\18\93\10\00\01\00\00\00\18\93\10\00\01\00\00\00panicked at '\00\00\00\d8\01\10\00\01\00\00\00|J\10\00\03\00\00\00O\00\00\00\00\00\00\00\01\00\00\00R\00\00\00index out of bounds: the len is  but the index is \00\00\fc\01\10\00 \00\00\00\1c\02\10\00\12\00\00\00==!=assertion failed: `(left  right)`\0a  left: ``,\0a right: `\00D\02\10\00\19\00\00\00]\02\10\00\12\00\00\00o\02\10\00\0c\00\00\00R^\10\00\01\00\00\00`: \00D\02\10\00\19\00\00\00]\02\10\00\12\00\00\00o\02\10\00\0c\00\00\00\9c\02\10\00\03\00\00\00: \00\00 \91\10\00\00\00\00\00\c0\02\10\00\02\00\00\00K\00\00\00\0c\00\00\00\04\00\00\00S\00\00\00T\00\00\00U\00\00\00     {  {\0a,\0a} }((\0a,0xlibrary/core/src/fmt/num.rs\01\03\10\00\1b\00\00\00i\00\00\00\14\00\00\0000010203040506070809101112131415161718192021222324252627282930313233343536373839404142434445464748495051525354555657585960616263646566676869707172737475767778798081828384858687888990919293949596979899K\00\00\00\04\00\00\00\04\00\00\00V\00\00\00W\00\00\00X\00\00\00K\00\00\00\08\00\00\00\04\00\00\00\01\00\00\00falsetrue\00\00\00\80\01\10\00\1b\00\00\00\1b\09\00\00\16\00\00\00\80\01\10\00\1b\00\00\00\14\09\00\00\1e\00\00\00()range start index  out of range for slice of length \00\00J\04\10\00\12\00\00\00\5c\04\10\00\22\00\00\00range end index \90\04\10\00\10\00\00\00\5c\04\10\00\22\00\00\00slice index starts at  but ends at \00\b0\04\10\00\16\00\00\00\c6\04\10\00\0d\00\00\00source slice length () does not match destination slice length (\e4\04\10\00\15\00\00\00\f9\04\10\00+\00\00\00vX\10\00\01\00\00\00\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\03\03\03\03\03\03\03\03\03\03\03\03\03\03\03\03\04\04\04\04\04\00\00\00\00\00\00\00\00\00\00\00[...]byte index  is not a char boundary; it is inside  (bytes ) of `A\06\10\00\0b\00\00\00L\06\10\00&\00\00\00r\06\10\00\08\00\00\00z\06\10\00\06\00\00\00R^\10\00\01\00\00\00begin <= end ( <= ) when slicing `\00\00\a8\06\10\00\0e\00\00\00\b6\06\10\00\04\00\00\00\ba\06\10\00\10\00\00\00R^\10\00\01\00\00\00 is out of bounds of `\00\00A\06\10\00\0b\00\00\00\ec\06\10\00\16\00\00\00R^\10\00\01\00\00\00library/core/src/str/mod.rs\00\1c\07\10\00\1b\00\00\00\03\01\00\00\1d\00\00\00library/core/src/unicode/printable.rs\00\00\00H\07\10\00%\00\00\00\1a\00\00\006\00\00\00H\07\10\00%\00\00\00\0a\00\00\00\1c\00\00\00\00\06\01\01\03\01\04\02\05\07\07\02\08\08\09\02\0a\05\0b\02\0e\04\10\01\11\02\12\05\13\11\14\01\15\02\17\02\19\0d\1c\05\1d\08\1f\01$\01j\04k\02\af\03\b1\02\bc\02\cf\02\d1\02\d4\0c\d5\09\d6\02\d7\02\da\01\e0\05\e1\02\e7\04\e8\02\ee \f0\04\f8\02\fa\03\fb\01\0c';>NO\8f\9e\9e\9f{\8b\93\96\a2\b2\ba\86\b1\06\07\096=>V\f3\d0\d1\04\14\1867VW\7f\aa\ae\af\bd5\e0\12\87\89\8e\9e\04\0d\0e\11\12)14:EFIJNOde\5c\b6\b7\1b\1c\07\08\0a\0b\14\1769:\a8\a9\d8\d9\097\90\91\a8\07\0a;>fi\8f\92\11o_\bf\ee\efZb\f4\fc\ffST\9a\9b./'(U\9d\a0\a1\a3\a4\a7\a8\ad\ba\bc\c4\06\0b\0c\15\1d:?EQ\a6\a7\cc\cd\a0\07\19\1a\22%>?\e7\ec\ef\ff\c5\c6\04 #%&(38:HJLPSUVXZ\5c^`cefksx}\7f\8a\a4\aa\af\b0\c0\d0\ae\afno\be\93^\22{\05\03\04-\03f\03\01/.\80\82\1d\031\0f\1c\04$\09\1e\05+\05D\04\0e*\80\aa\06$\04$\04(\084\0bNC\817\09\16\0a\08\18;E9\03c\08\090\16\05!\03\1b\05\01@8\04K\05/\04\0a\07\09\07@ '\04\0c\096\03:\05\1a\07\04\0c\07PI73\0d3\07.\08\0a\81&RK+\08*\16\1a&\1c\14\17\09N\04$\09D\0d\19\07\0a\06H\08'\09u\0bB>*\06;\05\0a\06Q\06\01\05\10\03\05\80\8bb\1eH\08\0a\80\a6^\22E\0b\0a\06\0d\13:\06\0a6,\04\17\80\b9<dS\0cH\09\0aFE\1bH\08S\0dI\07\0a\80\f6F\0a\1d\03GI7\03\0e\08\0a\069\07\0a\816\19\07;\03\1cV\01\0f2\0d\83\9bfu\0b\80\c4\8aLc\0d\840\10\16\8f\aa\82G\a1\b9\829\07*\04\5c\06&\0aF\0a(\05\13\82\b0[eK\049\07\11@\05\0b\02\0e\97\f8\08\84\d6*\09\a2\e7\813\0f\01\1d\06\0e\04\08\81\8c\89\04k\05\0d\03\09\07\10\92`G\09t<\80\f6\0as\08p\15Fz\14\0c\14\0cW\09\19\80\87\81G\03\85B\0f\15\84P\1f\06\06\80\d5+\05>!\01p-\03\1a\04\02\81@\1f\11:\05\01\81\d0*\82\e6\80\f7)L\04\0a\04\02\83\11DL=\80\c2<\06\01\04U\05\1b4\02\81\0e,\04d\0cV\0a\80\ae8\1d\0d,\04\09\07\02\0e\06\80\9a\83\d8\04\11\03\0d\03w\04_\06\0c\04\01\0f\0c\048\08\0a\06(\08\22N\81T\0c\1d\03\09\076\08\0e\04\09\07\09\07\80\cb%\0a\84\06\00\01\03\05\05\06\06\02\07\06\08\07\09\11\0a\1c\0b\19\0c\1a\0d\10\0e\0c\0f\04\10\03\12\12\13\09\16\01\17\04\18\01\19\03\1a\07\1b\01\1c\02\1f\16 \03+\03-\0b.\010\031\022\01\a7\02\a9\02\aa\04\ab\08\fa\02\fb\05\fd\02\fe\03\ff\09\adxy\8b\8d\a20WX\8b\8c\90\1c\dd\0e\0fKL\fb\fc./?\5c]_\e2\84\8d\8e\91\92\a9\b1\ba\bb\c5\c6\c9\ca\de\e4\e5\ff\00\04\11\12)147:;=IJ]\84\8e\92\a9\b1\b4\ba\bb\c6\ca\ce\cf\e4\e5\00\04\0d\0e\11\12)14:;EFIJ^de\84\91\9b\9d\c9\ce\cf\0d\11):;EIW[\5c^_de\8d\91\a9\b4\ba\bb\c5\c9\df\e4\e5\f0\0d\11EIde\80\84\b2\bc\be\bf\d5\d7\f0\f1\83\85\8b\a4\a6\be\bf\c5\c7\cf\da\dbH\98\bd\cd\c6\ce\cfINOWY^_\89\8e\8f\b1\b6\b7\bf\c1\c6\c7\d7\11\16\17[\5c\f6\f7\fe\ff\80mq\de\df\0e\1fno\1c\1d_}~\ae\af\7f\bb\bc\16\17\1e\1fFGNOXZ\5c^~\7f\b5\c5\d4\d5\dc\f0\f1\f5rs\8ftu\96&./\a7\af\b7\bf\c7\cf\d7\df\9a@\97\980\8f\1f\d2\d4\ce\ffNOZ[\07\08\0f\10'/\ee\efno7=?BE\90\91Sgu\c8\c9\d0\d1\d8\d9\e7\fe\ff\00 _\22\82\df\04\82D\08\1b\04\06\11\81\ac\0e\80\ab\05\1f\09\81\1b\03\19\08\01\04/\044\04\07\03\01\07\06\07\11\0aP\0f\12\07U\07\03\04\1c\0a\09\03\08\03\07\03\02\03\03\03\0c\04\05\03\0b\06\01\0e\15\05N\07\1b\07W\07\02\06\17\0cP\04C\03-\03\01\04\11\06\0f\0c:\04\1d%_ m\04j%\80\c8\05\82\b0\03\1a\06\82\fd\03Y\07\16\09\18\09\14\0c\14\0cj\06\0a\06\1a\06Y\07+\05F\0a,\04\0c\04\01\031\0b,\04\1a\06\0b\03\80\ac\06\0a\06/1M\03\80\a4\08<\03\0f\03<\078\08+\05\82\ff\11\18\08/\11-\03!\0f!\0f\80\8c\04\82\97\19\0b\15\88\94\05/\05;\07\02\0e\18\09\80\be\22t\0c\80\d6\1a\0c\05\80\ff\05\80\df\0c\f2\9d\037\09\81\5c\14\80\b8\08\80\cb\05\0a\18;\03\0a\068\08F\08\0c\06t\0b\1e\03Z\04Y\09\80\83\18\1c\0a\16\09L\04\80\8a\06\ab\a4\0c\17\041\a1\04\81\da&\07\0c\05\05\80\a6\10\81\f5\07\01 *\06L\04\80\8d\04\80\be\03\1b\03\0f\0dlibrary/core/src/unicode/unicode_data.rs\0c\0d\10\00(\00\00\00P\00\00\00(\00\00\00\0c\0d\10\00(\00\00\00\5c\00\00\00\16\00\00\000123456789abcdeflibrary/core/src/escape.rs\00\00d\0d\10\00\1a\00\00\004\00\00\00\05\00\00\00\5cu{\00d\0d\10\00\1a\00\00\00b\00\00\00#\00\00\00TryFromIntError\00K\00\00\00\04\00\00\00\04\00\00\00Y\00\00\00TryFromSliceError\00\00\00K\00\00\00\04\00\00\00\04\00\00\00\0f\00\00\00Error\00\00\00\00\03\00\00\83\04 \00\91\05`\00]\13\a0\00\12\17 \1f\0c `\1f\ef,\a0+*0 ,o\a6\e0,\02\a8`-\1e\fb`.\00\fe 6\9e\ff`6\fd\01\e16\01\0a!7$\0d\e17\ab\0ea9/\18\a190\1caH\f3\1e\a1L@4aP\f0j\a1QOo!R\9d\bc\a1R\00\cfaSe\d1\a1S\00\da!T\00\e0\e1U\ae\e2aW\ec\e4!Y\d0\e8\a1Y \00\eeY\f0\01\7fZ\00p\00\07\00-\01\01\01\02\01\02\01\01H\0b0\15\10\01e\07\02\06\02\02\01\04#\01\1e\1b[\0b:\09\09\01\18\04\01\09\01\03\01\05+\03<\08*\18\01 7\01\01\01\04\08\04\01\03\07\0a\02\1d\01:\01\01\01\02\04\08\01\09\01\0a\02\1a\01\02\029\01\04\02\04\02\02\03\03\01\1e\02\03\01\0b\029\01\04\05\01\02\04\01\14\02\16\06\01\01:\01\01\02\01\04\08\01\07\03\0a\02\1e\01;\01\01\01\0c\01\09\01(\01\03\017\01\01\03\05\03\01\04\07\02\0b\02\1d\01:\01\02\01\02\01\03\01\05\02\07\02\0b\02\1c\029\02\01\01\02\04\08\01\09\01\0a\02\1d\01H\01\04\01\02\03\01\01\08\01Q\01\02\07\0c\08b\01\02\09\0b\07I\02\1b\01\01\01\01\017\0e\01\05\01\02\05\0b\01$\09\01f\04\01\06\01\02\02\02\19\02\04\03\10\04\0d\01\02\02\06\01\0f\01\00\03\00\03\1d\02\1e\02\1e\02@\02\01\07\08\01\02\0b\09\01-\03\01\01u\02\22\01v\03\04\02\09\01\06\03\db\02\02\01:\01\01\07\01\01\01\01\02\08\06\0a\02\010\1f1\040\07\01\01\05\01(\09\0c\02 \04\02\02\01\038\01\01\02\03\01\01\03:\08\02\02\98\03\01\0d\01\07\04\01\06\01\03\02\c6@\00\01\c3!\00\03\8d\01` \00\06i\02\00\04\01\0a \02P\02\00\01\03\01\04\01\19\02\05\01\97\02\1a\12\0d\01&\08\19\0b.\030\01\02\04\02\02'\01C\06\02\02\02\02\0c\01\08\01/\013\01\01\03\02\02\05\02\01\01*\02\08\01\ee\01\02\01\04\01\00\01\00\10\10\10\00\02\00\01\e2\01\95\05\00\03\01\02\05\04(\03\04\01\a5\02\00\04\00\02P\03F\0b1\04{\016\0f)\01\02\02\0a\031\04\02\02\07\01=\03$\05\01\08>\01\0c\024\09\0a\04\02\01_\03\02\01\01\02\06\01\02\01\9d\01\03\08\15\029\02\01\01\01\01\16\01\0e\07\03\05\c3\08\02\03\01\01\17\01Q\01\02\06\01\01\02\01\01\02\01\02\eb\01\02\04\06\02\01\02\1b\02U\08\02\01\01\02j\01\01\01\02\06\01\01e\03\02\04\01\05\00\09\01\02\f5\01\0a\02\01\01\04\01\90\04\02\02\04\01 \0a(\06\02\04\08\01\09\06\02\03.\0d\01\02\00\07\01\06\01\01R\16\02\07\01\02\01\02z\06\03\01\01\02\01\07\01\01H\02\03\01\01\01\00\02\0b\024\05\05\01\01\01\00\01\06\0f\00\05;\07\00\01?\04Q\01\00\02\00.\02\17\00\01\01\03\04\05\08\08\02\07\1e\04\94\03\007\042\08\01\0e\01\16\05\01\0f\00\07\01\11\02\07\01\02\01\05d\01\a0\07\00\01=\04\00\04\00\07m\07\00`\80\f0\00Layoutsize\00\00\00K\00\00\00\04\00\00\00\04\00\00\00Z\00\00\00LayoutErrorassertion failed: old_left_len >= count\00\00\e0L\10\00[\00\00\00\ca\05\00\00\0d\00\00\00assertion failed: len > 0\00\00\00\e0L\10\00[\00\00\00e\01\00\00\09\00\00\00rwasm/src/engine/bytecode/mod.rsexpected Instruction::ConsumeFuel but found: \00\00\00\f8\11\10\00-\00\00\00\d8\11\10\00 \00\00\00\a3\01\00\00\16\00\00\00tried to update call index of a non-call instruction: \00\00@\12\10\006\00\00\00l$\10\00-\00\00\00\0e\01\00\00\12\00\00\00tried to update branch offset of a non-branch instruction: \00\90\12\10\00;\00\00\00l$\10\00-\00\00\00\1e\01\00\00\12\00\00\00rwasm/src/rwasm/binary_format/instruction.rsinternal error: entered unreachable code: not supported opcode: \10\13\10\00@\00\00\00\e4\12\10\00,\00\00\00\06\01\00\00\12\00\00\00J\00\00\00\04\00\00\00\04\00\00\00[\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\5c\00\00\00BrIfEqzBrIfNezBrAdjustBrAdjustIfNez\00J\00\00\00\04\00\00\00\04\00\00\00]\00\00\00ConsumeFuel\00J\00\00\00\04\00\00\00\04\00\00\00^\00\00\00J\00\00\00\04\00\00\00\04\00\00\00_\00\00\00ReturnIfNezReturnCallInternal\00\00\00J\00\00\00\04\00\00\00\04\00\00\00`\00\00\00J\00\00\00\04\00\00\00\04\00\00\00a\00\00\00J\00\00\00\04\00\00\00\04\00\00\00b\00\00\00ReturnCallIndirectUnsafeJ\00\00\00\04\00\00\00\04\00\00\00c\00\00\00CallInternalCallIndirectUnsafe\00\00J\00\00\00\04\00\00\00\04\00\00\00d\00\00\00J\00\00\00\04\00\00\00\04\00\00\00e\00\00\00J\00\00\00\04\00\00\00\04\00\00\00f\00\00\00J\00\00\00\04\00\00\00\04\00\00\00g\00\00\00J\00\00\00\04\00\00\00\04\00\00\00h\00\00\00J\00\00\00\04\00\00\00\04\00\00\00i\00\00\00J\00\00\00\04\00\00\00\04\00\00\00j\00\00\00J\00\00\00\04\00\00\00\04\00\00\00k\00\00\00J\00\00\00\04\00\00\00\04\00\00\00l\00\00\00ReachedUnreachableNeedMoreIllegalOpcode\00J\00\00\00\04\00\00\00\04\00\00\00G\00\00\00D\1d\10\00\11\00\00\00/rustc/8771282d4e7a5c4569e49d1f878fb3ba90a974d0/library/alloc/src/vec/spec_from_iter_nested.rs\00\00P\15\10\00^\00\00\00;\00\00\00\12\00\00\00\bcj\10\00L\00\00\00\1a\0b\00\00\0d\00\00\00\b0\1d\10\00\1c\00\00\00\f5\00\00\00\0d\00\00\00\b0\1d\10\00\1c\00\00\00\f6\00\00\00\0d\00\00\00rwasm/src/module/builder.rs\00\f0\15\10\00\1b\00\00\00V\00\00\00\0a\00\00\00\f0\15\10\00\1b\00\00\00[\00\00\00\0a\00\00\00\f0\15\10\00\1b\00\00\00`\00\00\00\09\00\00\00\f0\15\10\00\1b\00\00\00l\00\00\00\0e\00\00\00\f0\15\10\00\1b\00\00\00y\00\00\00\1e\00\00\00tried to initialize module function types twice\00\5c\16\10\00/\00\00\00\f0\15\10\00\1b\00\00\00\a5\00\00\00\09\00\00\00\f0\15\10\00\1b\00\00\00\ca\00\00\00%\00\00\00\f0\15\10\00\1b\00\00\00\fd\00\00\00\1d\00\00\00tried to initialize module function declarations twice\00\00\c4\16\10\006\00\00\00\f0\15\10\00\1b\00\00\00\f6\00\00\00\09\00\00\00tried to initialize module table declarations twice\00\14\17\10\003\00\00\00\f0\15\10\00\1b\00\00\00\11\01\00\00\09\00\00\00tried to initialize module linear memory declarations twice\00`\17\10\00;\00\00\00\f0\15\10\00\1b\00\00\00*\01\00\00\09\00\00\00tried to initialize module global variable declarations twice\00\00\00\b4\17\10\00=\00\00\00\f0\15\10\00\1b\00\00\00M\01\00\00\09\00\00\00tried to initialize module export declarations twice\0c\18\10\004\00\00\00\f0\15\10\00\1b\00\00\00y\01\00\00\09\00\00\00encountered multiple start functions: , X\18\10\00&\00\00\00~\18\10\00\02\00\00\00\f0\15\10\00\1b\00\00\00\90\01\00\00\0d\00\00\00\f0\15\10\00\1b\00\00\00\a6\01\00\00\09\00\00\00tried to initialize module linear memory data segments twice\b0\18\10\00<\00\00\00\f0\15\10\00\1b\00\00\00\bb\01\00\00\09\00\00\00\08\00\00\00\04\00\00\00\02\00\00\00\01\00\00\00internal error: entered unreachable code: missing [drop_locals] call/s somewhere\14\19\10\00P\00\00\00\ecB\10\00\22\00\00\00\ae\00\00\00\0d\00\00\00reason\00\00J\00\00\00\04\00\00\00\04\00\00\00m\00\00\00InstructionTrap\00J\00\00\00\04\00\00\00\04\00\00\00n\00\00\00I32Exit\00J\00\00\00\04\00\00\00\04\00\00\00o\00\00\00Message\00J\00\00\00\04\00\00\00\04\00\00\00p\00\00\00HostJ\00\00\00\04\00\00\00\04\00\00\00q\00\00\00UnreachableCodeReachedMemoryOutOfBoundsTableOutOfBoundsIndirectCallToNullIntegerDivisionByZeroIntegerOverflowBadConversionToIntegerStackOverflowBadSignatureGrowthOperationLimitedEngineIdx\00J\00\00\00\04\00\00\00\04\00\00\00F\00\00\00assertion failed: 8 <= buf.len()\98@\10\00]\00\00\00\f1\07\00\00\09\00\00\00wasmi does not support the `exception-handling` Wasm proposal\00\00\00\f4\1a\10\00=\00\00\00rwasm/src/module/export.rs\00\00<\1b\10\00\1a\00\00\00w\00\00\00\11\00\00\00rwasm/src/rwasm/binary_format/reader_writer.rs\00\00h\1b\10\00.\00\00\00\11\00\00\00\09\00\00\00h\1b\10\00.\00\00\00/\00\00\00#\00\00\00assertion failed: self.sink.len() >= self.pos + n\00\00\00h\1b\10\00.\00\00\00F\00\00\00\09\00\00\00h\1b\10\00.\00\00\00L\00\00\00\09\00\00\00J\00\00\00\04\00\00\00\04\00\00\00F\00\00\00r\00\00\00\04\00\00\00\04\00\00\00s\00\00\00J\00\00\00\08\00\00\00\04\00\00\00t\00\00\00Too many lock readers, cannot safely proceed/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/spin-0.9.8/src/rwlock.rs\00h\1c\10\00[\00\00\00\0d\01\00\00\0d\00\00\00/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/smallvec-1.11.0/src/lib.rs\00\00\00\d4\1c\10\00]\00\00\00V\01\00\00.\00\00\00capacity overflow\00\00\00\d4\1c\10\00]\00\00\00E\01\00\006\00\00\00assertion failed: new_cap >= len\d4\1c\10\00]\00\00\00\9e\04\00\00\0d\00\00\00dropu\00\00\00\02\00\00\00\02\00\00\00v\00\00\00keeprwasm/src/engine/code_map.rsmust initialize with a proper non-zero index\cc\1d\10\00,\00\00\00\b0\1d\10\00\1c\00\00\006\00\00\00\09\00\00\00invalid maximum stack height for function\00\00\00\10\1e\10\00)\00\00\00\b0\1d\10\00\1c\00\00\00[\00\00\00 \00\00\00\b0\1d\10\00\1c\00\00\00\cb\00\00\00\09\00\00\00func  is already initializedd\1e\10\00\05\00\00\00i\1e\10\00\17\00\00\00\b0\1d\10\00\1c\00\00\00\c3\00\00\00\09\00\00\00\b0\1d\10\00\1c\00\00\00\ff\00\00\00\0a\00\00\00w\00\00\00\10\00\00\00\08\00\00\00x\00\00\00y\00\00\00y\00\00\00J\00\00\00\0c\00\00\00\04\00\00\00z\00\00\00{\00\00\00{\00\00\00|\00\00\00\10\00\00\00\04\00\00\00}\00\00\00~\00\00\00~\00\00\00w\00\00\00\10\00\00\00\08\00\00\00\7f\00\00\00\80\00\00\00\80\00\00\00|\00\00\00\10\00\00\00\04\00\00\00\81\00\00\00\82\00\00\00\82\00\00\00J\00\00\00\0c\00\00\00\04\00\00\00\83\00\00\00\84\00\00\00\84\00\00\00\85\00\00\00\18\00\00\00\08\00\00\00\86\00\00\00\87\00\00\00\87\00\00\00\88\00\00\00\14\00\00\00\04\00\00\00\89\00\00\00\8a\00\00\00\8a\00\00\00|\00\00\00\10\00\00\00\04\00\00\00\8b\00\00\00\8c\00\00\00\8c\00\00\00|\00\00\00\10\00\00\00\04\00\00\00\8d\00\00\00\8e\00\00\00\8e\00\00\00w\00\00\00\10\00\00\00\08\00\00\00\8f\00\00\00\90\00\00\00\90\00\00\00w\00\00\00\10\00\00\00\08\00\00\00\91\00\00\00\92\00\00\00\92\00\00\00J\00\00\00\0c\00\00\00\04\00\00\00\93\00\00\00\94\00\00\00\94\00\00\00w\00\00\00\18\00\00\00\08\00\00\00\95\00\00\00\96\00\00\00\96\00\00\00J\00\00\00\0c\00\00\00\04\00\00\00\97\00\00\00\98\00\00\00\98\00\00\00\85\00\00\00\18\00\00\00\08\00\00\00\99\00\00\00\9a\00\00\00\9a\00\00\00due to Wasm validation this is guaranteed to suceedrwasm/src/module/init_expr.rsc \10\00\1d\00\00\002\01\00\00\0e\00\00\00due to Wasm validation must have one operator on the stack\00\00c \10\00\1d\00\00\005\01\00\00\0e\00\00\00due to Wasm validation operator stack must be empty now\00\dc \10\007\00\00\00c \10\00\1d\00\00\006\01\00\00\09\00\00\00encountered invalid value type for RefNull: ,!\10\00,\00\00\00c \10\00\1d\00\00\00\1f\01\00\00\1f\00\00\00encountered invalid Wasm const expression operator: p!\10\004\00\00\00c \10\00\1d\00\00\00-\01\00\00\17\00\00\00must have rhs operator on the stack due to Wasm validation\00\00c \10\00\1d\00\00\00\ea\00\00\00\12\00\00\00must have lhs operator on the stack due to Wasm validation\00\00c \10\00\1d\00\00\00\ed\00\00\00\12\00\00\00unexpectedly encountered invalid const expression operator: T\22\10\00<\00\00\00c \10\00\1d\00\00\00\09\01\00\00\11\00\00\00\9b\00\00\00\00\00\00\00\01\00\00\00\07\00\00\00\08\00\00\00rwasm/src/module/parser.rs\00\00\bc\22\10\00\1a\00\00\00\94\00\00\00+\00\00\00\bc\22\10\00\1a\00\00\00\e2\01\00\00\1d\00\00\00wasmi does not support the `component-model` Wasm proposal: bytes[..]\00\00\00\f8\22\10\00B\00\00\00:#\10\00\02\00\00\00<#\10\00\01\00\00\00\bc\22\10\00\1a\00\00\00\0d\02\00\00\09\00\00\00Pages\00\00\00J\00\00\00\04\00\00\00\04\00\00\00F\00\00\00FuncIdxSignatureIdxLocalDepthDataSegmentIdxElementSegmentIdxBranchTableTargetsBlockFuelAddressOffsetBranchOffsetJ\00\00\00\04\00\00\00\04\00\00\00o\00\00\00KeepOutOfBoundsDropOutOfBoundsCompiledFunc\00\00J\00\00\00\04\00\00\00\04\00\00\00\9c\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\9d\00\00\00J\00\00\00\04\00\00\00\04\00\00\00A\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\9e\00\00\00rwasm/src/engine/func_builder/inst_builder.rsfailed to pin label: \00\00\99$\10\00\15\00\00\00l$\10\00-\00\00\00\82\00\00\00#\00\00\00l$\10\00-\00\00\00\d3\00\00\00\09\00\00\00l$\10\00-\00\00\00\e5\00\00\00\0d\00\00\00l$\10\00-\00\00\00\f7\00\00\00\09\00\00\00trying to pin already pinned label  (pinned to \00\f8$\10\00#\00\00\00\1b%\10\00\0c\00\00\00vX\10\00\01\00\00\00trying to resolve unpinned label: \00\00@%\10\00\22\00\00\00rwasm/src/engine/func_builder/labels.rs\00l%\10\00'\00\00\00e\00\00\00\0a\00\00\00l%\10\00'\00\00\00k\00\00\00\0e\00\00\00failed to resolve user: \b4%\10\00\18\00\00\00l%\10\00'\00\00\00\cc\00\00\00#\00\00\00tried to register too many local variables for function: got , additional \00\00\e4%\10\00=\00\00\00!&\10\00\0d\00\00\00rwasm/src/engine/func_builder/locals_registry.rs@&\10\000\00\00\000\00\00\00\0d\00\00\00rwasm/src/engine/func_types.rsencountered foreign entity in func type registry: \9e&\10\002\00\00\00\80&\10\00\1e\00\00\00c\00\00\00\0d\00\00\00failed to resolve stored function type: \e8&\10\00(\00\00\00\80&\10\00\1e\00\00\00|\00\00\00 \00\00\00GuardedEntityguard_idx\00\00J\00\00\00\04\00\00\00\04\00\00\00\9f\00\00\00entity_idx\00\00J\00\00\00\04\00\00\00\04\00\00\00\a0\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\a1\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\a2\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\a3\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\a4\00\00\00Instr\00\00\00J\00\00\00\04\00\00\00\04\00\00\00F\00\00\00LabelRefDedupFuncTypeIdxDedupFuncType\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\a5\00\00\00GlobalIdxImmutableWriteTypeMismatch\00\a6\00\00\00\01\00\00\00\01\00\00\00\a7\00\00\00encounteredUnsatisfyingGlobalTypeunsatisfying\00\00\00\a6\00\00\00\02\00\00\00\01\00\00\00\a8\00\00\00requiredConstVarGlobalTypecontentmutability\00J\00\00\00\04\00\00\00\04\00\00\00\a9\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\aa\00\00\00GrowOutOfBoundsmaximum\00\00J\00\00\00\04\00\00\00\04\00\00\00\ab\00\00\00currentdeltaElementTypeMismatchAccessOutOfBoundsCopyOutOfBounds\00J\00\00\00\10\00\00\00\04\00\00\00\ac\00\00\00TooManyTablesend and else labels must be different\00\00A)\10\00%\00\00\00rwasm/src/engine/func_builder/control_frame.rs\00\00p)\10\00.\00\00\00\b9\00\00\00\09\00\00\00assertion failed: self.end_of_then_is_reachable.is_none()\00\00\00p)\10\00.\00\00\00\ea\00\00\00\09\00\00\00can only update the consume fuel instruction if it existed before\00\00\00\fc)\10\00A\00\00\00p)\10\00.\00\00\00\08\01\00\00\09\00\00\00tried to get `branch_destination` for an unreachable control frame: X*\10\00D\00\00\00p)\10\00.\00\00\00k\01\00\00)\00\00\00tried to get `end_label` for a loop control frame: \00\b4*\10\003\00\00\00p)\10\00.\00\00\00{\01\00\00\11\00\00\00tried to get `end_label` for an unreachable control frame: \00\00+\10\00;\00\00\00p)\10\00.\00\00\00~\01\00\00\11\00\00\00assertion failed: new_height <= self.heightrwasm/src/engine/func_builder/value_stack.rs\00\7f+\10\00,\00\00\00T\00\00\00\09\00\00\00rwasm/src/table/mod.rsassertion failed: min <= max\00\00\bc+\10\00\16\00\00\00@\00\00\00\0d\00\00\00consume_fuelBlockControlFrameblock_type\00J\00\00\00\0c\00\00\00\04\00\00\00\ad\00\00\00stack_heightJ\00\00\00\04\00\00\00\04\00\00\00\ab\00\00\00end_label\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\ae\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\af\00\00\00LoopControlFramehead_labelelse_labelend_of_then_is_reachable\1d,\10\00\0a\00\00\008,\10\00\0c\00\00\00T,\10\00\09\00\00\00\9a,\10\00\0a\00\00\00\a4,\10\00\18\00\00\00\00,\10\00\0c\00\00\00\a6\00\00\00\01\00\00\00\01\00\00\00\b0\00\00\00IfControlFrameUnreachableControlFrame\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\b1\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\b2\00\00\00J\00\00\00\04\00\00\00\04\00\00\00?\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\b3\00\00\00J\00\00\00\04\00\00\00\04\00\00\00@\00\00\00J\00\00\00\04\00\00\00\04\00\00\00F\00\00\00TableIdxTableType\00\00\00\a6\00\00\00\01\00\00\00\01\00\00\00\a7\00\00\00minmax\00\00J\00\00\00\04\00\00\00\04\00\00\00\b4\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\b5\00\00\00\b6\00\00\00\04\00\00\00\04\00\00\00\b7\00\00\00J\00\00\00\04\00\00\00\04\00\00\00&\00\00\00rwasm/src/engine/func_builder/translator.rsbase fuel costs must be valid\f0-\10\00+\00\00\00\de\00\00\00;\00\00\00frame is reachable\00\00\f0-\10\00+\00\00\00:\01\00\002\00\00\00encountered value stack underflow: current height , original height l.\10\002\00\00\00\9e.\10\00\12\00\00\00\f0-\10\00+\00\00\00;\01\00\00\09\00\00\00tried to keep  values while having only  values available on the frame\00\00\d0.\10\00\0e\00\00\00\de.\10\00\1a\00\00\00\f8.\10\00\1e\00\00\00\f0-\10\00+\00\00\00T\01\00\00\09\00\00\00control flow frame stack must not be empty\00\00\f0-\10\00+\00\00\00c\01\00\00\0e\00\00\00drop_keep_return cannot be called with the frame stack empty|/\10\00<\00\00\00\f0-\10\00+\00\00\00n\01\00\00\09\00\00\00cannot convert local index into local depth: \00\00\00\d0/\10\00-\00\00\00\f0-\10\00+\00\00\00\85\01\00\00 \00\00\00encountered emulated value stack underflow with stack height  and  block parameters\00\180\10\00=\00\00\00U0\10\00\05\00\00\00Z0\10\00\11\00\00\00\f0-\10\00+\00\00\00\9e\01\00\00\0d\00\00\00\f0-\10\00+\00\00\00\01\03\00\00\09\00\00\00expected `if` control flow frame on top for `else` but found: \00\00\a40\10\00>\00\00\00\f0-\10\00+\00\00\00\b7\03\00\00\1b\00\00\00encountered unexpected invalid relative depth for `br_table` target: \00\00\00\fc0\10\00E\00\00\00\f0-\10\00+\00\00\00\8a\04\00\00\19\00\00\00\9b\00\00\00\00\00\00\00\01\00\00\00\b8\00\00\00J\00\00\00\18\00\00\00\04\00\00\00\b9\00\00\00wasm32 memories must have a valid u32 minimum size\00\00\88?\10\00\19\00\00\00&\00\00\00\0e\00\00\00wasm32 memories must have a valid u32 maximum size if any\00\00\00\88?\10\00\19\00\00\00+\00\00\00\0e\00\00\00encountered invalid wasmparser::MemoryType after validation\00\88?\10\00\19\00\00\00-\00\00\00\0e\00\00\00wasmi does not support the `threads` Wasm proposal\00\00X2\10\002\00\00\00\88?\10\00\19\00\00\00\1f\00\00\00\09\00\00\00wasmi does not support the `memory64` Wasm proposal\00\a42\10\003\00\00\00\88?\10\00\19\00\00\00\1b\00\00\00\09\00\00\00UntypedValuebitsJ\00\00\00\04\00\00\00\04\00\00\00\ba\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\bb\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\bc\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\bd\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\be\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\9d\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\9e\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\bf\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\c0\00\00\00OutOfBoundsAllocationOutOfBoundsGrowthOutOfBoundsAccessInvalidMemoryTypeInvalidSubtype\00\00J\00\00\00\0c\00\00\00\04\00\00\00\c1\00\00\00TooManyMemoriesMemoryIdxJ\00\00\00\04\00\00\00\04\00\00\00F\00\00\00MemoryTypeinitial_pages\00J\00\00\00\04\00\00\00\04\00\00\00\c2\00\00\00maximum_pages\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\c3\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\c4\00\00\00/rustc/8771282d4e7a5c4569e49d1f878fb3ba90a974d0/library/core/src/slice/cmp.rs\00\00\00x4\10\00M\00\00\00\ac\00\00\00\14\00\00\00x4\10\00M\00\00\00\ad\00\00\00\14\00\00\00x4\10\00M\00\00\00\b0\00\00\00\13\00\00\00x4\10\00M\00\00\00\b0\00\00\00\1f\00\00\00assertion failed: mid <= self.len()\00\9b\00\00\00\00\00\00\00\01\00\00\00Q\00\00\00params\00\00J\00\00\00\08\00\00\00\04\00\00\00\c5\00\00\00resultsrwasm/src/func/func_type.rs\00\00[5\10\00\1b\00\00\00A\00\00\00\0a\00\00\00[5\10\00\1b\00\00\00F\00\00\00\0a\00\00\00[5\10\00\1b\00\00\00K\00\00\00\1d\00\00\00wasmi does not support the `exception-handling` Wasm proposal but found: \00\00\00\a85\10\00I\00\00\00rwasm/src/module/import.rs\00\00\fc5\10\00\1a\00\00\00F\00\00\00\11\00\00\00rwasm/src/rwasm/compiler/mod.rsmainpassive mode is not supportedcan't eval offsetnot zero index\00(6\10\00\1f\00\00\00\91\00\00\00\18\00\00\00assertion failed: global_index < global_inits.len() as u32\00\00(6\10\00\1f\00\00\00\94\00\00\00\09\00\00\00assertion failed: global_index < globals.len() as u32\00\00\00(6\10\00\1f\00\00\00\92\00\00\00\09\00\00\00only static global variables supportedonly funcref type is supported for element segmentspassive or declared mode for element segments is not supportedonly funcref type is supported for tablesassertion failed: table_index < self.module.tables.len() as u32\00(6\10\00\1f\00\00\00\a7\00\00\00\09\00\00\00internal error: entered unreachable code: incorrect instr after break adjust (\00\00<8\10\00N\00\00\00vX\10\00\01\00\00\00(6\10\00\1f\00\00\00\0e\01\00\00\12\00\00\00(6\10\00\1f\00\00\00\17\01\00\00\12\00\00\00(6\10\00\1f\00\00\001\01\00\00\16\00\00\00(6\10\00\1f\00\00\00S\01\00\00\16\00\00\00internal error: entered unreachable code: wait, should it call translate host call?\00\dc8\10\00S\00\00\00(6\10\00\1f\00\00\00=\01\00\00\11\00\00\00(6\10\00\1f\00\00\00c\01\00\00K\00\00\00(6\10\00\1f\00\00\00\9e\01\00\00\22\00\00\00(6\10\00\1f\00\00\00\a7\01\00\00\22\00\00\00DuplicateDefinitionimport_name\00\00J\00\00\00\04\00\00\00\04\00\00\00\c6\00\00\00MissingDefinitionname\00\00\00\c7\00\00\00\10\00\00\00\04\00\00\00\c8\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\c9\00\00\00InvalidTypeDefinition\00\00\00\ca\00\00\00\10\00\00\00\04\00\00\00\cb\00\00\00foundFuncTypeMismatch\00\00\00\cc\00\00\00\0c\00\00\00\04\00\00\00\cd\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\c0\00\00\00InvalidTableSubtype\00J\00\00\00\10\00\00\00\04\00\00\00\ac\00\00\00other\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\9e\00\00\00InvalidMemorySubtypeJ\00\00\00\0c\00\00\00\04\00\00\00\c1\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\bf\00\00\00GlobalTypeMismatch\00\00\a6\00\00\00\02\00\00\00\01\00\00\00\a8\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\9d\00\00\00ImportName\00\00\ce\00\00\00\08\00\00\00\04\00\00\00\cf\00\00\00field\00\00\00J\00\00\00\04\00\00\00\04\00\00\00p\00\00\00ModuleError\00J\00\00\00\04\00\00\00\04\00\00\00\d0\00\00\00MissingEntrypointMissingFunctionNotSupportedJ\00\00\00\04\00\00\00\04\00\00\00\d1\00\00\00OutOfBufferBinaryFormat\00J\00\00\00\04\00\00\00\04\00\00\00\d2\00\00\00NotSupportedImportUnknownImportMemoryUsageTooBigIndex out of bounds\00\c8;\10\00\13\00\00\00/rustc/8771282d4e7a5c4569e49d1f878fb3ba90a974d0/library/core/src/slice/mod.rs\00\00\00\e4;\10\00M\00\00\00\ce\03\00\00 \00\00\00\e4;\10\00M\00\00\00\ce\03\00\00-\00\00\00\e4;\10\00M\00\00\00\d2\03\00\00 \00\00\00\e4;\10\00M\00\00\00\d2\03\00\00+\00\00\00/rustc/8771282d4e7a5c4569e49d1f878fb3ba90a974d0/library/core/src/slice/sort.rs\00\00t<\10\00N\00\00\004\04\00\00\0d\00\00\00t<\10\00N\00\00\00A\04\00\00\18\00\00\00t<\10\00N\00\00\00B\04\00\00\19\00\00\00t<\10\00N\00\00\00C\04\00\00$\00\00\00t<\10\00N\00\00\00I\04\00\00\0d\00\00\00t<\10\00N\00\00\00\87\04\00\00@\00\00\00t<\10\00N\00\00\00\ad\04\00\00N\00\00\00t<\10\00N\00\00\00\bb\04\00\00V\00\00\00t<\10\00N\00\00\00\cf\04\00\00\11\00\00\00t<\10\00N\00\00\007\05\00\00(\00\00\00assertion failed: end >= start && end <= lent<\10\00N\00\00\00&\05\00\00\05\00\00\00t<\10\00N\00\00\00\a3\00\00\00\1e\00\00\00assertion failed: offset != 0 && offset <= len\00\00t<\10\00N\00\00\00\9b\00\00\00\05\00\00\00\9b\00\00\00\00\00\00\00\01\00\00\00Q\00\00\00/rustc/8771282d4e7a5c4569e49d1f878fb3ba90a974d0/library/alloc/src/sync.rs\00\00\00\00>\10\00I\00\00\00]\07\00\00)\00\00\00\00>\10\00I\00\00\00\ab\07\00\00)\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\d3\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\d4\00\00\00J\00\00\00\04\00\00\00\04\00\00\00%\00\00\00failed to parse element item: \00\00\9c>\10\00\1e\00\00\00rwasm/src/module/element.rs\00\c4>\10\00\1b\00\00\00$\00\00\001\00\00\00\c4>\10\00\1b\00\00\00,\00\00\001\00\00\00only reftypes are allowed as element types but found: \00\00\00?\10\006\00\00\00\c4>\10\00\1b\00\00\00p\00\00\00\09\00\00\00wasmi does not support the `simd` Wasm proposal\00P?\10\00/\00\00\00rwasm/src/module/utils.rs\00\00\00\88?\10\00\19\00\00\00u\00\00\00*\00\00\00ExportedFuncNotFoundMismatchingParameterTypeMismatchingParameterLenMismatchingResultTypeMismatchingResultLenBlockType\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\d5\00\00\00Returns\00J\00\00\00\04\00\00\00\04\00\00\00A\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\d6\00\00\00chunk size must be non-zero\00d@\10\00\1b\00\00\00\9b\00\00\00\00\00\00\00\01\00\00\00\d7\00\00\00/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/byteorder-1.4.3/src/lib.rs\00\00\00\98@\10\00]\00\00\00\8d\08\00\00\1c\00\00\00\98@\10\00]\00\00\00\8d\08\00\000\00\00\00\98@\10\00]\00\00\00\92\08\00\00\1c\00\00\00\98@\10\00]\00\00\00\92\08\00\000\00\00\00\98@\10\00]\00\00\00\97\08\00\00\1c\00\00\00\98@\10\00]\00\00\00\97\08\00\000\00\00\00tried to pop control flow frame from empty control flow stackrwasm/src/engine/func_builder/control_stack.rs\00\95A\10\00.\00\00\000\00\00\00\0e\00\00\00tried to exclusively peek the last control flow frame from an empty control flow stack\00\00\95A\10\00.\00\00\005\00\00\00\1c\00\00\00tried to peek the -th control flow frame but there are only  control flow frames<B\10\00\12\00\00\00NB\10\00*\00\00\00xB\10\00\14\00\00\00\95A\10\00.\00\00\00H\00\00\00\11\00\00\00rwasm/src/module/read.rs\b4B\10\00\18\00\00\00A\00\00\00-\00\00\00\b4B\10\00\18\00\00\00A\00\00\00\1c\00\00\00rwasm/src/rwasm/instruction_set.rs\00\00\ecB\10\00\22\00\00\00{\00\00\00 \00\00\00internal error: entered unreachable code: not supported chunk size:  C\10\00D\00\00\00\ecB\10\00\22\00\00\00\82\00\00\00\1a\00\00\00ConstRefJ\00\00\00\04\00\00\00\04\00\00\00F\00\00\00TranslationErrorJ\00\00\00\04\00\00\00\04\00\00\00\d8\00\00\00ValidateJ\00\00\00\04\00\00\00\04\00\00\00\d9\00\00\00UnsupportedBlockTypeJ\00\00\00\04\00\00\00\04\00\00\00\da\00\00\00UnsupportedValueTypeJ\00\00\00\04\00\00\00\04\00\00\00\db\00\00\00DropKeepJ\00\00\00\04\00\00\00\04\00\00\00\dc\00\00\00BranchTableTargetsOutOfBoundsBranchOffsetOutOfBoundsBlockFuelOutOfBoundsConstRefOutOfBoundsGlobal\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\dd\00\00\00Memory\00\00J\00\00\00\04\00\00\00\04\00\00\00\de\00\00\00Table\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\df\00\00\00Linker\00\00J\00\00\00\04\00\00\00\04\00\00\00\e0\00\00\00Instantiation\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\e1\00\00\00Module\00\00J\00\00\00\04\00\00\00\04\00\00\00\e2\00\00\00Store\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\e3\00\00\00FuncJ\00\00\00\04\00\00\00\04\00\00\00\e4\00\00\00TrapJ\00\00\00\04\00\00\00\04\00\00\00\e5\00\00\00ReadJ\00\00\00\04\00\00\00\04\00\00\00\e6\00\00\00ParserTranslation\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\e7\00\00\00ImportsExternalsLenMismatchImportsExternalsMismatchexpected\00\ca\00\00\00\10\00\00\00\04\00\00\00\cb\00\00\00actual\00\00J\00\00\00\04\00\00\00\04\00\00\00\e8\00\00\00SignatureMismatch\00\00\00\cc\00\00\00\0c\00\00\00\04\00\00\00\cd\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\c0\00\00\00ElementSegmentDoesNotFitJ\00\00\00\08\00\00\00\04\00\00\00\e9\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\ab\00\00\00amountFoundStartFnindexTooManyInstancesEndOfStreamUnknownErrorStoreIdxFuelMeteringDisabledOutOfFuelCapacityOverflowAllocErrlayout\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\ea\00\00\00K\00\00\00\04\00\00\00\04\00\00\00\eb\00\00\00\ec\00\00\00\ed\00\00\00K\00\00\00\04\00\00\00\04\00\00\00\ee\00\00\00\ef\00\00\00\f0\00\00\00\00\00\00\00K\00\00\00\04\00\00\00\04\00\00\00\f1\00\00\00\0alibrary/std/src/thread/mod.rsfailed to generate unique thread ID: bitspace exhausted\00\00\00^G\10\007\00\00\00AG\10\00\1d\00\00\00J\04\00\00\0d\00\00\00RUST_BACKTRACE\00\00 \91\10\00\00\00\00\00already borrowedO\00\00\00\00\00\00\00\01\00\00\00\f2\00\00\00library/std/src/io/mod.rsfailed to write whole buffer\00\00\00\01H\10\00\1c\00\00\00\17\00\00\00\e8G\10\00\19\00\00\00-\06\00\00!\00\00\00formatter error\00<H\10\00\0f\00\00\00(\00\00\00\f3\00\00\00\0c\00\00\00\04\00\00\00\f4\00\00\00\f5\00\00\00\f6\00\00\00library/std/src/panic.rspH\10\00\18\00\00\00\f5\00\00\00\12\00\00\00cannot recursively acquire mutex\98H\10\00 \00\00\00library/std/src/sys/wasi/../unsupported/locks/mutex.rs\00\00\c0H\10\006\00\00\00\14\00\00\00\09\00\00\00file name contained an unexpected NUL byte\00\00\08I\10\00*\00\00\00\14\00\00\00\02\00\00\004I\10\00stack backtrace:\0a\00\00\00HI\10\00\11\00\00\00note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.\0adI\10\00X\00\00\00library/std/src/sys_common/thread_info.rs\00\00\00\c4I\10\00)\00\00\00\16\00\00\003\00\00\00memory allocation of  bytes failed\0a\00\00J\10\00\15\00\00\00\15J\10\00\0e\00\00\00library/std/src/panicking.rsBox<dyn Any><unnamed>thread '' panicked at '', \00eJ\10\00\08\00\00\00mJ\10\00\0f\00\00\00|J\10\00\03\00\00\00@G\10\00\01\00\00\00note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\0a\00\00\a0J\10\00N\00\00\004J\10\00\1c\00\00\00h\02\00\00\1e\00\00\00\f7\00\00\00\0c\00\00\00\04\00\00\00\f8\00\00\00K\00\00\00\08\00\00\00\04\00\00\00\f9\00\00\00K\00\00\00\08\00\00\00\04\00\00\00\fa\00\00\00\fb\00\00\00\fc\00\00\00\10\00\00\00\04\00\00\00\fd\00\00\00\fe\00\00\00O\00\00\00\00\00\00\00\01\00\00\00R\00\00\00\0apanicked after panic::always_abort(), aborting.\0a\00\00\00 \91\10\00\00\00\00\00`K\10\001\00\00\00thread panicked while processing panic. aborting.\0a\00\00\a4K\10\002\00\00\00thread caused non-unwinding panic. aborting.\0a\00\00\00\e0K\10\00-\00\00\00fatal runtime error: rwlock locked for writing\0a\00\18L\10\00/\00\00\00/rustc/8771282d4e7a5c4569e49d1f878fb3ba90a974d0/library/alloc/src/collections/btree/map/entry.rsPL\10\00`\00\00\00p\01\00\006\00\00\00assertion failed: idx < CAPACITY/rustc/8771282d4e7a5c4569e49d1f878fb3ba90a974d0/library/alloc/src/collections/btree/node.rs\00\e0L\10\00[\00\00\00\8f\02\00\00\09\00\00\00\e0L\10\00[\00\00\00\a0\02\00\00\09\00\00\00assertion failed: edge.height == self.height - 1\e0L\10\00[\00\00\00\9c\02\00\00\09\00\00\00assertion failed: src.len() == dst.len()\e0L\10\00[\00\00\00\1c\07\00\00\05\00\00\00\e0L\10\00[\00\00\00\9c\04\00\00\16\00\00\00\e0L\10\00[\00\00\00\a0\04\00\00\16\00\00\00\e0L\10\00[\00\00\00\dc\04\00\00\16\00\00\00assertion failed: edge.height == self.node.height - 1\00\00\00\e0L\10\00[\00\00\00\dd\03\00\00\09\00\00\00/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wasmparser-nostd-0.100.1/src/validator/operators.rstoo many locals: locals exceed maximumLN\10\00v\00\00\00+\01\00\005\00\00\00control frames remain at end of function: END opcode expected\00\00\00\f8N\10\00=\00\00\00operators remaining after end of function\00\00\00@O\10\00)\00\00\00LN\10\00v\00\00\00\aa\01\00\00!\00\00\00a typetype mismatch: expected  but nothing on stack\00\8aO\10\00\18\00\00\00\a2O\10\00\15\00\00\00, found \8aO\10\00\18\00\00\00\c8O\10\00\08\00\00\00unknown local : local index out of bounds\00\00\00\e0O\10\00\0e\00\00\00\eeO\10\00\1b\00\00\00LN\10\00v\00\00\00\09\02\00\00\1f\00\00\00type mismatch: values remaining on stack at end of block,P\10\008\00\00\00unknown label: branch depth too large\00\00\00lP\10\00%\00\00\00LN\10\00v\00\00\00\16\02\00\00\1e\00\00\00\9ch\10\00\0f\00\00\00offset out of range: must be <= 2**32\00\00\00\b4P\10\00%\00\00\00alignment must not be larger than natural\00\00\00\e4P\10\00)\00\00\00floating-point instruction disallowed\00\00\00\18Q\10\00%\00\00\00atomic instructions must always specify maximum alignment\00\00\00HQ\10\009\00\00\00SIMD index out of bounds\8cQ\10\00\18\00\00\00blocks, loops, and ifs may only produce a resulttype when multi-value is not enabled\acQ\10\00T\00\00\00\e8g\10\00\11\00\00\00L`\10\00\1e\00\00\00unknown table: table index out of bounds\18R\10\00(\00\00\00indirect calls must go through a table of funcref\00\00\00HR\10\001\00\00\00LN\10\00v\00\00\00\97\02\00\00 \00\00\00unknown type: type index out of bounds\00\00\94R\10\00&\00\00\00unknown tag : tag index out of bounds\00\00\00\c4R\10\00\0c\00\00\00\d0R\10\00\19\00\00\00i32i64f32f64v128funcrefexternref support is not enabled\00 \91\10\00\00\00\00\00\1cS\10\00\17\00\00\00else found outside of an `if` block\00DS\10\00#\00\00\00catch found outside of an `try` block\00\00\00pS\10\00%\00\00\00result type expected to be empty for exception\00\00\a0S\10\00.\00\00\00invalid rethrow label: target was not a `catch` block\00\00\00\d8S\10\005\00\00\00delegate found outside of an `try` block\18T\10\00(\00\00\00catch_all found outside of a `try` blockHT\10\00(\00\00\00only one catch_all allowed per `try` block\00\00xT\10\00*\00\00\00\00\00\00\00LN\10\00v\00\00\00K\04\00\00\0d\00\00\00type mismatch: br_table target labels have different number of types\c0T\10\00D\00\00\00reference-types not enabled: zero byte expected\00\0cU\10\00/\00\00\00type mismatch: select operands have different types\00DU\10\003\00\00\00type mismatch: select only takes integral types\00\80U\10\00/\00\00\00unknown global: global index out of bounds\00\00\b8U\10\00*\00\00\00global is immutable: cannot modify it with `global.set`\00\ecU\10\007\00\00\00multi-memory not enabled: zero byte expected,V\10\00,\00\00\00invalid non-reference type in ref.null\00\00`V\10\00&\00\00\00type mismatch: invalid reference type in ref.is_null\90V\10\004\00\00\00undeclared function reference\00\00\00\ccV\10\00\1d\00\00\00data count section required\00\f4V\10\00\1b\00\00\00unknown data segment \00\00\00\18W\10\00\15\00\00\00unknown elem segment : segment index out of bounds\00\008W\10\00\15\00\00\00MW\10\00\1d\00\00\00type mismatch\00\00\00|W\10\00\0d\00\00\00table index out of bounds\00\00\00\94W\10\00\19\00\00\00LN\10\00v\00\00\00\9b\0c\00\00$\00\00\00exceptionstail callsreference typessign extension operationssaturating float to int conversionsbulk memorymemory controlthreadsSIMDrelaxed SIMD\00\9b\00\00\00\00\00\00\00\01\00\00\00\d7\00\00\00 (at offset 0x)\00 \91\10\00\00\00\00\00hX\10\00\0e\00\00\00vX\10\00\01\00\00\00/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wasmparser-nostd-0.100.1/src/binary_reader.rs\90X\10\00p\00\00\00\a4\00\00\00\0a\00\00\00external kind size is out of bounds\00 \91\10\00\00\00\00\00\1dY\10\00\16\00\00\00\90X\10\00p\00\00\00\fd\00\00\00\0d\00\00\00alignment too largebr_table\00\90X\10\00p\00\00\00$\01\00\004\00\00\00\90X\10\00p\00\00\00E\01\00\00\0d\00\00\00\90X\10\00p\00\00\00e\01\00\00\0d\00\00\00\90X\10\00p\00\00\00g\01\00\00\12\00\00\00\90X\10\00p\00\00\00s\01\00\00\0d\00\00\00\90X\10\00p\00\00\00u\01\00\00\12\00\00\00invalid var_u32: integer too largeinvalid var_u32: integer representation too longinvalid var_u64: integer too largeinvalid var_u64: integer representation too long\90X\10\00p\00\00\00\e7\01\00\00\0e\00\00\00string size out of boundsinvalid var_i32: integer too largeinvalid var_i32: integer representation too longinvalid var_s33: integer representation too longinvalid var_i64: integer too largeinvalid var_i64: integer representation too longinvalid UTF-8 encodinginvalid leading byte (0x) for \00\00\00\87[\10\00\18\00\00\00\9f[\10\00\06\00\00\00invalid function typeinvalid result arityillegal opcode: 0x\00\e1[\10\00\12\00\00\00unknown 0xfc subopcode: 0x\00\00\fc[\10\00\1a\00\00\00unknown 0xfd subopcode: 0x\00\00 \5c\10\00\1a\00\00\00nonzero byte after `atomic.fence`\00\00\00D\5c\10\00!\00\00\00unknown 0xfe subopcode: 0x\00\00p\5c\10\00\1a\00\00\00invalid lane index\00\00\90X\10\00p\00\00\00\d4\05\00\00\0f\00\00\00magic header not detected: bad magic numbertrailing data in br_tableBinaryReaderErrorinner\00\00J\00\00\00\04\00\00\00\04\00\00\00\ff\00\00\00BinaryReaderErrorInnermessage\00\00\00\00\01\00\00\0c\00\00\00\04\00\00\00\01\01\00\00J\00\00\00\04\00\00\00\04\00\00\00\ab\00\00\00needed_hint\00J\00\00\00\04\00\00\00\04\00\00\00\02\01\00\00BinaryReaderbuffer\00\00J\00\00\00\08\00\00\00\04\00\00\00\03\01\00\00positionoriginal_offsetallow_memarg64\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\d3\00\00\00/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wasmparser-nostd-0.100.1/src/validator/component.rs`\00\dc]\10\00v\00\00\00\e8\03\00\00\1b\00\00\00\dc]\10\00v\00\00\00\e8\03\00\00B\00\00\00 type mismatch for export `` of module instantiation argument `\00 \91\10\00\00\00\00\00t^\10\00\1b\00\00\00\8f^\10\00$\00\00\00R^\10\00\01\00\00\00module instantiation argument `` exports an item named `` but it is not a \00\00\d4^\10\00\1f\00\00\00\f3^\10\00\19\00\00\00\0c_\10\00\12\00\00\00\dc]\10\00v\00\00\00\df\03\00\00)\00\00\00\dc]\10\00v\00\00\00\e1\03\00\00\1a\00\00\00duplicate module instantiation argument named `\00X_\10\00/\00\00\00R^\10\00\01\00\00\00missing module instantiation argument named `\00\00\00\98_\10\00-\00\00\00R^\10\00\01\00\00\00` does not export an item named `\00\00\00\d4^\10\00\1f\00\00\00\d8_\10\00!\00\00\00R^\10\00\01\00\00\00duplicate instantiation export name `\00\00\00\14`\10\00%\00\00\00\03e\10\00\11\00\00\00: function index out of bounds: instance index out of boundsunknown core function \00\00\88`\10\00\16\00\00\00L`\10\00\1e\00\00\00unknown module : module index out of bounds\00\b0`\10\00\0f\00\00\00\bf`\10\00\1c\00\00\00unknown core instance \00\00\ec`\10\00\16\00\00\00j`\10\00\1e\00\00\00/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wasmparser-nostd-0.100.1/src/validator/types.rs\00\00\14a\10\00r\00\00\00V\02\00\00\11\00\00\00\14a\10\00r\00\00\00V\02\00\00'\00\00\00\14a\10\00r\00\00\00V\02\00\003\00\00\00\14a\10\00r\00\00\00V\02\00\00I\00\00\00\14a\10\00r\00\00\00`\02\00\00\11\00\00\00\14a\10\00r\00\00\00`\02\00\00'\00\00\00\14a\10\00r\00\00\00`\02\00\003\00\00\00\14a\10\00r\00\00\00`\02\00\00I\00\00\00\14a\10\00r\00\00\00\f9\02\00\004\00\00\00\14a\10\00r\00\00\00\f9\02\00\00P\00\00\00\14a\10\00r\00\00\00\eb\07\00\00\19\00\00\00\14a\10\00r\00\00\00\ec\07\00\00\0f\00\00\00section out of orderdata count and data section have inconsistent lengths\00\00\00 \91\10\00q\00\00\00\84\00\00\00\12\00\00\00code section entry exceeds number of functionsinvalid element type for table typetype mismatch: segment does not have funcref typebulk memory must be enabledmalformed reference typenumber of elements is out of boundsassertion failed: !validator.uninserted_funcref\00 \91\10\00q\00\00\00\15\01\00\00\09\00\00\00constant expression required: non-constant operatorconstant expression required: global.get of mutable globalconstant expression required: global.get of locally defined globalfunc type returns multiple values but the multi-value feature is not enabledmutable global support is not enabled \91\10\00q\00\00\00\0c\02\00\00 \00\00\00duplicate export name `` already defined\ecd\10\00\17\00\00\00\03e\10\00\11\00\00\00 \91\10\00q\00\00\00n\02\00\00\18\00\00\00unknown type : type index out of bounds\004e\10\00\0d\00\00\00Ae\10\00\1a\00\00\00 \91\10\00q\00\00\00\7f\02\00\00\09\00\00\00type index  is not a function type\00\00|e\10\00\0b\00\00\00\87e\10\00\17\00\00\00 \91\10\00q\00\00\00\8e\02\00\00\22\00\00\00 \91\10\00q\00\00\00\9a\02\00\00!\00\00\00minimum table size is out of boundselement is not reference typememory size must be at most 65536 pages (4GiB)memory size must be at most 2**48 pagesshared memory must have maximum sizethreads must be enabled for shared memoriesmemory64 must be enabled for 64-bit memoriesinvalid exception type: non-empty tag result typesize minimum must not be greater than maximum\00\00 \91\10\00q\00\00\00W\03\00\00-\00\00\00 \91\10\00q\00\00\00W\03\00\00\22\00\00\00 \91\10\00q\00\00\00[\03\00\00#\00\00\00 \91\10\00q\00\00\00_\03\00\00$\00\00\00 \91\10\00q\00\00\00c\03\00\00$\00\00\00 \91\10\00q\00\00\00g\03\00\00!\00\00\00unknown  : exported  index out of bounds\a0g\10\00\08\00\00\00\a8g\10\00\01\00\00\00\a9g\10\00\0b\00\00\00\b4g\10\00\14\00\00\00unknown function : func index out of bounds\00\e8g\10\00\11\00\00\00\f9g\10\00\1a\00\00\00unknown global : global index out of bounds\00$h\10\00\0f\00\00\003h\10\00\1c\00\00\00unknown table : table index out of bounds\00\00\00`h\10\00\0e\00\00\00nh\10\00\1b\00\00\00unknown memory : memory index out of bounds\00\9ch\10\00\0f\00\00\00\abh\10\00\1c\00\00\00 \91\10\00q\00\00\00\ce\03\00\00\0d\00\00\00 \91\10\00q\00\00\00\d0\03\00\00\12\00\00\00 \91\10\00q\00\00\00\fa\03\00\00&\00\00\00 \91\10\00q\00\00\00\fa\03\00\00\0d\00\00\00 \91\10\00q\00\00\00\fc\03\00\00\12\00\00\00 \91\10\00q\00\00\00\06\04\00\00&\00\00\00 \91\10\00q\00\00\00\06\04\00\00\0d\00\00\00 \91\10\00q\00\00\00\08\04\00\00\12\00\00\00unexpected end of section or function: data segment extends past end of the sectioninvalid flags byte in data segmentsection size mismatch: unexpected data at the end of the section/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wasmparser-nostd-0.100.1/src/resources.rs\00\00\00\0dj\10\00l\00\00\00b\00\00\001\00\00\00\0dj\10\00l\00\00\00q\00\00\001\00\00\00\0dj\10\00l\00\00\00\98\00\00\002\00\00\00\0dj\10\00l\00\00\00\a7\00\00\002\00\00\00/rustc/8771282d4e7a5c4569e49d1f878fb3ba90a974d0/library/alloc/src/vec/mod.rs\bcj\10\00L\00\00\00\c9\07\00\00$\00\00\00 \91\10\00q\00\00\00F\04\00\00\1b\00\00\00multiple \00\00\00(k\10\00\09\00\00\00 count exceeds limit of  \91\10\00\00\00\00\00<k\10\00\18\00\00\00effective type size exceeds the limit of \00\00\00dk\10\00)\00\00\00\a0\86\01\00unexpected section before header was parsedunexpected section after parsing has completedunexpected module  section while parsing a component\00\00\00\f5k\10\00\12\00\00\00\07l\10\00\22\00\00\00/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wasmparser-nostd-0.100.1/src/validator.rs<l\10\00l\00\00\00\b0\00\00\00\12\00\00\00unexpected component  section while parsing a module\b8l\10\00\15\00\00\00\cdl\10\00\1f\00\00\00<l\10\00l\00\00\00\bd\00\00\00\12\00\00\00floating-point support is disabledSIMD support is not enabledreference types support is not enabledexpected a version header for a \00om\10\00 \00\00\00componentassertion failed: self.module.is_none()<l\10\00l\00\00\00\fc\01\00\00\15\00\00\00unknown component version: \00\d8m\10\00\1b\00\00\00unsupported component version: \00\fcm\10\00\1f\00\00\00, note: the WebAssembly component model feature is not enabled\00\00\b8\8f\10\00\18\00\00\00$n\10\00>\00\00\00wasm version header out of ordertypesimportfunctionfunctionstablesmemoriestagexceptions proposal not enabledtagsglobalglobalsexportexports\00\00<l\10\00l\00\00\00\ef\02\00\00*\00\00\00invalid start function typeelementelement segments\00\00<l\10\00l\00\00\00!\03\00\00*\00\00\00data count section specifies too many data segmentscode\00<l\10\00l\00\00\006\03\00\00*\00\00\00code section without function sectionfunction and code section have inconsistent lengths<l\10\00l\00\00\00f\03\00\00*\00\00\00datadata segments\00\00\00<l\10\00l\00\00\00\a0\03\00\005\00\00\00instances\00\00\00<l\10\00l\00\00\00\ae\03\00\00\16\00\00\00malformed section id: \00\00Dp\10\00\16\00\00\00cannot call `end` before a header has been parsed\00\00\00<l\10\00l\00\00\00\c1\04\00\004\00\00\00<l\10\00l\00\00\00\d1\04\00\00;\00\00\00value index  was not used as part of an instantiation, start function, or export\b8p\10\00\0c\00\00\00\c4p\10\00D\00\00\00cannot call `end` after parsing has completed\00\00\00<l\10\00l\00\00\00\01\05\00\00*\00\00\00component model feature is not enabledcalled `Result::unwrap()` on an `Err` value\00\00\00r\00\00\00\04\00\00\00\04\00\00\00s\00\00\00BrTablecountJ\00\00\00\04\00\00\00\04\00\00\00\ab\00\00\00defaulttargets\00\00\04\01\00\00\0c\00\00\00\04\00\00\00\05\01\00\00reader\00\00J\00\00\00\14\00\00\00\04\00\00\00\06\01\00\00malformed mutability\10r\10\00\14\00\00\00invalid memory limits flags\00,r\10\00\1b\00\00\00unexpected data at the end of operatorsinvalid table resizable limits flags\00wr\10\00$\00\00\00invalid tag attributes\00\00\a4r\10\00\16\00\00\00invalid value type\00\00\c4r\10\00\12\00\00\00/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wasmparser-nostd-0.100.1/src/readers/core/types.rsFuncTypeassertion failed: len_params <= params_results.len()\00\00\00\e0r\10\00u\00\00\00{\00\00\00\09\00\00\00\e0r\10\00u\00\00\00\85\00\00\00\0a\00\00\00\e0r\10\00u\00\00\00\8b\00\00\00\0a\00\00\00typefunction paramsfunction returns/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wasmparser-nostd-0.100.1/src/validator/func.rs\e7s\10\00q\00\00\00;\00\00\00Q\00\00\00EmptyType\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\db\00\00\00J\00\00\00\04\00\00\00\04\00\00\00F\00\00\00MemArgalign\00\a6\00\00\00\01\00\00\00\01\00\00\00\07\01\00\00max_alignoffset\00w\00\00\00\08\00\00\00\08\00\00\00\08\01\00\00memoryIeee32Ieee64\00\00J\00\00\00\04\00\00\00\04\00\00\00\ba\00\00\00V128J\00\00\00\04\00\00\00\04\00\00\00\09\01\00\00UnreachableNopBlockblockty\00\00J\00\00\00\04\00\00\00\04\00\00\00\da\00\00\00LoopIfElseTryCatchtag_indexThrowRethrowrelative_depthEndBrBrIf\00\00J\00\00\00\04\00\00\00\04\00\00\00\0a\01\00\00ReturnCallfunction_indexCallIndirecttype_indextable_indextable_byte\00J\00\00\00\04\00\00\00\04\00\00\00G\00\00\00ReturnCallReturnCallIndirectDelegateCatchAllDropSelectTypedSelecttyLocalGetlocal_indexLocalSetLocalTeeGlobalGetglobal_indexGlobalSetI32Loadmemarg\00\00\00J\00\00\00\04\00\00\00\04\00\00\00\0b\01\00\00I64LoadF32LoadF64LoadI32Load8SI32Load8UI32Load16SI32Load16UI64Load8SI64Load8UI64Load16SI64Load16UI64Load32SI64Load32UI32StoreI64StoreF32StoreF64StoreI32Store8I32Store16I64Store8I64Store16I64Store32MemorySizememmem_byteMemoryGrowI32Constvalue\00\00\00J\00\00\00\04\00\00\00\04\00\00\00o\00\00\00I64ConstJ\00\00\00\04\00\00\00\04\00\00\00\0c\01\00\00F32ConstJ\00\00\00\04\00\00\00\04\00\00\00\0d\01\00\00F64ConstJ\00\00\00\04\00\00\00\04\00\00\00\0e\01\00\00RefNullRefIsNullRefFuncI32EqzI32EqI32NeI32LtSI32LtUI32GtSI32GtUI32LeSI32LeUI32GeSI32GeUI64EqzI64EqI64NeI64LtSI64LtUI64GtSI64GtUI64LeSI64LeUI64GeSI64GeUF32EqF32NeF32LtF32GtF32LeF32GeF64EqF64NeF64LtF64GtF64LeF64GeI32ClzI32CtzI32PopcntI32AddI32SubI32MulI32DivSI32DivUI32RemSI32RemUI32AndI32OrI32XorI32ShlI32ShrSI32ShrUI32RotlI32RotrI64ClzI64CtzI64PopcntI64AddI64SubI64MulI64DivSI64DivUI64RemSI64RemUI64AndI64OrI64XorI64ShlI64ShrSI64ShrUI64RotlI64RotrF32AbsF32NegF32CeilF32FloorF32TruncF32NearestF32SqrtF32AddF32SubF32MulF32DivF32MinF32MaxF32CopysignF64AbsF64NegF64CeilF64FloorF64TruncF64NearestF64SqrtF64AddF64SubF64MulF64DivF64MinF64MaxF64CopysignI32WrapI64I32TruncF32SI32TruncF32UI32TruncF64SI32TruncF64UI64ExtendI32SI64ExtendI32UI64TruncF32SI64TruncF32UI64TruncF64SI64TruncF64UF32ConvertI32SF32ConvertI32UF32ConvertI64SF32ConvertI64UF32DemoteF64F64ConvertI32SF64ConvertI32UF64ConvertI64SF64ConvertI64UF64PromoteF32I32ReinterpretF32I64ReinterpretF64F32ReinterpretI32F64ReinterpretI64I32Extend8SI32Extend16SI64Extend8SI64Extend16SI64Extend32SI32TruncSatF32SI32TruncSatF32UI32TruncSatF64SI32TruncSatF64UI64TruncSatF32SI64TruncSatF32UI64TruncSatF64SI64TruncSatF64UMemoryInitdata_indexDataDropMemoryCopydst_memsrc_memMemoryFillTableInitelem_indextableElemDropTableCopydst_tablesrc_tableTableFillTableGetTableSetTableGrowTableSizeMemoryDiscardMemoryAtomicNotifyMemoryAtomicWait32MemoryAtomicWait64AtomicFenceI32AtomicLoadI64AtomicLoadI32AtomicLoad8UI32AtomicLoad16UI64AtomicLoad8UI64AtomicLoad16UI64AtomicLoad32UI32AtomicStoreI64AtomicStoreI32AtomicStore8I32AtomicStore16I64AtomicStore8I64AtomicStore16I64AtomicStore32I32AtomicRmwAddI64AtomicRmwAddI32AtomicRmw8AddUI32AtomicRmw16AddUI64AtomicRmw8AddUI64AtomicRmw16AddUI64AtomicRmw32AddUI32AtomicRmwSubI64AtomicRmwSubI32AtomicRmw8SubUI32AtomicRmw16SubUI64AtomicRmw8SubUI64AtomicRmw16SubUI64AtomicRmw32SubUI32AtomicRmwAndI64AtomicRmwAndI32AtomicRmw8AndUI32AtomicRmw16AndUI64AtomicRmw8AndUI64AtomicRmw16AndUI64AtomicRmw32AndUI32AtomicRmwOrI64AtomicRmwOrI32AtomicRmw8OrUI32AtomicRmw16OrUI64AtomicRmw8OrUI64AtomicRmw16OrUI64AtomicRmw32OrUI32AtomicRmwXorI64AtomicRmwXorI32AtomicRmw8XorUI32AtomicRmw16XorUI64AtomicRmw8XorUI64AtomicRmw16XorUI64AtomicRmw32XorUI32AtomicRmwXchgI64AtomicRmwXchgI32AtomicRmw8XchgUI32AtomicRmw16XchgUI64AtomicRmw8XchgUI64AtomicRmw16XchgUI64AtomicRmw32XchgUI32AtomicRmwCmpxchgI64AtomicRmwCmpxchgI32AtomicRmw8CmpxchgUI32AtomicRmw16CmpxchgUI64AtomicRmw8CmpxchgUI64AtomicRmw16CmpxchgUI64AtomicRmw32CmpxchgUV128LoadV128Load8x8SV128Load8x8UV128Load16x4SV128Load16x4UV128Load32x2SV128Load32x2UV128Load8SplatV128Load16SplatV128Load32SplatV128Load64SplatV128Load32ZeroV128Load64ZeroV128StoreV128Load8Lane\00w\00\00\00\10\00\00\00\08\00\00\00\0f\01\00\00laneV128Load16LaneV128Load32LaneV128Load64LaneV128Store8LaneV128Store16LaneV128Store32LaneV128Store64LaneV128Const\00\00J\00\00\00\04\00\00\00\04\00\00\00\10\01\00\00I8x16ShufflelanesI8x16ExtractLaneSI8x16ExtractLaneUI8x16ReplaceLaneI16x8ExtractLaneSI16x8ExtractLaneUI16x8ReplaceLaneI32x4ExtractLaneI32x4ReplaceLaneI64x2ExtractLaneI64x2ReplaceLaneF32x4ExtractLaneF32x4ReplaceLaneF64x2ExtractLaneF64x2ReplaceLaneI8x16SwizzleI8x16SplatI16x8SplatI32x4SplatI64x2SplatF32x4SplatF64x2SplatI8x16EqI8x16NeI8x16LtSI8x16LtUI8x16GtSI8x16GtUI8x16LeSI8x16LeUI8x16GeSI8x16GeUI16x8EqI16x8NeI16x8LtSI16x8LtUI16x8GtSI16x8GtUI16x8LeSI16x8LeUI16x8GeSI16x8GeUI32x4EqI32x4NeI32x4LtSI32x4LtUI32x4GtSI32x4GtUI32x4LeSI32x4LeUI32x4GeSI32x4GeUI64x2EqI64x2NeI64x2LtSI64x2GtSI64x2LeSI64x2GeSF32x4EqF32x4NeF32x4LtF32x4GtF32x4LeF32x4GeF64x2EqF64x2NeF64x2LtF64x2GtF64x2LeF64x2GeV128NotV128AndV128AndNotV128OrV128XorV128BitselectV128AnyTrueI8x16AbsI8x16NegI8x16PopcntI8x16AllTrueI8x16BitmaskI8x16NarrowI16x8SI8x16NarrowI16x8UI8x16ShlI8x16ShrSI8x16ShrUI8x16AddI8x16AddSatSI8x16AddSatUI8x16SubI8x16SubSatSI8x16SubSatUI8x16MinSI8x16MinUI8x16MaxSI8x16MaxUI8x16AvgrUI16x8ExtAddPairwiseI8x16SI16x8ExtAddPairwiseI8x16UI16x8AbsI16x8NegI16x8Q15MulrSatSI16x8AllTrueI16x8BitmaskI16x8NarrowI32x4SI16x8NarrowI32x4UI16x8ExtendLowI8x16SI16x8ExtendHighI8x16SI16x8ExtendLowI8x16UI16x8ExtendHighI8x16UI16x8ShlI16x8ShrSI16x8ShrUI16x8AddI16x8AddSatSI16x8AddSatUI16x8SubI16x8SubSatSI16x8SubSatUI16x8MulI16x8MinSI16x8MinUI16x8MaxSI16x8MaxUI16x8AvgrUI16x8ExtMulLowI8x16SI16x8ExtMulHighI8x16SI16x8ExtMulLowI8x16UI16x8ExtMulHighI8x16UI32x4ExtAddPairwiseI16x8SI32x4ExtAddPairwiseI16x8UI32x4AbsI32x4NegI32x4AllTrueI32x4BitmaskI32x4ExtendLowI16x8SI32x4ExtendHighI16x8SI32x4ExtendLowI16x8UI32x4ExtendHighI16x8UI32x4ShlI32x4ShrSI32x4ShrUI32x4AddI32x4SubI32x4MulI32x4MinSI32x4MinUI32x4MaxSI32x4MaxUI32x4DotI16x8SI32x4ExtMulLowI16x8SI32x4ExtMulHighI16x8SI32x4ExtMulLowI16x8UI32x4ExtMulHighI16x8UI64x2AbsI64x2NegI64x2AllTrueI64x2BitmaskI64x2ExtendLowI32x4SI64x2ExtendHighI32x4SI64x2ExtendLowI32x4UI64x2ExtendHighI32x4UI64x2ShlI64x2ShrSI64x2ShrUI64x2AddI64x2SubI64x2MulI64x2ExtMulLowI32x4SI64x2ExtMulHighI32x4SI64x2ExtMulLowI32x4UI64x2ExtMulHighI32x4UF32x4CeilF32x4FloorF32x4TruncF32x4NearestF32x4AbsF32x4NegF32x4SqrtF32x4AddF32x4SubF32x4MulF32x4DivF32x4MinF32x4MaxF32x4PMinF32x4PMaxF64x2CeilF64x2FloorF64x2TruncF64x2NearestF64x2AbsF64x2NegF64x2SqrtF64x2AddF64x2SubF64x2MulF64x2DivF64x2MinF64x2MaxF64x2PMinF64x2PMaxI32x4TruncSatF32x4SI32x4TruncSatF32x4UF32x4ConvertI32x4SF32x4ConvertI32x4UI32x4TruncSatF64x2SZeroI32x4TruncSatF64x2UZeroF64x2ConvertLowI32x4SF64x2ConvertLowI32x4UF32x4DemoteF64x2ZeroF64x2PromoteLowF32x4I8x16RelaxedSwizzleI32x4RelaxedTruncSatF32x4SI32x4RelaxedTruncSatF32x4UI32x4RelaxedTruncSatF64x2SZeroI32x4RelaxedTruncSatF64x2UZeroF32x4RelaxedFmaF32x4RelaxedFnmaF64x2RelaxedFmaF64x2RelaxedFnmaI8x16RelaxedLaneselectI16x8RelaxedLaneselectI32x4RelaxedLaneselectI64x2RelaxedLaneselectF32x4RelaxedMinF32x4RelaxedMaxF64x2RelaxedMinF64x2RelaxedMaxI16x8RelaxedQ15mulrSI16x8DotI8x16I7x16SI32x4DotI8x16I7x16AddSF32x4RelaxedDotBf16x8AddF32x4I32I64F32F64FuncRefExternRefExceptionTagTypekind\9b\00\00\00\00\00\00\00\01\00\00\00\11\01\00\00func_type_idx/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/indexmap-nostd-0.4.0/src/map.rs\00q\8e\10\00b\00\00\00\b1\00\00\00-\00\00\00q\8e\10\00b\00\00\00\d3\00\00\00\1a\00\00\00q\8e\10\00b\00\00\00\ff\02\00\00\0e\00\00\00q\8e\10\00b\00\00\007\03\00\00\0e\00\00\00J\00\00\00\04\00\00\00\04\00\00\00j\00\00\00NoneSomeJ\00\00\00\04\00\00\00\04\00\00\00F\00\00\00/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wasmparser-nostd-0.100.1/src/parser.rs\00\00\00<\8f\10\00i\00\00\00\df\01\00\00\0f\00\00\00unknown binary version: \b8\8f\10\00\18\00\00\00 section is too large\00\00\00 \91\10\00\00\00\00\00\d8\8f\10\00\15\00\00\00modulecomponent startcomponent startdata countsection too largemalformed section idtrailing bytes at end of sectionunexpected content in the  section\00\00\00s\90\10\00\1a\00\00\00\8d\90\10\00\08\00\00\00unexpected end-of-fileonly the function external type is supported in elem segmentinvalid flags byte in element segment\00/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wasmparser-nostd-0.100.1/src/validator/core.rs\00\00\00 \91\10\00q\00\00\00c\04\00\00\0d\00\00\00called `Option::unwrap()` on a `None` value/rustc/8771282d4e7a5c4569e49d1f878fb3ba90a974d0/library/alloc/src/collections/btree/navigate.rs\00\00\cf\91\10\00_\00\00\00Y\02\00\000\00\00\00\cf\91\10\00_\00\00\00\c7\00\00\00'\00\00\00/rustc/8771282d4e7a5c4569e49d1f878fb3ba90a974d0/library/alloc/src/collections/btree/map.rsinternal error: entered unreachable code\00\00P\92\10\00Z\00\00\00\f9\00\00\00?\00\00\00P\92\10\00Z\00\00\00\1e\01\00\00.\00\00\00module has a duplicate import name `:` that is not allowed in components\f4\92\10\00$\00\00\00\18\93\10\00\01\00\00\00\19\93\10\00#\00\00\00core instantiation argumentscore instanceinstantiation arg kindstart function argumentsstart function results\00\00\00\16\00\00\00\11\00\00\00\10\00\00\00\12\00\00\00\15\00\00\00\0f\00\00\00\16\00\00\00\0d\00\00\00\0c\00\00\00\09\00\00\00\16\00\00\00\f8\19\10\00\0e\1a\10\00\1f\1a\10\00/\1a\10\00A\1a\10\00V\1a\10\00e\1a\10\00{\1a\10\00\88\1a\10\00\c2F\10\00\94\1a\10\00\05\00\00\00\04\00\00\00\02\00\00\00\16u\10\004u\10\008u\10\00\03\00\00\00\03\00\00\00\03\00\00\00\03\00\00\00\07\00\00\00\09\00\00\00$\8e\10\00'\8e\10\00*\8e\10\00-\8e\10\000\8e\10\007\8e\10\00\14\00\00\00\18\00\00\00\17\00\00\00\15\00\00\00\14\00\00\00\b4?\10\00\c8?\10\00\e0?\10\00\f7?\10\00\0c@\10\00\fcR\10\00\ffR\10\00\02S\10\00\05S\10\00\08S\10\00\0cS\10\00\13S\10\00\03\00\00\00\03\00\00\00\03\00\00\00\03\00\00\00\04\00\00\00\07\00\00\00\09\00\00\00\08\00\00\00\05\00\00\00\06\00\00\00\06\00\00\00\03\00\00\00\9fn\10\00\a1|\10\00\d0t\10\00\e4n\10\00\ben\10\00\03\00\00\00\03\00\00\00\03\00\00\00\03\00\00\00\04\00\00\00\07\00\00\00\09\00\00\00$\8e\10\00'\8e\10\00*\8e\10\00-\8e\10\00\f4t\10\000\8e\10\007\8e\10\00/\00\06\05\07\07\07\07\07\07\07\07\07\07\04\03\02\01\00")
   (data $.data (i32.const 1086776) "\01\00\00\00$\95\10\00\ff\ff\ff\ff"))

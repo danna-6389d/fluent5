@@ -3036,7 +3036,7 @@
                                                                                                     local.get 3
                                                                                                     i32.const 248
                                                                                                     i32.add
-                                                                                                    call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5683
+                                                                                                    call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5687
                                                                                                     local.get 3
                                                                                                     i32.load offset=180
                                                                                                     br_if 28 (;@20;)
@@ -3146,7 +3146,7 @@
                                                                                                   local.get 3
                                                                                                   i32.const 248
                                                                                                   i32.add
-                                                                                                  call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5683
+                                                                                                  call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5687
                                                                                                   local.get 3
                                                                                                   i32.load offset=180
                                                                                                   br_if 27 (;@20;)
@@ -3251,7 +3251,7 @@
                                                                                                 local.get 3
                                                                                                 i32.const 248
                                                                                                 i32.add
-                                                                                                call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5683
+                                                                                                call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5687
                                                                                                 local.get 3
                                                                                                 i32.load offset=180
                                                                                                 br_if 26 (;@20;)
@@ -3408,7 +3408,7 @@
                                                                                         local.get 3
                                                                                         i32.const 248
                                                                                         i32.add
-                                                                                        call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5683
+                                                                                        call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5687
                                                                                         local.get 3
                                                                                         i32.load offset=180
                                                                                         br_if 22 (;@20;)
@@ -3518,7 +3518,7 @@
                                                                                       local.get 3
                                                                                       i32.const 248
                                                                                       i32.add
-                                                                                      call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5683
+                                                                                      call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5687
                                                                                       local.get 3
                                                                                       i32.load offset=180
                                                                                       br_if 21 (;@20;)
@@ -3628,7 +3628,7 @@
                                                                                     local.get 3
                                                                                     i32.const 248
                                                                                     i32.add
-                                                                                    call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5683
+                                                                                    call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5687
                                                                                     local.get 3
                                                                                     i32.load offset=180
                                                                                     br_if 20 (;@20;)
@@ -3739,7 +3739,7 @@
                                                                                     local.get 3
                                                                                     i32.const 248
                                                                                     i32.add
-                                                                                    call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5683
+                                                                                    call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5687
                                                                                     local.get 3
                                                                                     i32.load offset=180
                                                                                     br_if 20 (;@20;)
@@ -4333,7 +4333,7 @@
                                                                     local.get 3
                                                                     i32.const 248
                                                                     i32.add
-                                                                    call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5683
+                                                                    call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5687
                                                                     local.get 3
                                                                     i32.load offset=180
                                                                     br_if 12 (;@20;)
@@ -4474,7 +4474,7 @@
                                                                   local.get 3
                                                                   i32.const 248
                                                                   i32.add
-                                                                  call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5683
+                                                                  call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5687
                                                                   local.get 3
                                                                   i32.load offset=180
                                                                   br_if 11 (;@20;)
@@ -4579,7 +4579,7 @@
                                                                 local.get 3
                                                                 i32.const 248
                                                                 i32.add
-                                                                call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5683
+                                                                call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5687
                                                                 local.get 3
                                                                 i32.load offset=180
                                                                 br_if 10 (;@20;)
@@ -4690,7 +4690,7 @@
                                                                 local.get 3
                                                                 i32.const 248
                                                                 i32.add
-                                                                call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5683
+                                                                call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5687
                                                                 local.get 3
                                                                 i32.load offset=180
                                                                 br_if 10 (;@20;)
@@ -4851,7 +4851,7 @@
                                                             local.set 16
                                                             local.get 14
                                                             local.get 11
-                                                            call $_ZN4core3ptr108drop_in_place$LT$alloc..boxed..Box$LT$$u5b$wasmparser_nostd..validator..types..ComponentValType$u5d$$GT$$GT$17h9b46c7fc9900e1c5E.4653
+                                                            call $_ZN4core3ptr108drop_in_place$LT$alloc..boxed..Box$LT$$u5b$wasmparser_nostd..validator..types..ComponentValType$u5d$$GT$$GT$17h9b46c7fc9900e1c5E.4657
                                                             br 9 (;@19;)
                                                           end
                                                           local.get 3
@@ -4920,7 +4920,7 @@
                                                           local.set 16
                                                           local.get 14
                                                           local.get 11
-                                                          call $_ZN4core3ptr108drop_in_place$LT$alloc..boxed..Box$LT$$u5b$wasmparser_nostd..validator..types..ComponentValType$u5d$$GT$$GT$17h9b46c7fc9900e1c5E.4653
+                                                          call $_ZN4core3ptr108drop_in_place$LT$alloc..boxed..Box$LT$$u5b$wasmparser_nostd..validator..types..ComponentValType$u5d$$GT$$GT$17h9b46c7fc9900e1c5E.4657
                                                           br 13 (;@14;)
                                                         end
                                                         local.get 3
@@ -4965,7 +4965,7 @@
                                                         local.get 3
                                                         i32.const 248
                                                         i32.add
-                                                        call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5683
+                                                        call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5687
                                                         local.get 3
                                                         i32.load offset=180
                                                         br_if 6 (;@20;)
@@ -5070,7 +5070,7 @@
                                                       local.get 3
                                                       i32.const 248
                                                       i32.add
-                                                      call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5683
+                                                      call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5687
                                                       local.get 3
                                                       i32.load offset=180
                                                       br_if 5 (;@20;)
@@ -5175,7 +5175,7 @@
                                                     local.get 3
                                                     i32.const 248
                                                     i32.add
-                                                    call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5683
+                                                    call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5687
                                                     local.get 3
                                                     i32.load offset=180
                                                     br_if 4 (;@20;)
@@ -5280,7 +5280,7 @@
                                                   local.get 3
                                                   i32.const 248
                                                   i32.add
-                                                  call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5683
+                                                  call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5687
                                                   local.get 3
                                                   i32.load offset=180
                                                   br_if 3 (;@20;)
@@ -5449,7 +5449,7 @@
                                               local.get 3
                                               i32.const 248
                                               i32.add
-                                              call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5683
+                                              call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5687
                                               local.get 3
                                               i32.load offset=180
                                               br_if 1 (;@20;)
@@ -5554,7 +5554,7 @@
                                             local.get 3
                                             i32.const 248
                                             i32.add
-                                            call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5683
+                                            call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5687
                                             local.get 3
                                             i32.load offset=180
                                             br_if 0 (;@20;)
@@ -8183,11 +8183,11 @@
                   local.get 11
                   i32.const -60
                   i32.add
-                  call $_ZN4core3ptr223drop_in_place$LT$indexmap_nostd..map..IndexMap$LT$wasmparser_nostd..validator..types..KebabString$C$$LP$core..option..Option$LT$alloc..string..String$GT$$C$wasmparser_nostd..validator..types..ComponentEntityType$RP$$GT$$GT$17h3cdc64d9ff82617aE.4657
+                  call $_ZN4core3ptr223drop_in_place$LT$indexmap_nostd..map..IndexMap$LT$wasmparser_nostd..validator..types..KebabString$C$$LP$core..option..Option$LT$alloc..string..String$GT$$C$wasmparser_nostd..validator..types..ComponentEntityType$RP$$GT$$GT$17h3cdc64d9ff82617aE.4661
                   local.get 11
                   i32.const -36
                   i32.add
-                  call $_ZN4core3ptr223drop_in_place$LT$indexmap_nostd..map..IndexMap$LT$wasmparser_nostd..validator..types..KebabString$C$$LP$core..option..Option$LT$alloc..string..String$GT$$C$wasmparser_nostd..validator..types..ComponentEntityType$RP$$GT$$GT$17h3cdc64d9ff82617aE.4657
+                  call $_ZN4core3ptr223drop_in_place$LT$indexmap_nostd..map..IndexMap$LT$wasmparser_nostd..validator..types..KebabString$C$$LP$core..option..Option$LT$alloc..string..String$GT$$C$wasmparser_nostd..validator..types..ComponentEntityType$RP$$GT$$GT$17h3cdc64d9ff82617aE.4661
                   local.get 11
                   i32.const -12
                   i32.add
@@ -24851,7 +24851,7 @@
       local.get 1
       i32.const 8
       i32.add
-      call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5683
+      call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5687
       local.get 1
       local.get 2
       i32.load offset=8
@@ -39031,7 +39031,7 @@
                                                       i32.const 48
                                                       i32.add
                                                       local.get 5
-                                                      call $_ZN16wasmparser_nostd7readers4core5types8FuncType6params17hf892277c6f828f51E.5461
+                                                      call $_ZN16wasmparser_nostd7readers4core5types8FuncType6params17hf892277c6f828f51E.5465
                                                       local.get 3
                                                       i32.const 624
                                                       i32.add
@@ -39060,7 +39060,7 @@
                                                           i32.const 40
                                                           i32.add
                                                           local.get 5
-                                                          call $_ZN16wasmparser_nostd7readers4core5types8FuncType7results17h05d6092a364bfc12E.3457
+                                                          call $_ZN16wasmparser_nostd7readers4core5types8FuncType7results17h05d6092a364bfc12E.3461
                                                           block  ;; label = @28
                                                             local.get 3
                                                             i32.load offset=44
@@ -39209,7 +39209,7 @@
                                                       i32.const 24
                                                       i32.add
                                                       local.get 1
-                                                      call $_ZN16wasmparser_nostd7readers4core5types8FuncType6params17hf892277c6f828f51E.5461
+                                                      call $_ZN16wasmparser_nostd7readers4core5types8FuncType6params17hf892277c6f828f51E.5465
                                                       local.get 3
                                                       i32.const 624
                                                       i32.add
@@ -57175,7 +57175,7 @@
         end
         local.get 5
         local.get 3
-        call $_ZN16wasmparser_nostd7readers4core5types8FuncType6params17hf892277c6f828f51E.5461
+        call $_ZN16wasmparser_nostd7readers4core5types8FuncType6params17hf892277c6f828f51E.5465
         i32.const 0
         local.set 4
         local.get 5
@@ -60606,7 +60606,7 @@
         end
         local.get 4
         local.get 7
-        call $_ZN16wasmparser_nostd7readers4core5types8FuncType7results17h05d6092a364bfc12E.3457
+        call $_ZN16wasmparser_nostd7readers4core5types8FuncType7results17h05d6092a364bfc12E.3461
         i32.const 0
         local.set 6
         local.get 4
@@ -60754,7 +60754,7 @@
           i32.const 16
           i32.add
           local.get 1
-          call $_ZN16wasmparser_nostd7readers4core5types8FuncType6params17hf892277c6f828f51E.5461
+          call $_ZN16wasmparser_nostd7readers4core5types8FuncType6params17hf892277c6f828f51E.5465
           local.get 3
           i32.const 40
           i32.add
@@ -60783,7 +60783,7 @@
               i32.const 8
               i32.add
               local.get 1
-              call $_ZN16wasmparser_nostd7readers4core5types8FuncType7results17h05d6092a364bfc12E.3457
+              call $_ZN16wasmparser_nostd7readers4core5types8FuncType7results17h05d6092a364bfc12E.3461
               local.get 3
               i32.const 40
               i32.add
@@ -61056,7 +61056,7 @@
       i32.const 16
       i32.add
       local.get 3
-      call $_ZN16wasmparser_nostd7readers4core5types8FuncType6params17hf892277c6f828f51E.5461
+      call $_ZN16wasmparser_nostd7readers4core5types8FuncType6params17hf892277c6f828f51E.5465
       local.get 2
       i32.const 40
       i32.add
@@ -61091,7 +61091,7 @@
           i32.const 8
           i32.add
           local.get 3
-          call $_ZN16wasmparser_nostd7readers4core5types8FuncType7results17h05d6092a364bfc12E.3457
+          call $_ZN16wasmparser_nostd7readers4core5types8FuncType7results17h05d6092a364bfc12E.3461
           local.get 2
           i32.const 40
           i32.add
@@ -61784,7 +61784,7 @@
         local.tee 1
         select
         i32.const 1075956
-        call $_ZN4core6option15Option$LT$T$GT$6unwrap17h2d43ba497ef5962dE.3420
+        call $_ZN4core6option15Option$LT$T$GT$6unwrap17h2d43ba497ef5962dE.3424
         local.set 3
         local.get 1
         i32.eqz
@@ -61833,7 +61833,7 @@
     i32.const 48
     i32.add
     global.set $__stack_pointer)
-  (func $_ZN16wasmparser_nostd7readers4core5types8FuncType6params17hf892277c6f828f51E.5461 (type 3) (param i32 i32)
+  (func $_ZN16wasmparser_nostd7readers4core5types8FuncType6params17hf892277c6f828f51E.5465 (type 3) (param i32 i32)
     (local i32 i32)
     block  ;; label = @1
       local.get 1
@@ -61894,7 +61894,7 @@
     i32.add
     global.set $__stack_pointer
     local.get 0)
-  (func $_ZN16wasmparser_nostd7readers4core5types8FuncType7results17h05d6092a364bfc12E.3457 (type 3) (param i32 i32)
+  (func $_ZN16wasmparser_nostd7readers4core5types8FuncType7results17h05d6092a364bfc12E.3461 (type 3) (param i32 i32)
     (local i32 i32)
     block  ;; label = @1
       local.get 1
@@ -63407,7 +63407,7 @@
         i32.const 4
         i32.add
         i32.load
-        call $_ZN4core3ptr108drop_in_place$LT$alloc..boxed..Box$LT$$u5b$wasmparser_nostd..validator..types..ComponentValType$u5d$$GT$$GT$17h9b46c7fc9900e1c5E.4653
+        call $_ZN4core3ptr108drop_in_place$LT$alloc..boxed..Box$LT$$u5b$wasmparser_nostd..validator..types..ComponentValType$u5d$$GT$$GT$17h9b46c7fc9900e1c5E.4657
         local.get 3
         i32.const 8
         i32.add
@@ -63416,7 +63416,7 @@
         i32.const 12
         i32.add
         i32.load
-        call $_ZN4core3ptr108drop_in_place$LT$alloc..boxed..Box$LT$$u5b$wasmparser_nostd..validator..types..ComponentValType$u5d$$GT$$GT$17h9b46c7fc9900e1c5E.4653
+        call $_ZN4core3ptr108drop_in_place$LT$alloc..boxed..Box$LT$$u5b$wasmparser_nostd..validator..types..ComponentValType$u5d$$GT$$GT$17h9b46c7fc9900e1c5E.4657
         local.get 1
         i32.const -1
         i32.add
@@ -63432,7 +63432,7 @@
     local.get 0
     i32.load offset=4
     call $_ZN77_$LT$alloc..raw_vec..RawVec$LT$T$C$A$GT$$u20$as$u20$core..ops..drop..Drop$GT$4drop17h55616ce8fe95f000E)
-  (func $_ZN4core3ptr108drop_in_place$LT$alloc..boxed..Box$LT$$u5b$wasmparser_nostd..validator..types..ComponentValType$u5d$$GT$$GT$17h9b46c7fc9900e1c5E.4653 (type 3) (param i32 i32)
+  (func $_ZN4core3ptr108drop_in_place$LT$alloc..boxed..Box$LT$$u5b$wasmparser_nostd..validator..types..ComponentValType$u5d$$GT$$GT$17h9b46c7fc9900e1c5E.4657 (type 3) (param i32 i32)
     block  ;; label = @1
       local.get 1
       i32.eqz
@@ -64668,7 +64668,7 @@
     local.get 3
     i32.add
     i32.store)
-  (func $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5683 (type 3) (param i32 i32)
+  (func $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5687 (type 3) (param i32 i32)
     (local i32 i32)
     block  ;; label = @1
       local.get 1
@@ -64785,7 +64785,7 @@
           local.get 5
           i32.const 12
           i32.add
-          call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5683
+          call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5687
           local.get 5
           i32.load offset=32
           br_if 1 (;@2;)
@@ -65198,7 +65198,7 @@
     local.get 4
     i32.const 4
     i32.add
-    call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5683
+    call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5687
     block  ;; label = @1
       block  ;; label = @2
         local.get 4
@@ -66157,7 +66157,7 @@
                                                                                                               i32.const 96
                                                                                                               i32.add
                                                                                                               local.get 22
-                                                                                                              call $_ZN16wasmparser_nostd7readers4core5types8FuncType7results17h05d6092a364bfc12E.3457
+                                                                                                              call $_ZN16wasmparser_nostd7readers4core5types8FuncType7results17h05d6092a364bfc12E.3461
                                                                                                               local.get 25
                                                                                                               local.get 8
                                                                                                               i32.add
@@ -66225,7 +66225,7 @@
                                                                                                                   i32.const 88
                                                                                                                   i32.add
                                                                                                                   local.get 22
-                                                                                                                  call $_ZN16wasmparser_nostd7readers4core5types8FuncType7results17h05d6092a364bfc12E.3457
+                                                                                                                  call $_ZN16wasmparser_nostd7readers4core5types8FuncType7results17h05d6092a364bfc12E.3461
                                                                                                                   local.get 3
                                                                                                                   i32.load offset=92
                                                                                                                   i32.const 2
@@ -68605,11 +68605,11 @@
                                                                                                                       local.get 3
                                                                                                                       i32.const 1804
                                                                                                                       i32.add
-                                                                                                                      call $_ZN4core3ptr223drop_in_place$LT$indexmap_nostd..map..IndexMap$LT$wasmparser_nostd..validator..types..KebabString$C$$LP$core..option..Option$LT$alloc..string..String$GT$$C$wasmparser_nostd..validator..types..ComponentEntityType$RP$$GT$$GT$17h3cdc64d9ff82617aE.4657
+                                                                                                                      call $_ZN4core3ptr223drop_in_place$LT$indexmap_nostd..map..IndexMap$LT$wasmparser_nostd..validator..types..KebabString$C$$LP$core..option..Option$LT$alloc..string..String$GT$$C$wasmparser_nostd..validator..types..ComponentEntityType$RP$$GT$$GT$17h3cdc64d9ff82617aE.4661
                                                                                                                       local.get 3
                                                                                                                       i32.const 1828
                                                                                                                       i32.add
-                                                                                                                      call $_ZN4core3ptr223drop_in_place$LT$indexmap_nostd..map..IndexMap$LT$wasmparser_nostd..validator..types..KebabString$C$$LP$core..option..Option$LT$alloc..string..String$GT$$C$wasmparser_nostd..validator..types..ComponentEntityType$RP$$GT$$GT$17h3cdc64d9ff82617aE.4657
+                                                                                                                      call $_ZN4core3ptr223drop_in_place$LT$indexmap_nostd..map..IndexMap$LT$wasmparser_nostd..validator..types..KebabString$C$$LP$core..option..Option$LT$alloc..string..String$GT$$C$wasmparser_nostd..validator..types..ComponentEntityType$RP$$GT$$GT$17h3cdc64d9ff82617aE.4661
                                                                                                                       local.get 3
                                                                                                                       i32.const 1852
                                                                                                                       i32.add
@@ -69352,11 +69352,11 @@
                                                                                                       local.get 3
                                                                                                       i32.const 1080
                                                                                                       i32.add
-                                                                                                      call $_ZN4core3ptr223drop_in_place$LT$indexmap_nostd..map..IndexMap$LT$wasmparser_nostd..validator..types..KebabString$C$$LP$core..option..Option$LT$alloc..string..String$GT$$C$wasmparser_nostd..validator..types..ComponentEntityType$RP$$GT$$GT$17h3cdc64d9ff82617aE.4657
+                                                                                                      call $_ZN4core3ptr223drop_in_place$LT$indexmap_nostd..map..IndexMap$LT$wasmparser_nostd..validator..types..KebabString$C$$LP$core..option..Option$LT$alloc..string..String$GT$$C$wasmparser_nostd..validator..types..ComponentEntityType$RP$$GT$$GT$17h3cdc64d9ff82617aE.4661
                                                                                                       local.get 3
                                                                                                       i32.const 1104
                                                                                                       i32.add
-                                                                                                      call $_ZN4core3ptr223drop_in_place$LT$indexmap_nostd..map..IndexMap$LT$wasmparser_nostd..validator..types..KebabString$C$$LP$core..option..Option$LT$alloc..string..String$GT$$C$wasmparser_nostd..validator..types..ComponentEntityType$RP$$GT$$GT$17h3cdc64d9ff82617aE.4657
+                                                                                                      call $_ZN4core3ptr223drop_in_place$LT$indexmap_nostd..map..IndexMap$LT$wasmparser_nostd..validator..types..KebabString$C$$LP$core..option..Option$LT$alloc..string..String$GT$$C$wasmparser_nostd..validator..types..ComponentEntityType$RP$$GT$$GT$17h3cdc64d9ff82617aE.4661
                                                                                                       local.get 3
                                                                                                       i32.const 1128
                                                                                                       i32.add
@@ -69682,7 +69682,7 @@
                                                                         local.get 8
                                                                         select
                                                                         i32.const 1077392
-                                                                        call $_ZN4core6option15Option$LT$T$GT$6unwrap17h990db106c4629cbeE.4726
+                                                                        call $_ZN4core6option15Option$LT$T$GT$6unwrap17h990db106c4629cbeE.4730
                                                                         local.tee 13
                                                                         i32.const 140
                                                                         i32.add
@@ -70591,7 +70591,7 @@
                                                                           local.get 5
                                                                           select
                                                                           i32.const 1077420
-                                                                          call $_ZN4core6option15Option$LT$T$GT$6unwrap17h990db106c4629cbeE.4726
+                                                                          call $_ZN4core6option15Option$LT$T$GT$6unwrap17h990db106c4629cbeE.4730
                                                                           local.set 9
                                                                           block  ;; label = @36
                                                                             block  ;; label = @37
@@ -71019,7 +71019,7 @@
                                                                                                                         i32.load
                                                                                                                         select
                                                                                                                         i32.const 1074036
-                                                                                                                        call $_ZN4core6option15Option$LT$T$GT$6unwrap17h2d43ba497ef5962dE.3420
+                                                                                                                        call $_ZN4core6option15Option$LT$T$GT$6unwrap17h2d43ba497ef5962dE.3424
                                                                                                                         i32.const 0
                                                                                                                         local.get 25
                                                                                                                         local.get 27
@@ -71033,7 +71033,7 @@
                                                                                                                         i32.load
                                                                                                                         select
                                                                                                                         i32.const 1074068
-                                                                                                                        call $_ZN4core6option15Option$LT$T$GT$6unwrap17h2d43ba497ef5962dE.3420
+                                                                                                                        call $_ZN4core6option15Option$LT$T$GT$6unwrap17h2d43ba497ef5962dE.3424
                                                                                                                         call $_ZN4core3cmp5impls69_$LT$impl$u20$core..cmp..PartialEq$LT$$RF$B$GT$$u20$for$u20$$RF$A$GT$2eq17h47cc8b7a92dbfa3bE
                                                                                                                         br_if 14 (;@44;)
                                                                                                                         br 4 (;@54;)
@@ -71247,7 +71247,7 @@
                                                                                                                 i32.load
                                                                                                                 select
                                                                                                                 i32.const 1074100
-                                                                                                                call $_ZN4core6option15Option$LT$T$GT$6unwrap17h2d43ba497ef5962dE.3420
+                                                                                                                call $_ZN4core6option15Option$LT$T$GT$6unwrap17h2d43ba497ef5962dE.3424
                                                                                                                 i32.const 0
                                                                                                                 local.get 25
                                                                                                                 local.get 27
@@ -71261,7 +71261,7 @@
                                                                                                                 i32.load
                                                                                                                 select
                                                                                                                 i32.const 1074132
-                                                                                                                call $_ZN4core6option15Option$LT$T$GT$6unwrap17h2d43ba497ef5962dE.3420
+                                                                                                                call $_ZN4core6option15Option$LT$T$GT$6unwrap17h2d43ba497ef5962dE.3424
                                                                                                                 call $_ZN4core3cmp5impls69_$LT$impl$u20$core..cmp..PartialEq$LT$$RF$B$GT$$u20$for$u20$$RF$A$GT$2eq17h47cc8b7a92dbfa3bE
                                                                                                                 br_if 10 (;@44;)
                                                                                                               end
@@ -73311,7 +73311,7 @@
                                                                         i32.const 360
                                                                         i32.add
                                                                         local.get 5
-                                                                        call $_ZN16wasmparser_nostd7readers4core5types8FuncType6params17hf892277c6f828f51E.5461
+                                                                        call $_ZN16wasmparser_nostd7readers4core5types8FuncType6params17hf892277c6f828f51E.5465
                                                                         local.get 3
                                                                         i32.const 1656
                                                                         i32.add
@@ -73633,7 +73633,7 @@
                                                                         local.get 3
                                                                         i32.const 1168
                                                                         i32.add
-                                                                        call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5683
+                                                                        call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5687
                                                                         local.get 3
                                                                         i32.load offset=1536
                                                                         br_if 6 (;@28;)
@@ -73781,7 +73781,7 @@
                                                                                 local.get 3
                                                                                 i32.const 1648
                                                                                 i32.add
-                                                                                call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5683
+                                                                                call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5687
                                                                                 local.get 3
                                                                                 i32.load offset=1536
                                                                                 br_if 10 (;@28;)
@@ -73802,7 +73802,7 @@
                                                                                   local.get 3
                                                                                   i32.const 1648
                                                                                   i32.add
-                                                                                  call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5683
+                                                                                  call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5687
                                                                                   local.get 3
                                                                                   i32.load offset=1536
                                                                                   br_if 11 (;@28;)
@@ -73812,7 +73812,7 @@
                                                                                   local.get 3
                                                                                   i32.const 1648
                                                                                   i32.add
-                                                                                  call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5683
+                                                                                  call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5687
                                                                                   local.get 3
                                                                                   i32.load offset=1536
                                                                                   br_if 11 (;@28;)
@@ -73833,7 +73833,7 @@
                                                                               i32.const 1168
                                                                               i32.add
                                                                               local.get 7
-                                                                              call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5683
+                                                                              call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5687
                                                                               block  ;; label = @38
                                                                                 block  ;; label = @39
                                                                                   local.get 3
@@ -75060,7 +75060,7 @@
                                                     i32.const 156
                                                     i32.add
                                                     local.tee 6
-                                                    call $_ZN4core3ptr169drop_in_place$LT$core..option..Option$LT$alloc..sync..Arc$LT$wasmparser_nostd..validator..types..SnapshotList$LT$wasmparser_nostd..validator..types..Type$GT$$GT$$GT$$GT$17hb17a6d332864dc78E.4680
+                                                    call $_ZN4core3ptr169drop_in_place$LT$core..option..Option$LT$alloc..sync..Arc$LT$wasmparser_nostd..validator..types..SnapshotList$LT$wasmparser_nostd..validator..types..Type$GT$$GT$$GT$$GT$17hb17a6d332864dc78E.4684
                                                     local.get 6
                                                     local.get 8
                                                     i32.store
@@ -77238,7 +77238,7 @@
                                                                     local.get 8
                                                                     i32.load
                                                                     i32.const 1075500
-                                                                    call $_ZN81_$LT$alloc..vec..Vec$LT$T$C$A$GT$$u20$as$u20$core..ops..index..Index$LT$I$GT$$GT$5index17h3830fa7add8befefE.3464
+                                                                    call $_ZN81_$LT$alloc..vec..Vec$LT$T$C$A$GT$$u20$as$u20$core..ops..index..Index$LT$I$GT$$GT$5index17h3830fa7add8befefE.3468
                                                                     local.tee 11
                                                                     i64.load offset=4 align=4
                                                                     i64.store offset=880
@@ -77430,7 +77430,7 @@
                                                             i32.load
                                                             local.get 11
                                                             i32.const 1075564
-                                                            call $_ZN81_$LT$alloc..vec..Vec$LT$T$C$A$GT$$u20$as$u20$core..ops..index..Index$LT$I$GT$$GT$5index17h3830fa7add8befefE.3464
+                                                            call $_ZN81_$LT$alloc..vec..Vec$LT$T$C$A$GT$$u20$as$u20$core..ops..index..Index$LT$I$GT$$GT$5index17h3830fa7add8befefE.3468
                                                             local.tee 11
                                                             i64.load offset=4 align=4
                                                             i64.store offset=880
@@ -78764,7 +78764,7 @@
                                                                         i32.const 4
                                                                         i32.add
                                                                         i32.load
-                                                                        call $_ZN4core3ptr108drop_in_place$LT$alloc..boxed..Box$LT$$u5b$wasmparser_nostd..validator..types..ComponentValType$u5d$$GT$$GT$17h9b46c7fc9900e1c5E.4653
+                                                                        call $_ZN4core3ptr108drop_in_place$LT$alloc..boxed..Box$LT$$u5b$wasmparser_nostd..validator..types..ComponentValType$u5d$$GT$$GT$17h9b46c7fc9900e1c5E.4657
                                                                         local.get 6
                                                                         i32.const -1
                                                                         i32.add
@@ -78841,7 +78841,7 @@
                                                                     end
                                                                     local.get 17
                                                                     local.get 5
-                                                                    call $_ZN4core3ptr108drop_in_place$LT$alloc..boxed..Box$LT$$u5b$wasmparser_nostd..validator..types..ComponentValType$u5d$$GT$$GT$17h9b46c7fc9900e1c5E.4653
+                                                                    call $_ZN4core3ptr108drop_in_place$LT$alloc..boxed..Box$LT$$u5b$wasmparser_nostd..validator..types..ComponentValType$u5d$$GT$$GT$17h9b46c7fc9900e1c5E.4657
                                                                     br 0 (;@32;)
                                                                   end
                                                                 end
@@ -80286,7 +80286,7 @@
                                   i32.load
                                   local.get 8
                                   i32.const 1074944
-                                  call $_ZN81_$LT$alloc..vec..Vec$LT$T$C$A$GT$$u20$as$u20$core..ops..index..Index$LT$I$GT$$GT$5index17h3830fa7add8befefE.3464
+                                  call $_ZN81_$LT$alloc..vec..Vec$LT$T$C$A$GT$$u20$as$u20$core..ops..index..Index$LT$I$GT$$GT$5index17h3830fa7add8befefE.3468
                                   local.tee 8
                                   i32.const 8
                                   i32.add
@@ -82005,7 +82005,7 @@
                                       i32.load
                                       local.get 7
                                       i32.const 1075100
-                                      call $_ZN81_$LT$alloc..vec..Vec$LT$T$C$A$GT$$u20$as$u20$core..ops..index..Index$LT$I$GT$$GT$5index17h3830fa7add8befefE.3464
+                                      call $_ZN81_$LT$alloc..vec..Vec$LT$T$C$A$GT$$u20$as$u20$core..ops..index..Index$LT$I$GT$$GT$5index17h3830fa7add8befefE.3468
                                       local.tee 8
                                       i32.load offset=8
                                       i32.store offset=1648
@@ -82466,7 +82466,7 @@
                               i32.load
                               local.get 7
                               i32.const 1075084
-                              call $_ZN81_$LT$alloc..vec..Vec$LT$T$C$A$GT$$u20$as$u20$core..ops..index..Index$LT$I$GT$$GT$5index17h3830fa7add8befefE.3464
+                              call $_ZN81_$LT$alloc..vec..Vec$LT$T$C$A$GT$$u20$as$u20$core..ops..index..Index$LT$I$GT$$GT$5index17h3830fa7add8befefE.3468
                               local.tee 8
                               i32.load offset=8
                               i32.store offset=1648
@@ -82616,7 +82616,7 @@
                             i32.load
                             local.get 7
                             i32.const 1074872
-                            call $_ZN81_$LT$alloc..vec..Vec$LT$T$C$A$GT$$u20$as$u20$core..ops..index..Index$LT$I$GT$$GT$5index17h3830fa7add8befefE.3464
+                            call $_ZN81_$LT$alloc..vec..Vec$LT$T$C$A$GT$$u20$as$u20$core..ops..index..Index$LT$I$GT$$GT$5index17h3830fa7add8befefE.3468
                             local.tee 7
                             i32.const 8
                             i32.add
@@ -83050,7 +83050,7 @@
         i32.const 4
         i32.add
         i32.load
-        call $_ZN4core3ptr108drop_in_place$LT$alloc..boxed..Box$LT$$u5b$wasmparser_nostd..validator..types..ComponentValType$u5d$$GT$$GT$17h9b46c7fc9900e1c5E.4653
+        call $_ZN4core3ptr108drop_in_place$LT$alloc..boxed..Box$LT$$u5b$wasmparser_nostd..validator..types..ComponentValType$u5d$$GT$$GT$17h9b46c7fc9900e1c5E.4657
         local.get 1
         i32.const 8
         i32.add
@@ -83059,7 +83059,7 @@
         i32.const 12
         i32.add
         i32.load
-        call $_ZN4core3ptr108drop_in_place$LT$alloc..boxed..Box$LT$$u5b$wasmparser_nostd..validator..types..ComponentValType$u5d$$GT$$GT$17h9b46c7fc9900e1c5E.4653
+        call $_ZN4core3ptr108drop_in_place$LT$alloc..boxed..Box$LT$$u5b$wasmparser_nostd..validator..types..ComponentValType$u5d$$GT$$GT$17h9b46c7fc9900e1c5E.4657
         local.get 2
         i32.const -1
         i32.add
@@ -84078,7 +84078,7 @@
       i32.mul
       call $_ZN63_$LT$alloc..alloc..Global$u20$as$u20$core..alloc..Allocator$GT$10deallocate17h0f638bd62ae8580eE
     end)
-  (func $_ZN4core3ptr223drop_in_place$LT$indexmap_nostd..map..IndexMap$LT$wasmparser_nostd..validator..types..KebabString$C$$LP$core..option..Option$LT$alloc..string..String$GT$$C$wasmparser_nostd..validator..types..ComponentEntityType$RP$$GT$$GT$17h3cdc64d9ff82617aE.4657 (type 0) (param i32)
+  (func $_ZN4core3ptr223drop_in_place$LT$indexmap_nostd..map..IndexMap$LT$wasmparser_nostd..validator..types..KebabString$C$$LP$core..option..Option$LT$alloc..string..String$GT$$C$wasmparser_nostd..validator..types..ComponentEntityType$RP$$GT$$GT$17h3cdc64d9ff82617aE.4661 (type 0) (param i32)
     (local i32)
     local.get 0
     i32.const 12
@@ -88197,7 +88197,7 @@
           i32.gt_u
           br_if 2 (;@1;)
           i32.const 176
-          call $_ZN5alloc5alloc6Global10alloc_impl17hcece5692f127c2a1E.5132
+          call $_ZN5alloc5alloc6Global10alloc_impl17hcece5692f127c2a1E.5136
           local.tee 2
           i32.eqz
           br_if 1 (;@2;)
@@ -88258,7 +88258,7 @@
         local.get 0
         i32.const 156
         i32.add
-        call $_ZN4core3ptr169drop_in_place$LT$core..option..Option$LT$alloc..sync..Arc$LT$wasmparser_nostd..validator..types..SnapshotList$LT$wasmparser_nostd..validator..types..Type$GT$$GT$$GT$$GT$17hb17a6d332864dc78E.4680
+        call $_ZN4core3ptr169drop_in_place$LT$core..option..Option$LT$alloc..sync..Arc$LT$wasmparser_nostd..validator..types..SnapshotList$LT$wasmparser_nostd..validator..types..Type$GT$$GT$$GT$$GT$17hb17a6d332864dc78E.4684
         local.get 0
         i32.const 24
         i32.add
@@ -88510,7 +88510,7 @@
       local.set 2
     end
     local.get 2)
-  (func $_ZN4core6option15Option$LT$T$GT$6unwrap17h990db106c4629cbeE.4726 (type 2) (param i32 i32) (result i32)
+  (func $_ZN4core6option15Option$LT$T$GT$6unwrap17h990db106c4629cbeE.4730 (type 2) (param i32 i32) (result i32)
     block  ;; label = @1
       local.get 0
       br_if 0 (;@1;)
@@ -88841,7 +88841,7 @@
     i64.const 4
     i64.gt_u
     select)
-  (func $_ZN4core6option15Option$LT$T$GT$6unwrap17h2d43ba497ef5962dE.3420 (type 2) (param i32 i32) (result i32)
+  (func $_ZN4core6option15Option$LT$T$GT$6unwrap17h2d43ba497ef5962dE.3424 (type 2) (param i32 i32) (result i32)
     block  ;; label = @1
       local.get 0
       br_if 0 (;@1;)
@@ -89252,7 +89252,7 @@
     (local i32)
     block  ;; label = @1
       i32.const 140
-      call $_ZN5alloc5alloc6Global10alloc_impl17hcece5692f127c2a1E.5132
+      call $_ZN5alloc5alloc6Global10alloc_impl17hcece5692f127c2a1E.5136
       local.tee 0
       br_if 0 (;@1;)
       i32.const 4
@@ -89291,7 +89291,7 @@
     (local i32)
     block  ;; label = @1
       i32.const 188
-      call $_ZN5alloc5alloc6Global10alloc_impl17hcece5692f127c2a1E.5132
+      call $_ZN5alloc5alloc6Global10alloc_impl17hcece5692f127c2a1E.5136
       local.tee 0
       br_if 0 (;@1;)
       i32.const 4
@@ -90314,7 +90314,7 @@
     i32.add
     global.set $__stack_pointer
     local.get 0)
-  (func $_ZN4core3ptr169drop_in_place$LT$core..option..Option$LT$alloc..sync..Arc$LT$wasmparser_nostd..validator..types..SnapshotList$LT$wasmparser_nostd..validator..types..Type$GT$$GT$$GT$$GT$17hb17a6d332864dc78E.4680 (type 0) (param i32)
+  (func $_ZN4core3ptr169drop_in_place$LT$core..option..Option$LT$alloc..sync..Arc$LT$wasmparser_nostd..validator..types..SnapshotList$LT$wasmparser_nostd..validator..types..Type$GT$$GT$$GT$$GT$17hb17a6d332864dc78E.4684 (type 0) (param i32)
     (local i32 i32)
     block  ;; label = @1
       local.get 0
@@ -91734,7 +91734,7 @@
             local.get 2
             i32.const 96
             i32.add
-            call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5683
+            call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5687
             block  ;; label = @5
               local.get 2
               i32.load offset=120
@@ -93860,7 +93860,7 @@
     i32.add
     global.set $__stack_pointer
     local.get 2)
-  (func $_ZN81_$LT$alloc..vec..Vec$LT$T$C$A$GT$$u20$as$u20$core..ops..index..Index$LT$I$GT$$GT$5index17h3830fa7add8befefE.3464 (type 7) (param i32 i32 i32 i32) (result i32)
+  (func $_ZN81_$LT$alloc..vec..Vec$LT$T$C$A$GT$$u20$as$u20$core..ops..index..Index$LT$I$GT$$GT$5index17h3830fa7add8befefE.3468 (type 7) (param i32 i32 i32 i32) (result i32)
     block  ;; label = @1
       local.get 1
       local.get 2
@@ -95721,7 +95721,7 @@
         br_if 1 (;@1;)
         local.get 6
         local.get 3
-        call $_ZN16wasmparser_nostd7readers4core5types8FuncType7results17h05d6092a364bfc12E.3457
+        call $_ZN16wasmparser_nostd7readers4core5types8FuncType7results17h05d6092a364bfc12E.3461
         i32.const 0
         local.set 3
         local.get 6
@@ -97580,19 +97580,19 @@
                           i32.const 12
                           i32.add
                           i32.load
-                          call $_ZN4core3ptr108drop_in_place$LT$alloc..boxed..Box$LT$$u5b$wasmparser_nostd..validator..types..ComponentValType$u5d$$GT$$GT$17h9b46c7fc9900e1c5E.4653
+                          call $_ZN4core3ptr108drop_in_place$LT$alloc..boxed..Box$LT$$u5b$wasmparser_nostd..validator..types..ComponentValType$u5d$$GT$$GT$17h9b46c7fc9900e1c5E.4657
                           br 9 (;@2;)
                         end
                         local.get 4
                         i32.const 8
                         i32.add
-                        call $_ZN4core3ptr105drop_in_place$LT$indexmap_nostd..set..IndexSet$LT$wasmparser_nostd..validator..types..KebabString$GT$$GT$17hcd08ee0eae71bdaaE.4654
+                        call $_ZN4core3ptr105drop_in_place$LT$indexmap_nostd..set..IndexSet$LT$wasmparser_nostd..validator..types..KebabString$GT$$GT$17hcd08ee0eae71bdaaE.4658
                         br 8 (;@2;)
                       end
                       local.get 4
                       i32.const 8
                       i32.add
-                      call $_ZN4core3ptr105drop_in_place$LT$indexmap_nostd..set..IndexSet$LT$wasmparser_nostd..validator..types..KebabString$GT$$GT$17hcd08ee0eae71bdaaE.4654
+                      call $_ZN4core3ptr105drop_in_place$LT$indexmap_nostd..set..IndexSet$LT$wasmparser_nostd..validator..types..KebabString$GT$$GT$17hcd08ee0eae71bdaaE.4658
                       br 7 (;@2;)
                     end
                     local.get 4
@@ -97603,7 +97603,7 @@
                     i32.const 12
                     i32.add
                     i32.load
-                    call $_ZN4core3ptr108drop_in_place$LT$alloc..boxed..Box$LT$$u5b$wasmparser_nostd..validator..types..ComponentValType$u5d$$GT$$GT$17h9b46c7fc9900e1c5E.4653
+                    call $_ZN4core3ptr108drop_in_place$LT$alloc..boxed..Box$LT$$u5b$wasmparser_nostd..validator..types..ComponentValType$u5d$$GT$$GT$17h9b46c7fc9900e1c5E.4657
                     br 6 (;@2;)
                   end
                   local.get 4
@@ -97641,7 +97641,7 @@
                 local.get 4
                 i32.const 28
                 i32.add
-                call $_ZN4core3ptr128drop_in_place$LT$indexmap_nostd..map..IndexMap$LT$alloc..string..String$C$wasmparser_nostd..validator..types..EntityType$GT$$GT$17hdbe74562e1930d46E.4656
+                call $_ZN4core3ptr128drop_in_place$LT$indexmap_nostd..map..IndexMap$LT$alloc..string..String$C$wasmparser_nostd..validator..types..EntityType$GT$$GT$17hdbe74562e1930d46E.4660
                 br 4 (;@2;)
               end
               local.get 4
@@ -97651,17 +97651,17 @@
               local.get 4
               i32.const 4
               i32.add
-              call $_ZN4core3ptr128drop_in_place$LT$indexmap_nostd..map..IndexMap$LT$alloc..string..String$C$wasmparser_nostd..validator..types..EntityType$GT$$GT$17hdbe74562e1930d46E.4656
+              call $_ZN4core3ptr128drop_in_place$LT$indexmap_nostd..map..IndexMap$LT$alloc..string..String$C$wasmparser_nostd..validator..types..EntityType$GT$$GT$17hdbe74562e1930d46E.4660
               br 3 (;@2;)
             end
             local.get 4
             i32.const 4
             i32.add
-            call $_ZN4core3ptr223drop_in_place$LT$indexmap_nostd..map..IndexMap$LT$wasmparser_nostd..validator..types..KebabString$C$$LP$core..option..Option$LT$alloc..string..String$GT$$C$wasmparser_nostd..validator..types..ComponentEntityType$RP$$GT$$GT$17h3cdc64d9ff82617aE.4657
+            call $_ZN4core3ptr223drop_in_place$LT$indexmap_nostd..map..IndexMap$LT$wasmparser_nostd..validator..types..KebabString$C$$LP$core..option..Option$LT$alloc..string..String$GT$$C$wasmparser_nostd..validator..types..ComponentEntityType$RP$$GT$$GT$17h3cdc64d9ff82617aE.4661
             local.get 4
             i32.const 28
             i32.add
-            call $_ZN4core3ptr223drop_in_place$LT$indexmap_nostd..map..IndexMap$LT$wasmparser_nostd..validator..types..KebabString$C$$LP$core..option..Option$LT$alloc..string..String$GT$$C$wasmparser_nostd..validator..types..ComponentEntityType$RP$$GT$$GT$17h3cdc64d9ff82617aE.4657
+            call $_ZN4core3ptr223drop_in_place$LT$indexmap_nostd..map..IndexMap$LT$wasmparser_nostd..validator..types..KebabString$C$$LP$core..option..Option$LT$alloc..string..String$GT$$C$wasmparser_nostd..validator..types..ComponentEntityType$RP$$GT$$GT$17h3cdc64d9ff82617aE.4661
             br 2 (;@2;)
           end
           local.get 4
@@ -97672,7 +97672,7 @@
           local.get 4
           i32.const 8
           i32.add
-          call $_ZN4core3ptr223drop_in_place$LT$indexmap_nostd..map..IndexMap$LT$wasmparser_nostd..validator..types..KebabString$C$$LP$core..option..Option$LT$alloc..string..String$GT$$C$wasmparser_nostd..validator..types..ComponentEntityType$RP$$GT$$GT$17h3cdc64d9ff82617aE.4657
+          call $_ZN4core3ptr223drop_in_place$LT$indexmap_nostd..map..IndexMap$LT$wasmparser_nostd..validator..types..KebabString$C$$LP$core..option..Option$LT$alloc..string..String$GT$$C$wasmparser_nostd..validator..types..ComponentEntityType$RP$$GT$$GT$17h3cdc64d9ff82617aE.4661
           br 1 (;@2;)
         end
         local.get 4
@@ -134668,7 +134668,7 @@
                 i32.const 8
                 i32.add
                 i32.load
-                call $_ZN4core3ptr108drop_in_place$LT$alloc..boxed..Box$LT$$u5b$wasmparser_nostd..validator..types..ComponentValType$u5d$$GT$$GT$17h9b46c7fc9900e1c5E.4653
+                call $_ZN4core3ptr108drop_in_place$LT$alloc..boxed..Box$LT$$u5b$wasmparser_nostd..validator..types..ComponentValType$u5d$$GT$$GT$17h9b46c7fc9900e1c5E.4657
               end
               local.get 0
               call $free
@@ -134812,14 +134812,14 @@
     i32.load
     local.get 0
     i32.load offset=4
-    call $_ZN4core3ptr108drop_in_place$LT$alloc..boxed..Box$LT$$u5b$wasmparser_nostd..validator..types..ComponentValType$u5d$$GT$$GT$17h9b46c7fc9900e1c5E.4653
+    call $_ZN4core3ptr108drop_in_place$LT$alloc..boxed..Box$LT$$u5b$wasmparser_nostd..validator..types..ComponentValType$u5d$$GT$$GT$17h9b46c7fc9900e1c5E.4657
     local.get 0
     i32.load offset=8
     local.get 0
     i32.const 12
     i32.add
     i32.load
-    call $_ZN4core3ptr108drop_in_place$LT$alloc..boxed..Box$LT$$u5b$wasmparser_nostd..validator..types..ComponentValType$u5d$$GT$$GT$17h9b46c7fc9900e1c5E.4653)
+    call $_ZN4core3ptr108drop_in_place$LT$alloc..boxed..Box$LT$$u5b$wasmparser_nostd..validator..types..ComponentValType$u5d$$GT$$GT$17h9b46c7fc9900e1c5E.4657)
   (func $_ZN4core6option15Option$LT$T$GT$5ok_or17hca7a21f88253cd25E (type 33) (param i32 i64 i64 i32)
     block  ;; label = @1
       block  ;; label = @2
@@ -139106,7 +139106,7 @@
     i32.const 1068712
     call $_ZN4core9panicking5panic17h2d50353119445d1cE
     unreachable)
-  (func $_ZN5alloc5alloc6Global10alloc_impl17hcece5692f127c2a1E.5132 (type 14) (param i32) (result i32)
+  (func $_ZN5alloc5alloc6Global10alloc_impl17hcece5692f127c2a1E.5136 (type 14) (param i32) (result i32)
     i32.const 0
     i32.load8_u offset=1087344
     drop
@@ -139117,7 +139117,7 @@
     (local i32)
     block  ;; label = @1
       i32.const 184
-      call $_ZN5alloc5alloc6Global10alloc_impl17hcece5692f127c2a1E.5132
+      call $_ZN5alloc5alloc6Global10alloc_impl17hcece5692f127c2a1E.5136
       local.tee 0
       br_if 0 (;@1;)
       i32.const 4
@@ -139136,7 +139136,7 @@
     (local i32)
     block  ;; label = @1
       i32.const 316
-      call $_ZN5alloc5alloc6Global10alloc_impl17hcece5692f127c2a1E.5132
+      call $_ZN5alloc5alloc6Global10alloc_impl17hcece5692f127c2a1E.5136
       local.tee 0
       br_if 0 (;@1;)
       i32.const 4
@@ -139155,7 +139155,7 @@
     (local i32)
     block  ;; label = @1
       i32.const 52
-      call $_ZN5alloc5alloc6Global10alloc_impl17hcece5692f127c2a1E.5132
+      call $_ZN5alloc5alloc6Global10alloc_impl17hcece5692f127c2a1E.5136
       local.tee 0
       br_if 0 (;@1;)
       i32.const 4
@@ -139174,7 +139174,7 @@
     (local i32)
     block  ;; label = @1
       i32.const 96
-      call $_ZN5alloc5alloc6Global10alloc_impl17hcece5692f127c2a1E.5132
+      call $_ZN5alloc5alloc6Global10alloc_impl17hcece5692f127c2a1E.5136
       local.tee 0
       br_if 0 (;@1;)
       i32.const 4
@@ -139270,7 +139270,7 @@
     (local i32)
     block  ;; label = @1
       i32.const 364
-      call $_ZN5alloc5alloc6Global10alloc_impl17hcece5692f127c2a1E.5132
+      call $_ZN5alloc5alloc6Global10alloc_impl17hcece5692f127c2a1E.5136
       local.tee 0
       br_if 0 (;@1;)
       i32.const 4
@@ -139352,7 +139352,7 @@
     (local i32)
     block  ;; label = @1
       i32.const 232
-      call $_ZN5alloc5alloc6Global10alloc_impl17hcece5692f127c2a1E.5132
+      call $_ZN5alloc5alloc6Global10alloc_impl17hcece5692f127c2a1E.5136
       local.tee 0
       br_if 0 (;@1;)
       i32.const 4
@@ -139371,7 +139371,7 @@
     (local i32)
     block  ;; label = @1
       i32.const 100
-      call $_ZN5alloc5alloc6Global10alloc_impl17hcece5692f127c2a1E.5132
+      call $_ZN5alloc5alloc6Global10alloc_impl17hcece5692f127c2a1E.5136
       local.tee 0
       br_if 0 (;@1;)
       i32.const 4
@@ -139453,7 +139453,7 @@
     (local i32)
     block  ;; label = @1
       i32.const 144
-      call $_ZN5alloc5alloc6Global10alloc_impl17hcece5692f127c2a1E.5132
+      call $_ZN5alloc5alloc6Global10alloc_impl17hcece5692f127c2a1E.5136
       local.tee 0
       br_if 0 (;@1;)
       i32.const 4
@@ -140390,7 +140390,7 @@
       i32.load
       select
       i32.const 1076004
-      call $_ZN4core6option15Option$LT$T$GT$6unwrap17h2d43ba497ef5962dE.3420
+      call $_ZN4core6option15Option$LT$T$GT$6unwrap17h2d43ba497ef5962dE.3424
       local.set 2
     end
     local.get 2)
@@ -140885,7 +140885,7 @@
       i32.load
       select
       i32.const 1075908
-      call $_ZN4core6option15Option$LT$T$GT$6unwrap17h2d43ba497ef5962dE.3420
+      call $_ZN4core6option15Option$LT$T$GT$6unwrap17h2d43ba497ef5962dE.3424
       local.set 3
     end
     local.get 3)
@@ -141005,7 +141005,7 @@
     i32.const 8
     i32.add
     local.get 0
-    call $_ZN16wasmparser_nostd7readers4core5types8FuncType7results17h05d6092a364bfc12E.3457
+    call $_ZN16wasmparser_nostd7readers4core5types8FuncType7results17h05d6092a364bfc12E.3461
     i32.const 7
     local.set 0
     block  ;; label = @1
@@ -141301,7 +141301,7 @@
         end
         local.get 4
         local.get 7
-        call $_ZN16wasmparser_nostd7readers4core5types8FuncType7results17h05d6092a364bfc12E.3457
+        call $_ZN16wasmparser_nostd7readers4core5types8FuncType7results17h05d6092a364bfc12E.3461
         i32.const 0
         local.set 6
         local.get 4
@@ -141852,7 +141852,7 @@
     i32.add
     global.set $__stack_pointer
     local.get 0)
-  (func $_ZN60_$LT$alloc..string..String$u20$as$u20$core..fmt..Display$GT$3fmt17h4d07e1d5e6224d2fE.3323 (type 2) (param i32 i32) (result i32)
+  (func $_ZN60_$LT$alloc..string..String$u20$as$u20$core..fmt..Display$GT$3fmt17h4d07e1d5e6224d2fE.3327 (type 2) (param i32 i32) (result i32)
     local.get 1
     local.get 0
     i32.load
@@ -142801,7 +142801,7 @@
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       i32.const 8
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       i32.add
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       local.get 1
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      call $_ZN16wasmparser_nostd7readers4core5types8FuncType6params17hf892277c6f828f51E.5461
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      call $_ZN16wasmparser_nostd7readers4core5types8FuncType6params17hf892277c6f828f51E.5465
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       local.get 3
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       local.get 3
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       i32.load offset=12
@@ -149972,7 +149972,7 @@
               i32.const 8
               i32.add
               local.get 4
-              call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5683
+              call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5687
               local.get 2
               i32.load offset=8
               i32.eqz
@@ -150257,7 +150257,7 @@
       i32.add
       local.get 1
       i32.load
-      call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5683
+      call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5687
       local.get 0
       local.get 2
       i64.load offset=8
@@ -150315,7 +150315,7 @@
     i32.const 16
     i32.add
     global.set $__stack_pointer)
-  (func $_ZN58_$LT$alloc..string..String$u20$as$u20$core..fmt..Debug$GT$3fmt17hf57a9c5ba89bd59dE.3359 (type 2) (param i32 i32) (result i32)
+  (func $_ZN58_$LT$alloc..string..String$u20$as$u20$core..fmt..Debug$GT$3fmt17hf57a9c5ba89bd59dE.3363 (type 2) (param i32 i32) (result i32)
     local.get 0
     i32.load
     local.get 0
@@ -150635,7 +150635,7 @@
     i32.add
     i32.load
     call $_ZN4core3ptr49drop_in_place$LT$alloc..boxed..Box$LT$str$GT$$GT$17h3b73db3bbd75884aE)
-  (func $_ZN4core3ptr105drop_in_place$LT$indexmap_nostd..set..IndexSet$LT$wasmparser_nostd..validator..types..KebabString$GT$$GT$17hcd08ee0eae71bdaaE.4654 (type 0) (param i32)
+  (func $_ZN4core3ptr105drop_in_place$LT$indexmap_nostd..set..IndexSet$LT$wasmparser_nostd..validator..types..KebabString$GT$$GT$17hcd08ee0eae71bdaaE.4658 (type 0) (param i32)
     (local i32 i32 i32)
     local.get 0
     i32.const 12
@@ -150683,7 +150683,7 @@
       i32.mul
       call $_ZN63_$LT$alloc..alloc..Global$u20$as$u20$core..alloc..Allocator$GT$10deallocate17h0f638bd62ae8580eE
     end)
-  (func $_ZN4core3ptr128drop_in_place$LT$indexmap_nostd..map..IndexMap$LT$alloc..string..String$C$wasmparser_nostd..validator..types..EntityType$GT$$GT$17hdbe74562e1930d46E.4656 (type 0) (param i32)
+  (func $_ZN4core3ptr128drop_in_place$LT$indexmap_nostd..map..IndexMap$LT$alloc..string..String$C$wasmparser_nostd..validator..types..EntityType$GT$$GT$17hdbe74562e1930d46E.4660 (type 0) (param i32)
     (local i32)
     local.get 0
     i32.const 12
@@ -151836,7 +151836,7 @@
       local.get 2
       i32.const 52
       i32.add
-      call $_ZN4core3ptr71drop_in_place$LT$wasmparser_nostd..binary_reader..BinaryReaderError$GT$17h5ca5dcdd49e5cda9E.5452
+      call $_ZN4core3ptr71drop_in_place$LT$wasmparser_nostd..binary_reader..BinaryReaderError$GT$17h5ca5dcdd49e5cda9E.5456
     end
     local.get 5
     call $_ZN4core3fmt8builders11DebugStruct6finish17hff9f08ab324af077E
@@ -151846,7 +151846,7 @@
     i32.add
     global.set $__stack_pointer
     local.get 1)
-  (func $_ZN4core3ptr71drop_in_place$LT$wasmparser_nostd..binary_reader..BinaryReaderError$GT$17h5ca5dcdd49e5cda9E.5452 (type 0) (param i32)
+  (func $_ZN4core3ptr71drop_in_place$LT$wasmparser_nostd..binary_reader..BinaryReaderError$GT$17h5ca5dcdd49e5cda9E.5456 (type 0) (param i32)
     local.get 0
     i32.load
     local.tee 0
@@ -151860,7 +151860,7 @@
     call $_ZN4core3ptr49drop_in_place$LT$alloc..boxed..Box$LT$str$GT$$GT$17h3b73db3bbd75884aE
     local.get 0
     call $free)
-  (func $_ZN4core3ptr47drop_in_place$LT$alloc..vec..Vec$LT$u32$GT$$GT$17hc592a26d50f7854aE.5451 (type 0) (param i32)
+  (func $_ZN4core3ptr47drop_in_place$LT$alloc..vec..Vec$LT$u32$GT$$GT$17hc592a26d50f7854aE.5455 (type 0) (param i32)
     local.get 0
     i32.load
     local.get 0
@@ -152019,7 +152019,7 @@
     i32.add
     global.set $__stack_pointer
     local.get 0)
-  (func $_ZN4core3fmt3num50_$LT$impl$u20$core..fmt..Debug$u20$for$u20$u64$GT$3fmt17h9b3b782a1f7c3209E.5468 (type 2) (param i32 i32) (result i32)
+  (func $_ZN4core3fmt3num50_$LT$impl$u20$core..fmt..Debug$u20$for$u20$u64$GT$3fmt17h9b3b782a1f7c3209E.5472 (type 2) (param i32 i32) (result i32)
     (local i32)
     block  ;; label = @1
       local.get 1
@@ -152054,7 +152054,7 @@
     local.get 0
     i32.load
     local.get 1
-    call $_ZN4core3fmt3num50_$LT$impl$u20$core..fmt..Debug$u20$for$u20$u64$GT$3fmt17h9b3b782a1f7c3209E.5468)
+    call $_ZN4core3fmt3num50_$LT$impl$u20$core..fmt..Debug$u20$for$u20$u64$GT$3fmt17h9b3b782a1f7c3209E.5472)
   (func $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17he481a460f6324a62E (type 2) (param i32 i32) (result i32)
     local.get 0
     i32.load
@@ -152066,7 +152066,7 @@
     local.get 0
     i32.load
     local.get 1
-    call $_ZN4core3fmt3num49_$LT$impl$u20$core..fmt..Debug$u20$for$u20$u8$GT$3fmt17h6f7346381c3d74d8E.5498)
+    call $_ZN4core3fmt3num49_$LT$impl$u20$core..fmt..Debug$u20$for$u20$u8$GT$3fmt17h6f7346381c3d74d8E.5502)
   (func $_ZN84_$LT$wasmparser_nostd..readers..core..types..TagKind$u20$as$u20$core..fmt..Debug$GT$3fmt17hca510b8fa27a0672E (type 2) (param i32 i32) (result i32)
     local.get 1
     i32.load offset=20
@@ -152174,7 +152174,7 @@
     i32.load
     local.get 1
     call $_ZN84_$LT$wasmparser_nostd..readers..core..types..ValType$u20$as$u20$core..fmt..Debug$GT$3fmt17h54f8f0bd19b95b74E)
-  (func $_ZN4core3fmt3num49_$LT$impl$u20$core..fmt..Debug$u20$for$u20$u8$GT$3fmt17h6f7346381c3d74d8E.5498 (type 2) (param i32 i32) (result i32)
+  (func $_ZN4core3fmt3num49_$LT$impl$u20$core..fmt..Debug$u20$for$u20$u8$GT$3fmt17h6f7346381c3d74d8E.5502 (type 2) (param i32 i32) (result i32)
     (local i32 i32 i32 i32 i32)
     global.get $__stack_pointer
     i32.const 128
@@ -152324,7 +152324,7 @@
     i32.add
     global.set $__stack_pointer
     local.get 0)
-  (func $_ZN4core3ptr23drop_in_place$LT$u8$GT$17h06ae203a70bb529aE.5499 (type 0) (param i32))
+  (func $_ZN4core3ptr23drop_in_place$LT$u8$GT$17h06ae203a70bb529aE.5503 (type 0) (param i32))
   (func $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hcafe9fb87f5eefaaE (type 2) (param i32 i32) (result i32)
     (local i32)
     global.get $__stack_pointer
@@ -152789,7 +152789,7 @@
             i32.const 8
             i32.add
             local.get 1
-            call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5683
+            call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5687
             block  ;; label = @5
               block  ;; label = @6
                 local.get 2
@@ -152819,7 +152819,7 @@
             i32.const 8
             i32.add
             local.get 1
-            call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5683
+            call $_ZN16wasmparser_nostd13binary_reader12BinaryReader12read_var_u3217h3535d1c99922e72aE.5687
             local.get 2
             i32.load offset=8
             i32.eqz
@@ -152906,7 +152906,7 @@
     i32.const 8
     i32.add
     local.get 0
-    call $_ZN16wasmparser_nostd7readers4core5types8FuncType6params17hf892277c6f828f51E.5461
+    call $_ZN16wasmparser_nostd7readers4core5types8FuncType6params17hf892277c6f828f51E.5465
     i32.const 7
     local.set 0
     block  ;; label = @1
@@ -160613,6 +160613,6 @@
   (export "memory" (memory 0))
   (export "deploy" (func $deploy.command_export))
   (export "main" (func $main.command_export))
-  (elem (;0;) (i32.const 1) func $_ZN44_$LT$$RF$T$u20$as$u20$core..fmt..Display$GT$3fmt17h877a7c1d230460c7E $_ZN4core3fmt3num53_$LT$impl$u20$core..fmt..LowerHex$u20$for$u20$i32$GT$3fmt17h7deb2856a5af6ac0E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h5331b029e38a6158E $_ZN44_$LT$$RF$T$u20$as$u20$core..fmt..Display$GT$3fmt17h73298a5d984f734aE $_ZN4core3fmt3num3imp52_$LT$impl$u20$core..fmt..Display$u20$for$u20$u32$GT$3fmt17hb532b6af61ea84c6E $_ZN84_$LT$fluentbase_rwasm..engine..bytecode..Instruction$u20$as$u20$core..fmt..Debug$GT$3fmt17hcdf4888e5664d307E $_ZN4core3ops8function6FnOnce9call_once17h90971cac2399ed02E $_ZN59_$LT$core..fmt..Arguments$u20$as$u20$core..fmt..Display$GT$3fmt17h5859610c1c7a8f0eE $_ZN71_$LT$core..ops..range..Range$LT$Idx$GT$$u20$as$u20$core..fmt..Debug$GT$3fmt17h50562532df03b17dE $_ZN41_$LT$char$u20$as$u20$core..fmt..Debug$GT$3fmt17he26b93cb6bcd81ebE $_ZN4core3fmt3num50_$LT$impl$u20$core..fmt..Debug$u20$for$u20$u32$GT$3fmt17h8c375734d63ded91E $_ZN69_$LT$core..num..nonzero..NonZeroUsize$u20$as$u20$core..fmt..Debug$GT$3fmt17hf44c327346207a34E $_ZN89_$LT$wasmparser_nostd..binary_reader..BinaryReaderError$u20$as$u20$core..fmt..Display$GT$3fmt17h10b0d5ff769e414fE $_ZN60_$LT$alloc..string..String$u20$as$u20$core..fmt..Display$GT$3fmt17h4d07e1d5e6224d2fE.3323 $_ZN16fluentbase_rwasm6common7untyped12UntypedValue7i32_add17h85e8ef7c2f251f7bE $_ZN16fluentbase_rwasm6common7untyped12UntypedValue7i32_sub17h07bbe0163253ae05E $_ZN16fluentbase_rwasm6common7untyped12UntypedValue7i32_mul17h2a47645ff3c901d5E $_ZN16fluentbase_rwasm6common7untyped12UntypedValue7i64_add17hed24f834bee71f48E $_ZN16fluentbase_rwasm6common7untyped12UntypedValue7i64_sub17ha54ae5b79a6300f2E $_ZN16fluentbase_rwasm6common7untyped12UntypedValue7i64_mul17ha98b968fe0fe23f8E $_ZN84_$LT$wasmparser_nostd..readers..core..types..ValType$u20$as$u20$core..fmt..Debug$GT$3fmt17h54f8f0bd19b95b74E $_ZN89_$LT$wasmparser_nostd..readers..core..operators..Operator$u20$as$u20$core..fmt..Debug$GT$3fmt17h7d6bdbaeb02d8f0dE $_ZN104_$LT$fluentbase_rwasm..engine..func_builder..control_frame..ControlFrame$u20$as$u20$core..fmt..Debug$GT$3fmt17hb16938f16bc18819E $_ZN4core3fmt3num52_$LT$impl$u20$core..fmt..LowerHex$u20$for$u20$i8$GT$3fmt17hf89671d1cb0cf6d2E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction10I64Store3217hef27eaf11b474ddeE $_ZN16fluentbase_rwasm6engine8bytecode11Instruction10I64Store1617he3bcf7407b8799b6E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction9I64Store817hcdaf9b9856677e14E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction10I32Store1617ha1aa4484c32c585cE $_ZN16fluentbase_rwasm6engine8bytecode11Instruction9I32Store817hf9c24998538b1f9dE $_ZN16fluentbase_rwasm6engine8bytecode11Instruction8F64Store17hbd97761e5b85ad94E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction8F32Store17h5ba350c66c9abafcE $_ZN16fluentbase_rwasm6engine8bytecode11Instruction8I64Store17h0218d45f567dc7d8E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction8I32Store17he819658f5376226aE $_ZN16fluentbase_rwasm6engine8bytecode11Instruction10I64Load32U17h63a8890aa3a19b82E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction10I64Load32S17h1b3cfd45de2b5530E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction10I64Load16U17he15fe3f951d4b0aaE $_ZN16fluentbase_rwasm6engine8bytecode11Instruction10I64Load16S17h72052442528cc288E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction9I64Load8U17h3761679f57a922a5E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction9I64Load8S17h96c6c149adc684aeE $_ZN16fluentbase_rwasm6engine8bytecode11Instruction10I32Load16U17hb3b823021a1e2b34E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction10I32Load16S17h19db67c5ed273fa1E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction9I32Load8U17h52b21fe7808c0bfaE $_ZN16fluentbase_rwasm6engine8bytecode11Instruction9I32Load8S17hc7f66425224a4d3eE $_ZN16fluentbase_rwasm6engine8bytecode11Instruction7F64Load17hef2108b4236dcbf6E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction7F32Load17h41d7489ec8fecc0aE $_ZN16fluentbase_rwasm6engine8bytecode11Instruction7I64Load17h1537fc995b57d5dfE $_ZN16fluentbase_rwasm6engine8bytecode11Instruction7I32Load17h421542d3e61bd257E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hde3d175a33b888d2E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hfff36a16fcf43a1eE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h0485655b723bf0cbE $_ZN97_$LT$fluentbase_rwasm..engine..func_builder..labels..LabelError$u20$as$u20$core..fmt..Display$GT$3fmt17hd1cb905d672f477cE $_ZN91_$LT$fluentbase_rwasm..engine..func_types..DedupFuncTypeIdx$u20$as$u20$core..fmt..Debug$GT$3fmt17h52a05bab7f87a69aE $_ZN4core3fmt3num53_$LT$impl$u20$core..fmt..LowerHex$u20$for$u20$i16$GT$3fmt17h7da65d576e0b4517E $_ZN44_$LT$$RF$T$u20$as$u20$core..fmt..Display$GT$3fmt17h90d879b6b355cb5dE $_ZN4core3fmt3num3imp51_$LT$impl$u20$core..fmt..Display$u20$for$u20$u8$GT$3fmt17habb34022be370eebE $_ZN85_$LT$fluentbase_rwasm..engine..code_map..CompiledFunc$u20$as$u20$core..fmt..Debug$GT$3fmt17ha46c3401cc62b9f2E $_ZN78_$LT$fluentbase_rwasm..module..export..FuncIdx$u20$as$u20$core..fmt..Debug$GT$3fmt17h305cfec09c8af139E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hbe53a6a68fbd5d74E $_ZN84_$LT$wasmparser_nostd..readers..core..types..TagType$u20$as$u20$core..fmt..Debug$GT$3fmt17h0a3f4cf1aec871cbE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h74238fe4e67ee822E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hcfefae2eaeeac9a1E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hbc6dd3140d0428c5E $_ZN122_$LT$fluentbase_rwasm..module..init_expr..EmptyEvalContext$u20$as$u20$fluentbase_rwasm..module..init_expr..EvalContext$GT$10get_global17h6a639a7a1f2879a4E $_ZN122_$LT$fluentbase_rwasm..module..init_expr..EmptyEvalContext$u20$as$u20$fluentbase_rwasm..module..init_expr..EvalContext$GT$8get_func17h8ff2d15a15e67a0aE $_ZN91_$LT$std..sys_common..backtrace.._print..DisplayBacktrace$u20$as$u20$core..fmt..Display$GT$3fmt17h9d856c42b1f0b606E $_ZN73_$LT$core..panic..panic_info..PanicInfo$u20$as$u20$core..fmt..Display$GT$3fmt17heb63b307975aab9bE $_ZN44_$LT$$RF$T$u20$as$u20$core..fmt..Display$GT$3fmt17h8ec977a2550a5599E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h664c987c1f87b153E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h9cb0f57543dc4a85E $_ZN4core3ptr69drop_in_place$LT$fluentbase_rwasm..rwasm..compiler..CompilerError$GT$17h75d08381bf469691E $_ZN85_$LT$fluentbase_rwasm..rwasm..compiler..CompilerError$u20$as$u20$core..fmt..Debug$GT$3fmt17h272cc55562e5ece0E $_ZN4core3ptr100drop_in_place$LT$$RF$mut$u20$std..io..Write..write_fmt..Adapter$LT$alloc..vec..Vec$LT$u8$GT$$GT$$GT$17hcca884dbe212a68eE $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$9write_str17hc63cf7a4351a90edE $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$10write_char17h03452706b2e1e633E $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$9write_fmt17h40f2987cbcece8e0E $_ZN4core3ptr29drop_in_place$LT$$LP$$RP$$GT$17hb7b82674310b60f9E $_ZN53_$LT$core..fmt..Error$u20$as$u20$core..fmt..Debug$GT$3fmt17ha0106608da9f6073E $_ZN69_$LT$core..alloc..layout..LayoutError$u20$as$u20$core..fmt..Debug$GT$3fmt17h4c31ec0950233153E $_ZN36_$LT$T$u20$as$u20$core..any..Any$GT$7type_id17h75f355e7afc1f399E $_ZN68_$LT$core..fmt..builders..PadAdapter$u20$as$u20$core..fmt..Write$GT$9write_str17he46dcc2882bc369aE $_ZN4core3fmt5Write10write_char17hc5093a55b20ddbecE $_ZN4core3fmt5Write9write_fmt17hcd4bde8c01647730E $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$9write_str17hcf272c41c4aa68c2E $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$10write_char17h3c5fe3d488800c2eE $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$9write_fmt17h754d45d31056e39fE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hbaf825ef505f53b3E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h25c20dcf0a0f6232E $_ZN4core3ptr51drop_in_place$LT$core..array..TryFromSliceError$GT$17h2748d70ab7142980E $_ZN4core3ptr103drop_in_place$LT$$RF$fluentbase_rwasm..engine..func_builder..control_frame..UnreachableControlFrame$GT$17h62cf7f57db8d4091E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hac759739d4e9df34E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hbce9c6f73669892dE $_ZN4core3ptr65drop_in_place$LT$fluentbase_rwasm..module..import..ImportName$GT$17hcb480b0dfd425f26E $_ZN81_$LT$fluentbase_rwasm..module..import..ImportName$u20$as$u20$core..fmt..Debug$GT$3fmt17hc9c18280877378adE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h3e769772eb321340E $_ZN4core3ptr68drop_in_place$LT$fluentbase_rwasm..instance..exports..ExternType$GT$17hbfed0511c70c5375E $_ZN84_$LT$fluentbase_rwasm..instance..exports..ExternType$u20$as$u20$core..fmt..Debug$GT$3fmt17hd070c7f3e52d4f00E $_ZN4core3ptr64drop_in_place$LT$fluentbase_rwasm..func..func_type..FuncType$GT$17h8827ad53f10f5c89E $_ZN80_$LT$fluentbase_rwasm..func..func_type..FuncType$u20$as$u20$core..fmt..Debug$GT$3fmt17h3e4fe70d8d0d90a2E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h3c55e6a4fd5a64ccE $_ZN71_$LT$fluentbase_rwasm..table..TableType$u20$as$u20$core..fmt..Debug$GT$3fmt17h0ee4c3d56ac9ea6cE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h4e33b9dbfaaf16e5E $_ZN73_$LT$fluentbase_rwasm..memory..MemoryType$u20$as$u20$core..fmt..Debug$GT$3fmt17heef8ca5bb99411adE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hd342f8fdecbc4efeE $_ZN4core3ptr23drop_in_place$LT$u8$GT$17h06ae203a70bb529aE.5499 $_ZN73_$LT$fluentbase_rwasm..global..GlobalType$u20$as$u20$core..fmt..Debug$GT$3fmt17hba2056af983471d7E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hf5bf3fbc43cd0dcfE $_ZN4core3ptr49drop_in_place$LT$alloc..boxed..Box$LT$str$GT$$GT$17h0c5d62837a6b62c9E $_ZN67_$LT$alloc..boxed..Box$LT$T$C$A$GT$$u20$as$u20$core..fmt..Debug$GT$3fmt17h725e25eda4aa4163E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h6376da446e25225bE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h0e0aa5505a4acaf8E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17ha957a4f94ebc09fdE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hbd5531ea5f372a5dE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h13f8666a51845819E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17heccd148e4d956b81E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hbc9e89b83dab2f82E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h8d72af4d9202cccbE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hd8f3b38f31ff825aE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h2f71d593f6c2c4c3E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h2ab65b11f722dfd5E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h3dd581afccaa33a1E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h5378efe0ab6884b0E $_ZN4core3fmt3num50_$LT$impl$u20$core..fmt..Debug$u20$for$u20$u32$GT$3fmt17h8c375734d63ded91E.1800 $_ZN79_$LT$fluentbase_rwasm..common..value..ValueType$u20$as$u20$core..fmt..Debug$GT$3fmt17he8ec6efbc8f33350E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h011dd716ef4ea870E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hf1450b704f1f4211E $_ZN70_$LT$fluentbase_rwasm..store..StoreIdx$u20$as$u20$core..fmt..Debug$GT$3fmt17hce3f98dc9a8e80f1E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hfe3c4056a083adb0E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h5b89e15eef31726dE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h4519c9d294601f30E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h75cca60301d07f71E $_ZN72_$LT$fluentbase_rwasm..engine..EngineIdx$u20$as$u20$core..fmt..Debug$GT$3fmt17h24a48d7f57be459bE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h09abc990edfe215aE $_ZN70_$LT$core..num..error..TryFromIntError$u20$as$u20$core..fmt..Debug$GT$3fmt17h8026f78c601eb471E $_ZN4core3ptr71drop_in_place$LT$wasmparser_nostd..binary_reader..BinaryReaderError$GT$17h5ca5dcdd49e5cda9E.5452 $_ZN87_$LT$wasmparser_nostd..binary_reader..BinaryReaderError$u20$as$u20$core..fmt..Debug$GT$3fmt17h15348b4d267af42cE $_ZN81_$LT$fluentbase_rwasm..memory..error..MemoryError$u20$as$u20$core..fmt..Debug$GT$3fmt17h2e703f99d9c9734fE $_ZN65_$LT$smallvec..CollectionAllocErr$u20$as$u20$core..fmt..Debug$GT$3fmt17hf4dd6ff6e970dd7eE $_ZN4core3ptr24drop_in_place$LT$u16$GT$17h2444dd8b1c271c33E $_ZN4core3fmt3num50_$LT$impl$u20$core..fmt..Debug$u20$for$u20$u16$GT$3fmt17he1d1648e3a4a0cd2E.567 $_ZN4core3ptr110drop_in_place$LT$fluentbase_rwasm..module..init_expr..ConstExpr..new..expr_op..$u7b$$u7b$closure$u7d$$u7d$$GT$17h47244f2736d6791eE $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17h770f133f7f829612E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h87814910879c762eE $_ZN4core3ptr110drop_in_place$LT$fluentbase_rwasm..module..init_expr..ConstExpr..new..expr_op..$u7b$$u7b$closure$u7d$$u7d$$GT$17h2431e47218634f8eE $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17hc75f69d006a5a9a2E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h04cceb86a40843f7E $_ZN4core3ptr110drop_in_place$LT$fluentbase_rwasm..module..init_expr..ConstExpr..new..expr_op..$u7b$$u7b$closure$u7d$$u7d$$GT$17h0cd53ce4d98222a5E $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17hb0d5c7cb15e82b86E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h50efcb713b0199c1E $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17h4ebb97b736b2e27aE $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h534a786650a84eeaE $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17h23034e6e36c26e91E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17hb4aed9638d2768b8E $_ZN4core3ptr110drop_in_place$LT$fluentbase_rwasm..module..init_expr..ConstExpr..new..expr_op..$u7b$$u7b$closure$u7d$$u7d$$GT$17hfe111f3563a2902dE $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17h419a844e997b62adE $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h33f36171edfeb2ffE $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17hd8fe7680303491d1E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h150d6478288a4d30E $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17hca65adb5402e8512E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h5fdac44d97dc02b2E $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17h6bb2434d21c45f9cE $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17ha97bbddcb8b24352E $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17h44a5b75cec1dd34aE $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17he3290be8b91b013aE $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17h2033beaa14bb3abeE $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17hb2c118981cb34b14E $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17h37cd7dfb6116b124E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17hc43bd681fbcf75d3E $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17he790ef86e9cdd116E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h0373946f6ea24611E $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17h0d3b0279fe66f8c2E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h739f6c28043a549bE $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17h4823444e4d933326E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h5020084ff2a8e404E $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17ha6e8c5132d2354d3E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17hb67f4d59614e438eE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h8251ef3c8c906dd7E $_ZN75_$LT$fluentbase_rwasm..common..units..Pages$u20$as$u20$core..fmt..Debug$GT$3fmt17hba529bb72e732a73E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h1462a8a28a67b603E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hcded1be544c4aac7E $_ZN4core3ptr84drop_in_place$LT$fluentbase_rwasm..engine..func_builder..error..TranslationError$GT$17h9d0a0810721f7dcdE $_ZN100_$LT$fluentbase_rwasm..engine..func_builder..error..TranslationError$u20$as$u20$core..fmt..Debug$GT$3fmt17h96ff8fc5c68b28b6E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h85111fe676aefc2cE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hd38a85eae038d144E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hcd7cef210f28e98aE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17ha59185a1db0116acE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h01f85bcebc35b952E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hf65fb77b2bac6df7E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h6f9459bd7f9f6a63E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h7154731de473184aE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h3ff1f25e516b2e20E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hdd4b3b67dea99c47E $_ZN67_$LT$core..array..TryFromSliceError$u20$as$u20$core..fmt..Debug$GT$3fmt17he5e2cbbdcece48a3E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h2ee42f4c7575d25fE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h0631c37df40659fbE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hb88e67e03298087cE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h4ab5ffd1f3166550E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hb8b6b1c0a2d89ddcE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h2841ffc4679cac30E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hbe566b5779e0ffcbE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hee4df7813c65f50cE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h1a0f7b756d136927E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h31c27bce48677cdbE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hc8c804f0ac8675e6E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h2a20bddd4689ac12E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h9a6528628bfeada2E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h7ade57ba839415c4E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h0de22b13c00d9ee6E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h903bcc894ae2ffc4E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h6930ce5da4b25d7aE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h983537f07a88c4dcE $_ZN93_$LT$fluentbase_rwasm..module..compile..block_type..BlockType$u20$as$u20$core..fmt..Debug$GT$3fmt17hf36614dbceb3e1b4E $_ZN93_$LT$fluentbase_rwasm..engine..func_builder..labels..LabelRef$u20$as$u20$core..fmt..Debug$GT$3fmt17hcd9ac392b3ae08aaE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h69322be93b1dcf99E $_ZN66_$LT$core..option..Option$LT$T$GT$$u20$as$u20$core..fmt..Debug$GT$3fmt17h6b56882c30d81bc6E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h94f90ed17e89155dE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hebb24a5d5b6476a8E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h43594b5f833450b9E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h78582720a6c31dd7E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hdc7b61eddafbb0a5E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h07de9e4cd7abe481E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h1164e5a05700ab4cE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h18aba3079f44bc05E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hbf0639792b657acbE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h0332c6f353ae883dE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hc9e288f491eff13fE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h94fa3d9f291b2763E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h5db96ca657ba41d0E $_ZN67_$LT$fluentbase_rwasm..table..Table$u20$as$u20$core..fmt..Debug$GT$3fmt17ha462d494cb299385E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h06d2e16b376d8e88E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h207c710fe24f4041E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h6734ff1bb23c369aE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h7887dcf2e0344f2bE $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$9write_str17h4d1ead8739e6c8adE $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$10write_char17h2cc20a3c214c076cE $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$9write_fmt17hc40e3dc85424fc75E $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$9write_str17h6628f765388c9c17E $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$10write_char17hedcce231676d3707E $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$9write_fmt17h1243b4083ad1aad5E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hfa5bff4d2ad59a88E $_ZN63_$LT$core..cell..BorrowMutError$u20$as$u20$core..fmt..Debug$GT$3fmt17hde2aa1552a25e309E $_ZN4core3ptr88drop_in_place$LT$std..io..Write..write_fmt..Adapter$LT$alloc..vec..Vec$LT$u8$GT$$GT$$GT$17h01b2981f1023ad7fE $_ZN80_$LT$std..io..Write..write_fmt..Adapter$LT$T$GT$$u20$as$u20$core..fmt..Write$GT$9write_str17h375f1d6863bea9dfE $_ZN4core3fmt5Write10write_char17hd71eb2731f297961E $_ZN4core3fmt5Write9write_fmt17hc4e2b832a029c163E $_ZN4core3ptr42drop_in_place$LT$alloc..string..String$GT$17h49fac70a89c8c30cE $_ZN36_$LT$T$u20$as$u20$core..any..Any$GT$7type_id17hfbfcc10b911f623dE $_ZN36_$LT$T$u20$as$u20$core..any..Any$GT$7type_id17h6cdc1f693501c006E $_ZN93_$LT$std..panicking..begin_panic_handler..StrPanicPayload$u20$as$u20$core..panic..BoxMeUp$GT$8take_box17h89b8f045fe024eb5E $_ZN93_$LT$std..panicking..begin_panic_handler..StrPanicPayload$u20$as$u20$core..panic..BoxMeUp$GT$3get17hb0d6691f54ae256cE $_ZN4core3ptr70drop_in_place$LT$std..panicking..begin_panic_handler..PanicPayload$GT$17h66ed513008285e98E $_ZN90_$LT$std..panicking..begin_panic_handler..PanicPayload$u20$as$u20$core..panic..BoxMeUp$GT$8take_box17hf8ca4087c5cdafbfE $_ZN90_$LT$std..panicking..begin_panic_handler..PanicPayload$u20$as$u20$core..panic..BoxMeUp$GT$3get17he5a4beffc7925bdeE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h7257084280835fc8E $_ZN4core3ptr42drop_in_place$LT$alloc..string..String$GT$17h64a83d6cb3b7cae2E $_ZN58_$LT$alloc..string..String$u20$as$u20$core..fmt..Debug$GT$3fmt17hf57a9c5ba89bd59dE.3359 $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h0f7921b565f3baafE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17he481a460f6324a62E $_ZN4core3ptr47drop_in_place$LT$alloc..vec..Vec$LT$u32$GT$$GT$17hc592a26d50f7854aE.5451 $_ZN65_$LT$alloc..vec..Vec$LT$T$C$A$GT$$u20$as$u20$core..fmt..Debug$GT$3fmt17h33b2bc5fb09ecaa8E $_ZN82_$LT$wasmparser_nostd..binary_reader..BinaryReader$u20$as$u20$core..fmt..Debug$GT$3fmt17ha328d281f21157b3E $_ZN4core3fmt3num49_$LT$impl$u20$core..fmt..Debug$u20$for$u20$u8$GT$3fmt17h6f7346381c3d74d8E.5498 $_ZN4core3fmt3num50_$LT$impl$u20$core..fmt..Debug$u20$for$u20$u64$GT$3fmt17h9b3b782a1f7c3209E.5468 $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h26036f2a0cbf1dd0E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h1b51d21d2f2c5abaE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17ha751b59a165372ebE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h25cdf13de67b93b7E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h882a0c08a0154cc5E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hcafe9fb87f5eefaaE $_ZN87_$LT$wasmparser_nostd..readers..core..operators..MemArg$u20$as$u20$core..fmt..Debug$GT$3fmt17h13611fcbf39abe22E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h2d7fc9860916f279E $_ZN84_$LT$wasmparser_nostd..readers..core..types..TagKind$u20$as$u20$core..fmt..Debug$GT$3fmt17hca510b8fa27a0672E)
+  (elem (;0;) (i32.const 1) func $_ZN44_$LT$$RF$T$u20$as$u20$core..fmt..Display$GT$3fmt17h877a7c1d230460c7E $_ZN4core3fmt3num53_$LT$impl$u20$core..fmt..LowerHex$u20$for$u20$i32$GT$3fmt17h7deb2856a5af6ac0E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h5331b029e38a6158E $_ZN44_$LT$$RF$T$u20$as$u20$core..fmt..Display$GT$3fmt17h73298a5d984f734aE $_ZN4core3fmt3num3imp52_$LT$impl$u20$core..fmt..Display$u20$for$u20$u32$GT$3fmt17hb532b6af61ea84c6E $_ZN84_$LT$fluentbase_rwasm..engine..bytecode..Instruction$u20$as$u20$core..fmt..Debug$GT$3fmt17hcdf4888e5664d307E $_ZN4core3ops8function6FnOnce9call_once17h90971cac2399ed02E $_ZN59_$LT$core..fmt..Arguments$u20$as$u20$core..fmt..Display$GT$3fmt17h5859610c1c7a8f0eE $_ZN71_$LT$core..ops..range..Range$LT$Idx$GT$$u20$as$u20$core..fmt..Debug$GT$3fmt17h50562532df03b17dE $_ZN41_$LT$char$u20$as$u20$core..fmt..Debug$GT$3fmt17he26b93cb6bcd81ebE $_ZN4core3fmt3num50_$LT$impl$u20$core..fmt..Debug$u20$for$u20$u32$GT$3fmt17h8c375734d63ded91E $_ZN69_$LT$core..num..nonzero..NonZeroUsize$u20$as$u20$core..fmt..Debug$GT$3fmt17hf44c327346207a34E $_ZN89_$LT$wasmparser_nostd..binary_reader..BinaryReaderError$u20$as$u20$core..fmt..Display$GT$3fmt17h10b0d5ff769e414fE $_ZN60_$LT$alloc..string..String$u20$as$u20$core..fmt..Display$GT$3fmt17h4d07e1d5e6224d2fE.3327 $_ZN16fluentbase_rwasm6common7untyped12UntypedValue7i32_add17h85e8ef7c2f251f7bE $_ZN16fluentbase_rwasm6common7untyped12UntypedValue7i32_sub17h07bbe0163253ae05E $_ZN16fluentbase_rwasm6common7untyped12UntypedValue7i32_mul17h2a47645ff3c901d5E $_ZN16fluentbase_rwasm6common7untyped12UntypedValue7i64_add17hed24f834bee71f48E $_ZN16fluentbase_rwasm6common7untyped12UntypedValue7i64_sub17ha54ae5b79a6300f2E $_ZN16fluentbase_rwasm6common7untyped12UntypedValue7i64_mul17ha98b968fe0fe23f8E $_ZN84_$LT$wasmparser_nostd..readers..core..types..ValType$u20$as$u20$core..fmt..Debug$GT$3fmt17h54f8f0bd19b95b74E $_ZN89_$LT$wasmparser_nostd..readers..core..operators..Operator$u20$as$u20$core..fmt..Debug$GT$3fmt17h7d6bdbaeb02d8f0dE $_ZN104_$LT$fluentbase_rwasm..engine..func_builder..control_frame..ControlFrame$u20$as$u20$core..fmt..Debug$GT$3fmt17hb16938f16bc18819E $_ZN4core3fmt3num52_$LT$impl$u20$core..fmt..LowerHex$u20$for$u20$i8$GT$3fmt17hf89671d1cb0cf6d2E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction10I64Store3217hef27eaf11b474ddeE $_ZN16fluentbase_rwasm6engine8bytecode11Instruction10I64Store1617he3bcf7407b8799b6E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction9I64Store817hcdaf9b9856677e14E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction10I32Store1617ha1aa4484c32c585cE $_ZN16fluentbase_rwasm6engine8bytecode11Instruction9I32Store817hf9c24998538b1f9dE $_ZN16fluentbase_rwasm6engine8bytecode11Instruction8F64Store17hbd97761e5b85ad94E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction8F32Store17h5ba350c66c9abafcE $_ZN16fluentbase_rwasm6engine8bytecode11Instruction8I64Store17h0218d45f567dc7d8E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction8I32Store17he819658f5376226aE $_ZN16fluentbase_rwasm6engine8bytecode11Instruction10I64Load32U17h63a8890aa3a19b82E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction10I64Load32S17h1b3cfd45de2b5530E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction10I64Load16U17he15fe3f951d4b0aaE $_ZN16fluentbase_rwasm6engine8bytecode11Instruction10I64Load16S17h72052442528cc288E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction9I64Load8U17h3761679f57a922a5E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction9I64Load8S17h96c6c149adc684aeE $_ZN16fluentbase_rwasm6engine8bytecode11Instruction10I32Load16U17hb3b823021a1e2b34E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction10I32Load16S17h19db67c5ed273fa1E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction9I32Load8U17h52b21fe7808c0bfaE $_ZN16fluentbase_rwasm6engine8bytecode11Instruction9I32Load8S17hc7f66425224a4d3eE $_ZN16fluentbase_rwasm6engine8bytecode11Instruction7F64Load17hef2108b4236dcbf6E $_ZN16fluentbase_rwasm6engine8bytecode11Instruction7F32Load17h41d7489ec8fecc0aE $_ZN16fluentbase_rwasm6engine8bytecode11Instruction7I64Load17h1537fc995b57d5dfE $_ZN16fluentbase_rwasm6engine8bytecode11Instruction7I32Load17h421542d3e61bd257E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hde3d175a33b888d2E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hfff36a16fcf43a1eE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h0485655b723bf0cbE $_ZN97_$LT$fluentbase_rwasm..engine..func_builder..labels..LabelError$u20$as$u20$core..fmt..Display$GT$3fmt17hd1cb905d672f477cE $_ZN91_$LT$fluentbase_rwasm..engine..func_types..DedupFuncTypeIdx$u20$as$u20$core..fmt..Debug$GT$3fmt17h52a05bab7f87a69aE $_ZN4core3fmt3num53_$LT$impl$u20$core..fmt..LowerHex$u20$for$u20$i16$GT$3fmt17h7da65d576e0b4517E $_ZN44_$LT$$RF$T$u20$as$u20$core..fmt..Display$GT$3fmt17h90d879b6b355cb5dE $_ZN4core3fmt3num3imp51_$LT$impl$u20$core..fmt..Display$u20$for$u20$u8$GT$3fmt17habb34022be370eebE $_ZN85_$LT$fluentbase_rwasm..engine..code_map..CompiledFunc$u20$as$u20$core..fmt..Debug$GT$3fmt17ha46c3401cc62b9f2E $_ZN78_$LT$fluentbase_rwasm..module..export..FuncIdx$u20$as$u20$core..fmt..Debug$GT$3fmt17h305cfec09c8af139E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hbe53a6a68fbd5d74E $_ZN84_$LT$wasmparser_nostd..readers..core..types..TagType$u20$as$u20$core..fmt..Debug$GT$3fmt17h0a3f4cf1aec871cbE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h74238fe4e67ee822E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hcfefae2eaeeac9a1E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hbc6dd3140d0428c5E $_ZN122_$LT$fluentbase_rwasm..module..init_expr..EmptyEvalContext$u20$as$u20$fluentbase_rwasm..module..init_expr..EvalContext$GT$10get_global17h6a639a7a1f2879a4E $_ZN122_$LT$fluentbase_rwasm..module..init_expr..EmptyEvalContext$u20$as$u20$fluentbase_rwasm..module..init_expr..EvalContext$GT$8get_func17h8ff2d15a15e67a0aE $_ZN91_$LT$std..sys_common..backtrace.._print..DisplayBacktrace$u20$as$u20$core..fmt..Display$GT$3fmt17h9d856c42b1f0b606E $_ZN73_$LT$core..panic..panic_info..PanicInfo$u20$as$u20$core..fmt..Display$GT$3fmt17heb63b307975aab9bE $_ZN44_$LT$$RF$T$u20$as$u20$core..fmt..Display$GT$3fmt17h8ec977a2550a5599E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h664c987c1f87b153E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h9cb0f57543dc4a85E $_ZN4core3ptr69drop_in_place$LT$fluentbase_rwasm..rwasm..compiler..CompilerError$GT$17h75d08381bf469691E $_ZN85_$LT$fluentbase_rwasm..rwasm..compiler..CompilerError$u20$as$u20$core..fmt..Debug$GT$3fmt17h272cc55562e5ece0E $_ZN4core3ptr100drop_in_place$LT$$RF$mut$u20$std..io..Write..write_fmt..Adapter$LT$alloc..vec..Vec$LT$u8$GT$$GT$$GT$17hcca884dbe212a68eE $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$9write_str17hc63cf7a4351a90edE $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$10write_char17h03452706b2e1e633E $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$9write_fmt17h40f2987cbcece8e0E $_ZN4core3ptr29drop_in_place$LT$$LP$$RP$$GT$17hb7b82674310b60f9E $_ZN53_$LT$core..fmt..Error$u20$as$u20$core..fmt..Debug$GT$3fmt17ha0106608da9f6073E $_ZN69_$LT$core..alloc..layout..LayoutError$u20$as$u20$core..fmt..Debug$GT$3fmt17h4c31ec0950233153E $_ZN36_$LT$T$u20$as$u20$core..any..Any$GT$7type_id17h75f355e7afc1f399E $_ZN68_$LT$core..fmt..builders..PadAdapter$u20$as$u20$core..fmt..Write$GT$9write_str17he46dcc2882bc369aE $_ZN4core3fmt5Write10write_char17hc5093a55b20ddbecE $_ZN4core3fmt5Write9write_fmt17hcd4bde8c01647730E $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$9write_str17hcf272c41c4aa68c2E $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$10write_char17h3c5fe3d488800c2eE $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$9write_fmt17h754d45d31056e39fE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hbaf825ef505f53b3E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h25c20dcf0a0f6232E $_ZN4core3ptr51drop_in_place$LT$core..array..TryFromSliceError$GT$17h2748d70ab7142980E $_ZN4core3ptr103drop_in_place$LT$$RF$fluentbase_rwasm..engine..func_builder..control_frame..UnreachableControlFrame$GT$17h62cf7f57db8d4091E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hac759739d4e9df34E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hbce9c6f73669892dE $_ZN4core3ptr65drop_in_place$LT$fluentbase_rwasm..module..import..ImportName$GT$17hcb480b0dfd425f26E $_ZN81_$LT$fluentbase_rwasm..module..import..ImportName$u20$as$u20$core..fmt..Debug$GT$3fmt17hc9c18280877378adE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h3e769772eb321340E $_ZN4core3ptr68drop_in_place$LT$fluentbase_rwasm..instance..exports..ExternType$GT$17hbfed0511c70c5375E $_ZN84_$LT$fluentbase_rwasm..instance..exports..ExternType$u20$as$u20$core..fmt..Debug$GT$3fmt17hd070c7f3e52d4f00E $_ZN4core3ptr64drop_in_place$LT$fluentbase_rwasm..func..func_type..FuncType$GT$17h8827ad53f10f5c89E $_ZN80_$LT$fluentbase_rwasm..func..func_type..FuncType$u20$as$u20$core..fmt..Debug$GT$3fmt17h3e4fe70d8d0d90a2E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h3c55e6a4fd5a64ccE $_ZN71_$LT$fluentbase_rwasm..table..TableType$u20$as$u20$core..fmt..Debug$GT$3fmt17h0ee4c3d56ac9ea6cE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h4e33b9dbfaaf16e5E $_ZN73_$LT$fluentbase_rwasm..memory..MemoryType$u20$as$u20$core..fmt..Debug$GT$3fmt17heef8ca5bb99411adE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hd342f8fdecbc4efeE $_ZN4core3ptr23drop_in_place$LT$u8$GT$17h06ae203a70bb529aE.5503 $_ZN73_$LT$fluentbase_rwasm..global..GlobalType$u20$as$u20$core..fmt..Debug$GT$3fmt17hba2056af983471d7E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hf5bf3fbc43cd0dcfE $_ZN4core3ptr49drop_in_place$LT$alloc..boxed..Box$LT$str$GT$$GT$17h0c5d62837a6b62c9E $_ZN67_$LT$alloc..boxed..Box$LT$T$C$A$GT$$u20$as$u20$core..fmt..Debug$GT$3fmt17h725e25eda4aa4163E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h6376da446e25225bE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h0e0aa5505a4acaf8E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17ha957a4f94ebc09fdE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hbd5531ea5f372a5dE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h13f8666a51845819E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17heccd148e4d956b81E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hbc9e89b83dab2f82E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h8d72af4d9202cccbE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hd8f3b38f31ff825aE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h2f71d593f6c2c4c3E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h2ab65b11f722dfd5E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h3dd581afccaa33a1E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h5378efe0ab6884b0E $_ZN4core3fmt3num50_$LT$impl$u20$core..fmt..Debug$u20$for$u20$u32$GT$3fmt17h8c375734d63ded91E.1800 $_ZN79_$LT$fluentbase_rwasm..common..value..ValueType$u20$as$u20$core..fmt..Debug$GT$3fmt17he8ec6efbc8f33350E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h011dd716ef4ea870E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hf1450b704f1f4211E $_ZN70_$LT$fluentbase_rwasm..store..StoreIdx$u20$as$u20$core..fmt..Debug$GT$3fmt17hce3f98dc9a8e80f1E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hfe3c4056a083adb0E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h5b89e15eef31726dE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h4519c9d294601f30E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h75cca60301d07f71E $_ZN72_$LT$fluentbase_rwasm..engine..EngineIdx$u20$as$u20$core..fmt..Debug$GT$3fmt17h24a48d7f57be459bE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h09abc990edfe215aE $_ZN70_$LT$core..num..error..TryFromIntError$u20$as$u20$core..fmt..Debug$GT$3fmt17h8026f78c601eb471E $_ZN4core3ptr71drop_in_place$LT$wasmparser_nostd..binary_reader..BinaryReaderError$GT$17h5ca5dcdd49e5cda9E.5456 $_ZN87_$LT$wasmparser_nostd..binary_reader..BinaryReaderError$u20$as$u20$core..fmt..Debug$GT$3fmt17h15348b4d267af42cE $_ZN81_$LT$fluentbase_rwasm..memory..error..MemoryError$u20$as$u20$core..fmt..Debug$GT$3fmt17h2e703f99d9c9734fE $_ZN65_$LT$smallvec..CollectionAllocErr$u20$as$u20$core..fmt..Debug$GT$3fmt17hf4dd6ff6e970dd7eE $_ZN4core3ptr24drop_in_place$LT$u16$GT$17h2444dd8b1c271c33E $_ZN4core3fmt3num50_$LT$impl$u20$core..fmt..Debug$u20$for$u20$u16$GT$3fmt17he1d1648e3a4a0cd2E.567 $_ZN4core3ptr110drop_in_place$LT$fluentbase_rwasm..module..init_expr..ConstExpr..new..expr_op..$u7b$$u7b$closure$u7d$$u7d$$GT$17h47244f2736d6791eE $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17h770f133f7f829612E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h87814910879c762eE $_ZN4core3ptr110drop_in_place$LT$fluentbase_rwasm..module..init_expr..ConstExpr..new..expr_op..$u7b$$u7b$closure$u7d$$u7d$$GT$17h2431e47218634f8eE $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17hc75f69d006a5a9a2E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h04cceb86a40843f7E $_ZN4core3ptr110drop_in_place$LT$fluentbase_rwasm..module..init_expr..ConstExpr..new..expr_op..$u7b$$u7b$closure$u7d$$u7d$$GT$17h0cd53ce4d98222a5E $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17hb0d5c7cb15e82b86E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h50efcb713b0199c1E $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17h4ebb97b736b2e27aE $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h534a786650a84eeaE $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17h23034e6e36c26e91E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17hb4aed9638d2768b8E $_ZN4core3ptr110drop_in_place$LT$fluentbase_rwasm..module..init_expr..ConstExpr..new..expr_op..$u7b$$u7b$closure$u7d$$u7d$$GT$17hfe111f3563a2902dE $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17h419a844e997b62adE $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h33f36171edfeb2ffE $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17hd8fe7680303491d1E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h150d6478288a4d30E $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17hca65adb5402e8512E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h5fdac44d97dc02b2E $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17h6bb2434d21c45f9cE $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17ha97bbddcb8b24352E $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17h44a5b75cec1dd34aE $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17he3290be8b91b013aE $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17h2033beaa14bb3abeE $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17hb2c118981cb34b14E $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17h37cd7dfb6116b124E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17hc43bd681fbcf75d3E $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17he790ef86e9cdd116E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h0373946f6ea24611E $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17h0d3b0279fe66f8c2E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h739f6c28043a549bE $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17h4823444e4d933326E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17h5020084ff2a8e404E $_ZN4core3ops8function6FnOnce40call_once$u7b$$u7b$vtable.shim$u7d$$u7d$17ha6e8c5132d2354d3E $_ZN16fluentbase_rwasm6module9init_expr9ConstExpr3new7expr_op28_$u7b$$u7b$closure$u7d$$u7d$17hb67f4d59614e438eE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h8251ef3c8c906dd7E $_ZN75_$LT$fluentbase_rwasm..common..units..Pages$u20$as$u20$core..fmt..Debug$GT$3fmt17hba529bb72e732a73E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h1462a8a28a67b603E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hcded1be544c4aac7E $_ZN4core3ptr84drop_in_place$LT$fluentbase_rwasm..engine..func_builder..error..TranslationError$GT$17h9d0a0810721f7dcdE $_ZN100_$LT$fluentbase_rwasm..engine..func_builder..error..TranslationError$u20$as$u20$core..fmt..Debug$GT$3fmt17h96ff8fc5c68b28b6E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h85111fe676aefc2cE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hd38a85eae038d144E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hcd7cef210f28e98aE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17ha59185a1db0116acE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h01f85bcebc35b952E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hf65fb77b2bac6df7E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h6f9459bd7f9f6a63E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h7154731de473184aE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h3ff1f25e516b2e20E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hdd4b3b67dea99c47E $_ZN67_$LT$core..array..TryFromSliceError$u20$as$u20$core..fmt..Debug$GT$3fmt17he5e2cbbdcece48a3E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h2ee42f4c7575d25fE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h0631c37df40659fbE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hb88e67e03298087cE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h4ab5ffd1f3166550E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hb8b6b1c0a2d89ddcE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h2841ffc4679cac30E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hbe566b5779e0ffcbE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hee4df7813c65f50cE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h1a0f7b756d136927E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h31c27bce48677cdbE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hc8c804f0ac8675e6E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h2a20bddd4689ac12E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h9a6528628bfeada2E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h7ade57ba839415c4E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h0de22b13c00d9ee6E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h903bcc894ae2ffc4E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h6930ce5da4b25d7aE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h983537f07a88c4dcE $_ZN93_$LT$fluentbase_rwasm..module..compile..block_type..BlockType$u20$as$u20$core..fmt..Debug$GT$3fmt17hf36614dbceb3e1b4E $_ZN93_$LT$fluentbase_rwasm..engine..func_builder..labels..LabelRef$u20$as$u20$core..fmt..Debug$GT$3fmt17hcd9ac392b3ae08aaE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h69322be93b1dcf99E $_ZN66_$LT$core..option..Option$LT$T$GT$$u20$as$u20$core..fmt..Debug$GT$3fmt17h6b56882c30d81bc6E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h94f90ed17e89155dE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hebb24a5d5b6476a8E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h43594b5f833450b9E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h78582720a6c31dd7E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hdc7b61eddafbb0a5E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h07de9e4cd7abe481E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h1164e5a05700ab4cE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h18aba3079f44bc05E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hbf0639792b657acbE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h0332c6f353ae883dE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hc9e288f491eff13fE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h94fa3d9f291b2763E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h5db96ca657ba41d0E $_ZN67_$LT$fluentbase_rwasm..table..Table$u20$as$u20$core..fmt..Debug$GT$3fmt17ha462d494cb299385E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h06d2e16b376d8e88E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h207c710fe24f4041E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h6734ff1bb23c369aE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h7887dcf2e0344f2bE $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$9write_str17h4d1ead8739e6c8adE $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$10write_char17h2cc20a3c214c076cE $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$9write_fmt17hc40e3dc85424fc75E $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$9write_str17h6628f765388c9c17E $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$10write_char17hedcce231676d3707E $_ZN50_$LT$$RF$mut$u20$W$u20$as$u20$core..fmt..Write$GT$9write_fmt17h1243b4083ad1aad5E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hfa5bff4d2ad59a88E $_ZN63_$LT$core..cell..BorrowMutError$u20$as$u20$core..fmt..Debug$GT$3fmt17hde2aa1552a25e309E $_ZN4core3ptr88drop_in_place$LT$std..io..Write..write_fmt..Adapter$LT$alloc..vec..Vec$LT$u8$GT$$GT$$GT$17h01b2981f1023ad7fE $_ZN80_$LT$std..io..Write..write_fmt..Adapter$LT$T$GT$$u20$as$u20$core..fmt..Write$GT$9write_str17h375f1d6863bea9dfE $_ZN4core3fmt5Write10write_char17hd71eb2731f297961E $_ZN4core3fmt5Write9write_fmt17hc4e2b832a029c163E $_ZN4core3ptr42drop_in_place$LT$alloc..string..String$GT$17h49fac70a89c8c30cE $_ZN36_$LT$T$u20$as$u20$core..any..Any$GT$7type_id17hfbfcc10b911f623dE $_ZN36_$LT$T$u20$as$u20$core..any..Any$GT$7type_id17h6cdc1f693501c006E $_ZN93_$LT$std..panicking..begin_panic_handler..StrPanicPayload$u20$as$u20$core..panic..BoxMeUp$GT$8take_box17h89b8f045fe024eb5E $_ZN93_$LT$std..panicking..begin_panic_handler..StrPanicPayload$u20$as$u20$core..panic..BoxMeUp$GT$3get17hb0d6691f54ae256cE $_ZN4core3ptr70drop_in_place$LT$std..panicking..begin_panic_handler..PanicPayload$GT$17h66ed513008285e98E $_ZN90_$LT$std..panicking..begin_panic_handler..PanicPayload$u20$as$u20$core..panic..BoxMeUp$GT$8take_box17hf8ca4087c5cdafbfE $_ZN90_$LT$std..panicking..begin_panic_handler..PanicPayload$u20$as$u20$core..panic..BoxMeUp$GT$3get17he5a4beffc7925bdeE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h7257084280835fc8E $_ZN4core3ptr42drop_in_place$LT$alloc..string..String$GT$17h64a83d6cb3b7cae2E $_ZN58_$LT$alloc..string..String$u20$as$u20$core..fmt..Debug$GT$3fmt17hf57a9c5ba89bd59dE.3363 $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h0f7921b565f3baafE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17he481a460f6324a62E $_ZN4core3ptr47drop_in_place$LT$alloc..vec..Vec$LT$u32$GT$$GT$17hc592a26d50f7854aE.5455 $_ZN65_$LT$alloc..vec..Vec$LT$T$C$A$GT$$u20$as$u20$core..fmt..Debug$GT$3fmt17h33b2bc5fb09ecaa8E $_ZN82_$LT$wasmparser_nostd..binary_reader..BinaryReader$u20$as$u20$core..fmt..Debug$GT$3fmt17ha328d281f21157b3E $_ZN4core3fmt3num49_$LT$impl$u20$core..fmt..Debug$u20$for$u20$u8$GT$3fmt17h6f7346381c3d74d8E.5502 $_ZN4core3fmt3num50_$LT$impl$u20$core..fmt..Debug$u20$for$u20$u64$GT$3fmt17h9b3b782a1f7c3209E.5472 $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h26036f2a0cbf1dd0E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h1b51d21d2f2c5abaE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17ha751b59a165372ebE $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h25cdf13de67b93b7E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h882a0c08a0154cc5E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17hcafe9fb87f5eefaaE $_ZN87_$LT$wasmparser_nostd..readers..core..operators..MemArg$u20$as$u20$core..fmt..Debug$GT$3fmt17h13611fcbf39abe22E $_ZN42_$LT$$RF$T$u20$as$u20$core..fmt..Debug$GT$3fmt17h2d7fc9860916f279E $_ZN84_$LT$wasmparser_nostd..readers..core..types..TagKind$u20$as$u20$core..fmt..Debug$GT$3fmt17hca510b8fa27a0672E)
   (data $.rodata (i32.const 1048576) "F\00\00\004\00\00\00\04\00\00\00G\00\00\00runtime/examples/src/rwasm.rs\00\00\00\10\00\10\00\1d\00\00\00\07\00\00\006\00\00\00\10\00\10\00\1d\00\00\00\08\00\00\00.\00\00\00H\00\00\00\04\00\00\00\04\00\00\00I\00\00\00J\00\00\00K\00\00\00library/alloc/src/raw_vec.rsh\00\10\00\1c\00\00\00\16\02\00\00\05\00\00\00a formatting trait implementation returned an error\00L\00\00\00\00\00\00\00\01\00\00\00M\00\00\00library/alloc/src/fmt.rs\d8\00\10\00\18\00\00\00b\02\00\00 \00\00\00L\00\00\00\00\00\00\00\01\00\00\00N\00\00\00library/alloc/src/sync.rs\00\00\00\10\01\10\00\19\00\00\00n\01\00\002\00\00\00 (1 << \000w\10\00\00\00\00\00<\01\10\00\07\00\00\00\e2Y\10\00\01\00\00\00library/core/src/fmt/mod.rs\00\0a\1a\10\00\02\00\00\00BorrowMutError[\000w\10\00\00\00\00\00\f4v\10\00\01\00\00\00\f4v\10\00\01\00\00\00panicked at L\00\00\00\00\00\00\00\01\00\00\00O\00\00\00index out of bounds: the len is  but the index is \00\00\c4\01\10\00 \00\00\00\e4\01\10\00\12\00\00\00==!=assertion `left  right` failed\0a  left: \0a right: \0c\02\10\00\10\00\00\00\1c\02\10\00\17\00\00\003\02\10\00\09\00\00\00 right` failed: \0a  left: \00\00\00\0c\02\10\00\10\00\00\00T\02\10\00\10\00\00\00d\02\10\00\09\00\00\003\02\10\00\09\00\00\00: \00\000w\10\00\00\00\00\00\90\02\10\00\02\00\00\00H\00\00\00\0c\00\00\00\04\00\00\00P\00\00\00Q\00\00\00R\00\00\00     {  {\0a,\0a} }((\0a,library/core/src/fmt/num.rs\00\00\cf\02\10\00\1b\00\00\00i\00\00\00\17\00\00\000x00010203040506070809101112131415161718192021222324252627282930313233343536373839404142434445464748495051525354555657585960616263646566676869707172737475767778798081828384858687888990919293949596979899\00\00H\00\00\00\04\00\00\00\04\00\00\00S\00\00\00T\00\00\00U\00\00\00\5c\01\10\00\1b\00\00\005\01\00\00\0d\00\00\00H\00\00\00\08\00\00\00\04\00\00\00\03\00\00\00falsetrue\00\00\00\5c\01\10\00\1b\00\00\00\1b\09\00\00\1a\00\00\00\5c\01\10\00\1b\00\00\00\14\09\00\00\22\00\00\00()range start index  out of range for slice of length \00\00.\04\10\00\12\00\00\00@\04\10\00\22\00\00\00range end index t\04\10\00\10\00\00\00@\04\10\00\22\00\00\00slice index starts at  but ends at \00\94\04\10\00\16\00\00\00\aa\04\10\00\0d\00\00\00source slice length () does not match destination slice length (\c8\04\10\00\15\00\00\00\dd\04\10\00+\00\00\00\e2Y\10\00\01\00\00\00\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\03\03\03\03\03\03\03\03\03\03\03\03\03\03\03\03\04\04\04\04\04\00\00\00\00\00\00\00\00\00\00\00[...]byte index  is not a char boundary; it is inside  (bytes ) of `%\06\10\00\0b\00\00\000\06\10\00&\00\00\00V\06\10\00\08\00\00\00^\06\10\00\06\00\00\00.`\10\00\01\00\00\00begin <= end ( <= ) when slicing `\00\00\8c\06\10\00\0e\00\00\00\9a\06\10\00\04\00\00\00\9e\06\10\00\10\00\00\00.`\10\00\01\00\00\00 is out of bounds of `\00\00%\06\10\00\0b\00\00\00\d0\06\10\00\16\00\00\00.`\10\00\01\00\00\00library/core/src/str/mod.rs\00\00\07\10\00\1b\00\00\00\03\01\00\00,\00\00\00library/core/src/unicode/printable.rs\00\00\00,\07\10\00%\00\00\00\1a\00\00\006\00\00\00,\07\10\00%\00\00\00\0a\00\00\00+\00\00\00\00\06\01\01\03\01\04\02\05\07\07\02\08\08\09\02\0a\05\0b\02\0e\04\10\01\11\02\12\05\13\11\14\01\15\02\17\02\19\0d\1c\05\1d\08\1f\01$\01j\04k\02\af\03\b1\02\bc\02\cf\02\d1\02\d4\0c\d5\09\d6\02\d7\02\da\01\e0\05\e1\02\e7\04\e8\02\ee \f0\04\f8\02\fa\03\fb\01\0c';>NO\8f\9e\9e\9f{\8b\93\96\a2\b2\ba\86\b1\06\07\096=>V\f3\d0\d1\04\14\1867VW\7f\aa\ae\af\bd5\e0\12\87\89\8e\9e\04\0d\0e\11\12)14:EFIJNOde\5c\b6\b7\1b\1c\07\08\0a\0b\14\1769:\a8\a9\d8\d9\097\90\91\a8\07\0a;>fi\8f\92\11o_\bf\ee\efZb\f4\fc\ffST\9a\9b./'(U\9d\a0\a1\a3\a4\a7\a8\ad\ba\bc\c4\06\0b\0c\15\1d:?EQ\a6\a7\cc\cd\a0\07\19\1a\22%>?\e7\ec\ef\ff\c5\c6\04 #%&(38:HJLPSUVXZ\5c^`cefksx}\7f\8a\a4\aa\af\b0\c0\d0\ae\afno\be\93^\22{\05\03\04-\03f\03\01/.\80\82\1d\031\0f\1c\04$\09\1e\05+\05D\04\0e*\80\aa\06$\04$\04(\084\0bNC\817\09\16\0a\08\18;E9\03c\08\090\16\05!\03\1b\05\01@8\04K\05/\04\0a\07\09\07@ '\04\0c\096\03:\05\1a\07\04\0c\07PI73\0d3\07.\08\0a\81&RK+\08*\16\1a&\1c\14\17\09N\04$\09D\0d\19\07\0a\06H\08'\09u\0bB>*\06;\05\0a\06Q\06\01\05\10\03\05\80\8bb\1eH\08\0a\80\a6^\22E\0b\0a\06\0d\13:\06\0a6,\04\17\80\b9<dS\0cH\09\0aFE\1bH\08S\0dI\07\0a\80\f6F\0a\1d\03GI7\03\0e\08\0a\069\07\0a\816\19\07;\03\1cV\01\0f2\0d\83\9bfu\0b\80\c4\8aLc\0d\840\10\16\8f\aa\82G\a1\b9\829\07*\04\5c\06&\0aF\0a(\05\13\82\b0[eK\049\07\11@\05\0b\02\0e\97\f8\08\84\d6*\09\a2\e7\813\0f\01\1d\06\0e\04\08\81\8c\89\04k\05\0d\03\09\07\10\92`G\09t<\80\f6\0as\08p\15Fz\14\0c\14\0cW\09\19\80\87\81G\03\85B\0f\15\84P\1f\06\06\80\d5+\05>!\01p-\03\1a\04\02\81@\1f\11:\05\01\81\d0*\82\e6\80\f7)L\04\0a\04\02\83\11DL=\80\c2<\06\01\04U\05\1b4\02\81\0e,\04d\0cV\0a\80\ae8\1d\0d,\04\09\07\02\0e\06\80\9a\83\d8\04\11\03\0d\03w\04_\06\0c\04\01\0f\0c\048\08\0a\06(\08\22N\81T\0c\1d\03\09\076\08\0e\04\09\07\09\07\80\cb%\0a\84\06\00\01\03\05\05\06\06\02\07\06\08\07\09\11\0a\1c\0b\19\0c\1a\0d\10\0e\0c\0f\04\10\03\12\12\13\09\16\01\17\04\18\01\19\03\1a\07\1b\01\1c\02\1f\16 \03+\03-\0b.\010\031\022\01\a7\02\a9\02\aa\04\ab\08\fa\02\fb\05\fd\02\fe\03\ff\09\adxy\8b\8d\a20WX\8b\8c\90\1c\dd\0e\0fKL\fb\fc./?\5c]_\e2\84\8d\8e\91\92\a9\b1\ba\bb\c5\c6\c9\ca\de\e4\e5\ff\00\04\11\12)147:;=IJ]\84\8e\92\a9\b1\b4\ba\bb\c6\ca\ce\cf\e4\e5\00\04\0d\0e\11\12)14:;EFIJ^de\84\91\9b\9d\c9\ce\cf\0d\11):;EIW[\5c^_de\8d\91\a9\b4\ba\bb\c5\c9\df\e4\e5\f0\0d\11EIde\80\84\b2\bc\be\bf\d5\d7\f0\f1\83\85\8b\a4\a6\be\bf\c5\c7\cf\da\dbH\98\bd\cd\c6\ce\cfINOWY^_\89\8e\8f\b1\b6\b7\bf\c1\c6\c7\d7\11\16\17[\5c\f6\f7\fe\ff\80mq\de\df\0e\1fno\1c\1d_}~\ae\af\7f\bb\bc\16\17\1e\1fFGNOXZ\5c^~\7f\b5\c5\d4\d5\dc\f0\f1\f5rs\8ftu\96&./\a7\af\b7\bf\c7\cf\d7\df\9a@\97\980\8f\1f\d2\d4\ce\ffNOZ[\07\08\0f\10'/\ee\efno7=?BE\90\91Sgu\c8\c9\d0\d1\d8\d9\e7\fe\ff\00 _\22\82\df\04\82D\08\1b\04\06\11\81\ac\0e\80\ab\05\1f\09\81\1b\03\19\08\01\04/\044\04\07\03\01\07\06\07\11\0aP\0f\12\07U\07\03\04\1c\0a\09\03\08\03\07\03\02\03\03\03\0c\04\05\03\0b\06\01\0e\15\05N\07\1b\07W\07\02\06\17\0cP\04C\03-\03\01\04\11\06\0f\0c:\04\1d%_ m\04j%\80\c8\05\82\b0\03\1a\06\82\fd\03Y\07\16\09\18\09\14\0c\14\0cj\06\0a\06\1a\06Y\07+\05F\0a,\04\0c\04\01\031\0b,\04\1a\06\0b\03\80\ac\06\0a\06/1M\03\80\a4\08<\03\0f\03<\078\08+\05\82\ff\11\18\08/\11-\03!\0f!\0f\80\8c\04\82\97\19\0b\15\88\94\05/\05;\07\02\0e\18\09\80\be\22t\0c\80\d6\1a\0c\05\80\ff\05\80\df\0c\f2\9d\037\09\81\5c\14\80\b8\08\80\cb\05\0a\18;\03\0a\068\08F\08\0c\06t\0b\1e\03Z\04Y\09\80\83\18\1c\0a\16\09L\04\80\8a\06\ab\a4\0c\17\041\a1\04\81\da&\07\0c\05\05\80\a6\10\81\f5\07\01 *\06L\04\80\8d\04\80\be\03\1b\03\0f\0dlibrary/core/src/unicode/unicode_data.rs\f0\0c\10\00(\00\00\00P\00\00\00(\00\00\00\f0\0c\10\00(\00\00\00\5c\00\00\00\16\00\00\000123456789abcdeflibrary/core/src/escape.rs\5cu{\00\00\00H\0d\10\00\1a\00\00\00b\00\00\00#\00\00\00TryFromIntError\00H\00\00\00\04\00\00\00\04\00\00\00V\00\00\00TryFromSliceError\00\00\00H\00\00\00\04\00\00\00\04\00\00\00\0b\00\00\00Error\00\00\00\00\03\00\00\83\04 \00\91\05`\00]\13\a0\00\12\17 \1f\0c `\1f\ef,\a0+*0 ,o\a6\e0,\02\a8`-\1e\fb`.\00\fe 6\9e\ff`6\fd\01\e16\01\0a!7$\0d\e17\ab\0ea9/\18\a190\1caH\f3\1e\a1L@4aP\f0j\a1QOo!R\9d\bc\a1R\00\cfaSe\d1\a1S\00\da!T\00\e0\e1U\ae\e2aW\ec\e4!Y\d0\e8\a1Y \00\eeY\f0\01\7fZ\00p\00\07\00-\01\01\01\02\01\02\01\01H\0b0\15\10\01e\07\02\06\02\02\01\04#\01\1e\1b[\0b:\09\09\01\18\04\01\09\01\03\01\05+\03<\08*\18\01 7\01\01\01\04\08\04\01\03\07\0a\02\1d\01:\01\01\01\02\04\08\01\09\01\0a\02\1a\01\02\029\01\04\02\04\02\02\03\03\01\1e\02\03\01\0b\029\01\04\05\01\02\04\01\14\02\16\06\01\01:\01\01\02\01\04\08\01\07\03\0a\02\1e\01;\01\01\01\0c\01\09\01(\01\03\017\01\01\03\05\03\01\04\07\02\0b\02\1d\01:\01\02\01\02\01\03\01\05\02\07\02\0b\02\1c\029\02\01\01\02\04\08\01\09\01\0a\02\1d\01H\01\04\01\02\03\01\01\08\01Q\01\02\07\0c\08b\01\02\09\0b\07I\02\1b\01\01\01\01\017\0e\01\05\01\02\05\0b\01$\09\01f\04\01\06\01\02\02\02\19\02\04\03\10\04\0d\01\02\02\06\01\0f\01\00\03\00\03\1d\02\1e\02\1e\02@\02\01\07\08\01\02\0b\09\01-\03\01\01u\02\22\01v\03\04\02\09\01\06\03\db\02\02\01:\01\01\07\01\01\01\01\02\08\06\0a\02\010\1f1\040\07\01\01\05\01(\09\0c\02 \04\02\02\01\038\01\01\02\03\01\01\03:\08\02\02\98\03\01\0d\01\07\04\01\06\01\03\02\c6@\00\01\c3!\00\03\8d\01` \00\06i\02\00\04\01\0a \02P\02\00\01\03\01\04\01\19\02\05\01\97\02\1a\12\0d\01&\08\19\0b.\030\01\02\04\02\02'\01C\06\02\02\02\02\0c\01\08\01/\013\01\01\03\02\02\05\02\01\01*\02\08\01\ee\01\02\01\04\01\00\01\00\10\10\10\00\02\00\01\e2\01\95\05\00\03\01\02\05\04(\03\04\01\a5\02\00\04\00\02P\03F\0b1\04{\016\0f)\01\02\02\0a\031\04\02\02\07\01=\03$\05\01\08>\01\0c\024\09\0a\04\02\01_\03\02\01\01\02\06\01\02\01\9d\01\03\08\15\029\02\01\01\01\01\16\01\0e\07\03\05\c3\08\02\03\01\01\17\01Q\01\02\06\01\01\02\01\01\02\01\02\eb\01\02\04\06\02\01\02\1b\02U\08\02\01\01\02j\01\01\01\02\06\01\01e\03\02\04\01\05\00\09\01\02\f5\01\0a\02\01\01\04\01\90\04\02\02\04\01 \0a(\06\02\04\08\01\09\06\02\03.\0d\01\02\00\07\01\06\01\01R\16\02\07\01\02\01\02z\06\03\01\01\02\01\07\01\01H\02\03\01\01\01\00\02\0b\024\05\05\01\01\01\00\01\06\0f\00\05;\07\00\01?\04Q\01\00\02\00.\02\17\00\01\01\03\04\05\08\08\02\07\1e\04\94\03\007\042\08\01\0e\01\16\05\01\0f\00\07\01\11\02\07\01\02\01\05d\01\a0\07\00\01=\04\00\04\00\07m\07\00`\80\f0\00Layoutsize\00\00\00H\00\00\00\04\00\00\00\04\00\00\00W\00\00\00LayoutErrorassertion failed: old_left_len >= count\00\00LN\10\00[\00\00\00\ca\05\00\00\0d\00\00\00assertion failed: len > 0\00\00\00LN\10\00[\00\00\00e\01\00\00\09\00\00\00assertion failed: mid <= self.len()\00X\00\00\00\00\00\00\00\01\00\00\00N\00\00\00params\00\00Y\00\00\00\08\00\00\00\04\00\00\00Z\00\00\00resultsrwasm/src/func/func_type.rs\00\00\ff\11\10\00\1b\00\00\00A\00\00\00\1d\00\00\00\ff\11\10\00\1b\00\00\00F\00\00\00\1d\00\00\00\ff\11\10\00\1b\00\00\00K\00\00\00\1d\00\00\00wasmi does not support the `exception-handling` Wasm proposal but found: \00\00\00L\12\10\00I\00\00\00rwasm/src/module/import.rs\00\00\a0\12\10\00\1a\00\00\00F\00\00\00\11\00\00\00DuplicateDefinitionimport_name\00\00Y\00\00\00\04\00\00\00\04\00\00\00[\00\00\00MissingDefinitionname\00\00\00\5c\00\00\00\10\00\00\00\04\00\00\00]\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00^\00\00\00InvalidTypeDefinition\00\00\00_\00\00\00\10\00\00\00\04\00\00\00`\00\00\00foundFuncTypeMismatch\00\00\00a\00\00\00\0c\00\00\00\04\00\00\00b\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00c\00\00\00InvalidTableSubtype\00Y\00\00\00\10\00\00\00\04\00\00\00d\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00e\00\00\00InvalidMemorySubtypeY\00\00\00\0c\00\00\00\04\00\00\00f\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00g\00\00\00GlobalTypeMismatch\00\00h\00\00\00\02\00\00\00\01\00\00\00i\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00j\00\00\00ImportName\00\00k\00\00\00\08\00\00\00\04\00\00\00l\00\00\00field\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00m\00\00\00\f8\22\10\00\11\00\00\00/rustc/cc66ad468955717ab92600c770da8c1601a4ff33/library/alloc/src/vec/spec_from_iter_nested.rs\00\00l\14\10\00^\00\00\00;\00\00\00\12\00\00\004k\10\00L\00\00\00\1a\0b\00\00\0d\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00n\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00D\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00=\00\00\00tried to pop control flow frame from empty control flow stackrwasm/src/engine/func_builder/control_stack.rs\00Y\15\10\00.\00\00\000\00\00\00\0e\00\00\00tried to exclusively peek the last control flow frame from an empty control flow stack\00\00Y\15\10\00.\00\00\005\00\00\00\1c\00\00\00tried to peek the -th control flow frame but there are only  control flow frames\00\16\10\00\12\00\00\00\12\16\10\00*\00\00\00<\16\10\00\14\00\00\00Y\15\10\00.\00\00\00H\00\00\00\11\00\00\00rwasm/src/module/builder.rs\00x\16\10\00\1b\00\00\00W\00\00\00\1d\00\00\00x\16\10\00\1b\00\00\00\5c\00\00\00\18\00\00\00x\16\10\00\1b\00\00\00a\00\00\00\19\00\00\00x\16\10\00\1b\00\00\00m\00\00\00%\00\00\00x\16\10\00\1b\00\00\00z\00\00\003\00\00\00tried to initialize module function types twice\00\e4\16\10\00/\00\00\00x\16\10\00\1b\00\00\00\a6\00\00\00\09\00\00\00x\16\10\00\1b\00\00\00\cb\00\00\004\00\00\00x\16\10\00\1b\00\00\00\fe\00\00\00,\00\00\00tried to initialize module function declarations twice\00\00L\17\10\006\00\00\00x\16\10\00\1b\00\00\00\f7\00\00\00\09\00\00\00tried to initialize module table declarations twice\00\9c\17\10\003\00\00\00x\16\10\00\1b\00\00\00\12\01\00\00\09\00\00\00tried to initialize module linear memory declarations twice\00\e8\17\10\00;\00\00\00x\16\10\00\1b\00\00\00+\01\00\00\09\00\00\00tried to initialize module global variable declarations twice\00\00\00<\18\10\00=\00\00\00x\16\10\00\1b\00\00\00N\01\00\00\09\00\00\00tried to initialize module export declarations twice\94\18\10\004\00\00\00x\16\10\00\1b\00\00\00z\01\00\00\09\00\00\00encountered multiple start functions: , \e0\18\10\00&\00\00\00\06\19\10\00\02\00\00\00x\16\10\00\1b\00\00\00\91\01\00\00\0d\00\00\00x\16\10\00\1b\00\00\00\a7\01\00\00\09\00\00\00tried to initialize module linear memory data segments twice8\19\10\00<\00\00\00x\16\10\00\1b\00\00\00\bc\01\00\00\09\00\00\00rwasm/src/module/parser.rs\00\00\8c\19\10\00\1a\00\00\00\94\00\00\001\00\00\00\8c\19\10\00\1a\00\00\00\e2\01\00\008\00\00\00wasmi does not support the `component-model` Wasm proposal: bytes[..]\00\00\00\c8\19\10\00B\00\00\00\0a\1a\10\00\02\00\00\00\0c\1a\10\00\01\00\00\00\8c\19\10\00\1a\00\00\00\0d\02\00\00\09\00\00\00reason\00\00Y\00\00\00\04\00\00\00\04\00\00\00o\00\00\00InstructionTrap\00Y\00\00\00\04\00\00\00\04\00\00\00p\00\00\00I32ExitMessage\00\00Y\00\00\00\04\00\00\00\04\00\00\00m\00\00\00HostY\00\00\00\04\00\00\00\04\00\00\00q\00\00\00UnreachableCodeReachedMemoryOutOfBoundsTableOutOfBoundsIndirectCallToNullIntegerDivisionByZeroIntegerOverflowBadConversionToIntegerStackOverflowBadSignatureGrowthOperationLimitedTranslationError\00\00Y\00\00\00\04\00\00\00\04\00\00\00r\00\00\00ValidateY\00\00\00\04\00\00\00\04\00\00\00s\00\00\00UnsupportedBlockTypeY\00\00\00\04\00\00\00\04\00\00\00t\00\00\00UnsupportedValueTypeY\00\00\00\04\00\00\00\04\00\00\00u\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00v\00\00\00BranchTableTargetsOutOfBoundsBranchOffsetOutOfBoundsBlockFuelOutOfBoundsConstRefOutOfBoundsRead\00Y\00\00\00\04\00\00\00\04\00\00\00w\00\00\00ParserTranslation\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00x\00\00\00assertion failed: new_height <= self.heightrwasm/src/engine/func_builder/value_stack.rs\00\a7\1c\10\00,\00\00\00T\00\00\00\09\00\00\00rwasm/src/table/mod.rsassertion failed: min <= max\00\00\e4\1c\10\00\16\00\00\00@\00\00\00\0d\00\00\00UntypedValuebitsY\00\00\00\04\00\00\00\04\00\00\00y\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00z\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00D\00\00\00TableType\00\00\00h\00\00\00\01\00\00\00\01\00\00\00{\00\00\00minmax\00\00Y\00\00\00\04\00\00\00\04\00\00\00|\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00}\00\00\00\107\10\00\22\00\00\00n\00\00\00\09\00\00\00\08\00\00\00\04\00\00\00\02\00\00\00\01\00\00\00internal error: entered unreachable code: missing [drop_locals] call/s somewhere\cc\1d\10\00P\00\00\00\107\10\00\22\00\00\00\d3\00\00\00\0d\00\00\00\107\10\00\22\00\00\00\ea\01\00\00\22\00\00\00Index out of bounds\00D\1e\10\00\13\00\00\00/rustc/cc66ad468955717ab92600c770da8c1601a4ff33/library/core/src/slice/mod.rs\00\00\00`\1e\10\00M\00\00\00\ce\03\00\00!\00\00\00`\1e\10\00M\00\00\00\ce\03\00\00.\00\00\00`\1e\10\00M\00\00\00\d2\03\00\00 \00\00\00`\1e\10\00M\00\00\00\d2\03\00\00+\00\00\00/rustc/cc66ad468955717ab92600c770da8c1601a4ff33/library/core/src/slice/sort.rs\00\00\f0\1e\10\00N\00\00\004\04\00\00\0e\00\00\00\f0\1e\10\00N\00\00\00A\04\00\00\1c\00\00\00\f0\1e\10\00N\00\00\00B\04\00\00\1d\00\00\00\f0\1e\10\00N\00\00\00C\04\00\00%\00\00\00\f0\1e\10\00N\00\00\00I\04\00\00\11\00\00\00\f0\1e\10\00N\00\00\00\87\04\00\00@\00\00\00\f0\1e\10\00N\00\00\00\ad\04\00\00N\00\00\00\f0\1e\10\00N\00\00\00\bb\04\00\00V\00\00\00\f0\1e\10\00N\00\00\007\05\00\00)\00\00\00assertion failed: end >= start && end <= len\f0\1e\10\00N\00\00\00&\05\00\00\05\00\00\00\f0\1e\10\00N\00\00\00\a3\00\00\00\1f\00\00\00assertion failed: offset != 0 && offset <= len\00\00\f0\1e\10\00N\00\00\00\9b\00\00\00\05\00\00\00X\00\00\00\00\00\00\00\01\00\00\00N\00\00\00/rustc/cc66ad468955717ab92600c770da8c1601a4ff33/library/alloc/src/sync.rs\00\00\00l \10\00I\00\00\00[\07\00\00)\00\00\00l \10\00I\00\00\00\a9\07\00\00)\00\00\00rwasm/src/module/read.rs\d8 \10\00\18\00\00\00A\00\00\00\1c\00\00\00GuardedEntityguard_idx\00\00Y\00\00\00\04\00\00\00\04\00\00\00~\00\00\00entity_idx\00\00Y\00\00\00\04\00\00\00\04\00\00\00\7f\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00\80\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00\81\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00\82\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00\83\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00\84\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00D\00\00\00EndOfStreamUnknownError/rustc/cc66ad468955717ab92600c770da8c1601a4ff33/library/core/src/slice/cmp.rs\bb!\10\00M\00\00\00\a3\00\00\00\18\00\00\00\bb!\10\00M\00\00\00\a4\00\00\00\19\00\00\00\bb!\10\00M\00\00\00\a7\00\00\00\13\00\00\00\bb!\10\00M\00\00\00\a7\00\00\00\1f\00\00\00X\00\00\00\00\00\00\00\01\00\00\00\85\00\00\00\86\00\00\00\04\00\00\00\04\00\00\00\87\00\00\00Y\00\00\00\18\00\00\00\04\00\00\00\88\00\00\00Y\00\00\00\08\00\00\00\04\00\00\00\89\00\00\00/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/smallvec-1.11.1/src/lib.rs\00\00\00\88\22\10\00]\00\00\00V\01\00\00.\00\00\00capacity overflow\00\00\00\88\22\10\00]\00\00\00E\01\00\006\00\00\00\88\22\10\00]\00\00\00\d3\04\00\00\0e\00\00\00assertion failed: new_cap >= len\88\22\10\00]\00\00\00\9e\04\00\00\0d\00\00\00DropKeepdrop\8a\00\00\00\02\00\00\00\02\00\00\00\8b\00\00\00keepmust initialize with a proper non-zero index|#\10\00,\00\00\0006\10\00\1c\00\00\006\00\00\00\09\00\00\00invalid maximum stack height for function\00\00\00\c0#\10\00)\00\00\0006\10\00\1c\00\00\00[\00\00\00 \00\00\0006\10\00\1c\00\00\00\cb\00\00\00\15\00\00\00func  is already initialized\14$\10\00\05\00\00\00\19$\10\00\17\00\00\0006\10\00\1c\00\00\00\c3\00\00\00\09\00\00\0006\10\00\1c\00\00\00\ff\00\00\00\16\00\00\00rwasm/src/engine/func_types.rsencountered foreign entity in func type registry: ~$\10\002\00\00\00`$\10\00\1e\00\00\00c\00\00\00\0d\00\00\00failed to resolve stored function type: \c8$\10\00(\00\00\00`$\10\00\1e\00\00\00|\00\00\00 \00\00\00failed to parse element item: \00\00\08%\10\00\1e\00\00\00rwasm/src/module/element.rs\000%\10\00\1b\00\00\00,\00\00\001\00\00\000%\10\00\1b\00\00\004\00\00\001\00\00\00only reftypes are allowed as element types but found: \00\00l%\10\006\00\00\000%\10\00\1b\00\00\00|\00\00\00\09\00\00\00rwasm/src/module/init_expr.rs\00\00\00\8c\00\00\00\18\00\00\00\08\00\00\00\8d\00\00\00\8e\00\00\00\8e\00\00\00\8f\00\00\00\18\00\00\00\08\00\00\00\90\00\00\00\91\00\00\00\91\00\00\00\92\00\00\00\10\00\00\00\04\00\00\00\93\00\00\00\94\00\00\00\94\00\00\00\8f\00\00\00\10\00\00\00\08\00\00\00\95\00\00\00\96\00\00\00\96\00\00\00Y\00\00\00\0c\00\00\00\04\00\00\00\97\00\00\00\98\00\00\00\98\00\00\00\99\00\00\00\14\00\00\00\04\00\00\00\9a\00\00\00\9b\00\00\00\9b\00\00\00Y\00\00\00\0c\00\00\00\04\00\00\00\9c\00\00\00\9d\00\00\00\9d\00\00\00\8f\00\00\00\10\00\00\00\08\00\00\00\9e\00\00\00\9f\00\00\00\9f\00\00\00\8c\00\00\00\18\00\00\00\08\00\00\00\a0\00\00\00\a1\00\00\00\a1\00\00\00\92\00\00\00\10\00\00\00\04\00\00\00\a2\00\00\00\a3\00\00\00\a3\00\00\00Y\00\00\00\0c\00\00\00\04\00\00\00\a4\00\00\00\a5\00\00\00\a5\00\00\00\8f\00\00\00\10\00\00\00\08\00\00\00\a6\00\00\00\a7\00\00\00\a7\00\00\00Y\00\00\00\0c\00\00\00\04\00\00\00\a8\00\00\00\a9\00\00\00\a9\00\00\00\8f\00\00\00\10\00\00\00\08\00\00\00\aa\00\00\00\ab\00\00\00\ab\00\00\00\92\00\00\00\10\00\00\00\04\00\00\00\ac\00\00\00\ad\00\00\00\ad\00\00\00\92\00\00\00\10\00\00\00\04\00\00\00\ae\00\00\00\af\00\00\00\af\00\00\00due to Wasm validation this is guaranteed to suceed\00\bc%\10\00\1d\00\00\00=\01\00\00\0e\00\00\00due to Wasm validation must have one operator on the stack\00\00\bc%\10\00\1d\00\00\00@\01\00\00\0e\00\00\00due to Wasm validation operator stack must be empty now\00\ec'\10\007\00\00\00\bc%\10\00\1d\00\00\00A\01\00\00\09\00\00\00encountered invalid value type for RefNull: <(\10\00,\00\00\00\bc%\10\00\1d\00\00\00*\01\00\00\1f\00\00\00encountered invalid Wasm const expression operator: \80(\10\004\00\00\00\bc%\10\00\1d\00\00\008\01\00\00\17\00\00\00must have rhs operator on the stack due to Wasm validation\00\00\bc%\10\00\1d\00\00\00\f5\00\00\00\12\00\00\00must have lhs operator on the stack due to Wasm validation\00\00\bc%\10\00\1d\00\00\00\f8\00\00\00\12\00\00\00unexpectedly encountered invalid const expression operator: d)\10\00<\00\00\00\bc%\10\00\1d\00\00\00\14\01\00\00\11\00\00\00X\00\00\00\00\00\00\00\01\00\00\00?\00\00\00@\00\00\00wasm32 memories must have a valid u32 minimum size\00\00@0\10\00\19\00\00\00&\00\00\00\0e\00\00\00wasm32 memories must have a valid u32 maximum size if any\00\00\00@0\10\00\19\00\00\00+\00\00\00\0e\00\00\00encountered invalid wasmparser::MemoryType after validation\00@0\10\00\19\00\00\00-\00\00\00\0e\00\00\00wasmi does not support the `threads` Wasm proposal\00\00\a8*\10\002\00\00\00@0\10\00\19\00\00\00\1f\00\00\00\09\00\00\00wasmi does not support the `memory64` Wasm proposal\00\f4*\10\003\00\00\00@0\10\00\19\00\00\00\1b\00\00\00\09\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00D\00\00\00TableIdxSignatureIdxLocalDepthDataSegmentIdxElementSegmentIdxBranchTableTargetsBlockFuelAddressOffsetBranchOffset\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00n\00\00\00KeepOutOfBoundsDropOutOfBoundsCompiledFuncDedupFuncTypeIdxDedupFuncType\00Y\00\00\00\04\00\00\00\04\00\00\00\b0\00\00\00MemoryIdxMemoryTypeinitial_pagesY\00\00\00\04\00\00\00\04\00\00\00\b1\00\00\00maximum_pages\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00\b2\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00\b3\00\00\00\b4\00\00\00\04\00\00\00\04\00\00\00\b5\00\00\00rwasm/src/engine/func_builder/translator.rsbase fuel costs must be valid\9c,\10\00+\00\00\00\de\00\00\00;\00\00\00frame is reachable\00\00\9c,\10\00+\00\00\00:\01\00\002\00\00\00encountered value stack underflow: current height , original height \18-\10\002\00\00\00J-\10\00\12\00\00\00\9c,\10\00+\00\00\00;\01\00\00\09\00\00\00tried to keep  values while having only  values available on the frame\00\00|-\10\00\0e\00\00\00\8a-\10\00\1a\00\00\00\a4-\10\00\1e\00\00\00\9c,\10\00+\00\00\00T\01\00\00\09\00\00\00control flow frame stack must not be empty\00\00\9c,\10\00+\00\00\00c\01\00\00\0e\00\00\00drop_keep_return cannot be called with the frame stack empty(.\10\00<\00\00\00\9c,\10\00+\00\00\00n\01\00\00\09\00\00\00cannot convert local index into local depth: \00\00\00|.\10\00-\00\00\00\9c,\10\00+\00\00\00\85\01\00\00 \00\00\00encountered emulated value stack underflow with stack height  and  block parameters\00\c4.\10\00=\00\00\00\01/\10\00\05\00\00\00\06/\10\00\11\00\00\00\9c,\10\00+\00\00\00\9e\01\00\00\0d\00\00\00\9c,\10\00+\00\00\00\01\03\00\00\09\00\00\00expected `if` control flow frame on top for `else` but found: \00\00P/\10\00>\00\00\00\9c,\10\00+\00\00\00\b7\03\00\00\1b\00\00\00encountered unexpected invalid relative depth for `br_table` target: \00\00\00\a8/\10\00E\00\00\00\9c,\10\00+\00\00\00\8a\04\00\00\19\00\00\00wasmi does not support the `simd` Wasm proposal\00\080\10\00/\00\00\00rwasm/src/module/utils.rs\00\00\00@0\10\00\19\00\00\00u\00\00\00*\00\00\00Pages\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00D\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00c\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00\b6\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00g\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00\b7\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00\b8\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00\b9\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00\ba\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00>\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00e\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00j\00\00\00failed to pin label: \00\00\00$1\10\00\15\00\00\00\0c9\10\00-\00\00\00\82\00\00\00#\00\00\00\0c9\10\00-\00\00\00\d3\00\00\00\09\00\00\00\0c9\10\00-\00\00\00\e5\00\00\00\17\00\00\00\0c9\10\00-\00\00\00\f7\00\00\00\13\00\00\00trying to pin already pinned label  (pinned to \00\841\10\00#\00\00\00\a71\10\00\0c\00\00\00\e2Y\10\00\01\00\00\00trying to resolve unpinned label: \00\00\cc1\10\00\22\00\00\00rwasm/src/engine/func_builder/labels.rs\00\f81\10\00'\00\00\00e\00\00\00\15\00\00\00\f81\10\00'\00\00\00k\00\00\00\19\00\00\00failed to resolve user: @2\10\00\18\00\00\00\f81\10\00'\00\00\00\cc\00\00\00#\00\00\00tried to register too many local variables for function: got , additional \00\00p2\10\00=\00\00\00\ad2\10\00\0d\00\00\00rwasm/src/engine/func_builder/locals_registry.rs\cc2\10\000\00\00\000\00\00\00\0d\00\00\00Instr\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00D\00\00\00LabelRefY\00\00\00\04\00\00\00\04\00\00\00\bb\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00\bc\00\00\00GlobalIdxImmutableWriteTypeMismatch\00h\00\00\00\01\00\00\00\01\00\00\00{\00\00\00encounteredUnsatisfyingGlobalTypeunsatisfying\00\00\00h\00\00\00\02\00\00\00\01\00\00\00i\00\00\00requiredConstVarGlobalTypecontentmutability\00Y\00\00\00\04\00\00\00\04\00\00\00\bd\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00\be\00\00\00OutOfBoundsAllocationOutOfBoundsGrowthOutOfBoundsAccessInvalidMemoryTypeY\00\00\00\0c\00\00\00\04\00\00\00f\00\00\00TooManyMemoriesBlockTypeY\00\00\00\04\00\00\00\04\00\00\00\bf\00\00\00Returnschunk size must be non-zero\00\00\934\10\00\1b\00\00\00X\00\00\00\00\00\00\00\01\00\00\00\c0\00\00\00Too many lock readers, cannot safely proceed/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/spin-0.9.8/src/rwlock.rs\00\f44\10\00[\00\00\00\0d\01\00\00\0d\00\00\00/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/byteorder-1.5.0/src/lib.rs\00\00\00`5\10\00]\00\00\00\c5\07\00\00\0c\00\00\00`5\10\00]\00\00\00Q\08\00\00\1f\00\00\00`5\10\00]\00\00\00Q\08\00\000\00\00\00`5\10\00]\00\00\00V\08\00\00\1f\00\00\00`5\10\00]\00\00\00V\08\00\000\00\00\00`5\10\00]\00\00\00[\08\00\00\1f\00\00\00`5\10\00]\00\00\00[\08\00\000\00\00\00rwasm/src/engine/code_map.rs06\10\00\1c\00\00\00\f5\00\00\00\18\00\00\0006\10\00\1c\00\00\00\f6\00\00\00\17\00\00\00rwasm/src/rwasm/binary_format/reader_writer.rs\00\00l6\10\00.\00\00\00\11\00\00\00\09\00\00\00l6\10\00.\00\00\00/\00\00\00,\00\00\00assertion failed: self.sink.len() >= self.pos + n\00\00\00l6\10\00.\00\00\00F\00\00\00\09\00\00\00l6\10\00.\00\00\00L\00\00\00\12\00\00\00rwasm/src/rwasm/instruction_set.rs\00\00\107\10\00\22\00\00\00\87\00\00\00 \00\00\00\107\10\00\22\00\00\00\8d\00\00\00\1a\00\00\00internal error: entered unreachable code: not supported chunk size: T7\10\00D\00\00\00\107\10\00\22\00\00\00\8e\00\00\00\1a\00\00\00\107\10\00\22\00\00\00\a3\00\00\00 \00\00\00\107\10\00\22\00\00\00\a9\00\00\00\1a\00\00\00\107\10\00\22\00\00\00\aa\00\00\00\1a\00\00\00EngineIdx\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00D\00\00\00StoreIdxFuelMeteringDisabledOutOfFuel\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00\c1\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00<\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00\c2\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00\c3\00\00\00rwasm/src/engine/bytecode/mod.rsexpected Instruction::ConsumeFuel but found: \00\00\00\848\10\00-\00\00\00d8\10\00 \00\00\00n\02\00\00\16\00\00\00tried to update call index of a non-call instruction: \00\00\cc8\10\006\00\00\00rwasm/src/engine/func_builder/inst_builder.rs\00\00\00\0c9\10\00-\00\00\00\0e\01\00\00\12\00\00\00tried to update branch offset of a non-branch instruction: \00L9\10\00;\00\00\00\0c9\10\00-\00\00\00\1f\01\00\00\12\00\00\00rwasm/src/rwasm/binary_format/instruction.rsinternal error: entered unreachable code: not supported opcode: \cc9\10\00@\00\00\00\a09\10\00,\00\00\00\f2\00\00\00\12\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00\c4\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00\c5\00\00\00BrIndirectBrIfEqzBrIfNezBrAdjustBrAdjustIfNez\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00\c6\00\00\00ConsumeFuel\00Y\00\00\00\04\00\00\00\04\00\00\00\c7\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00\c8\00\00\00ReturnIfNezReturnCallInternal\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00\c9\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00\ca\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00\cb\00\00\00CallInternalY\00\00\00\04\00\00\00\04\00\00\00\cc\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00\cd\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00\ce\00\00\00DataStore8DataStore16DataStore32DataStore64\00Y\00\00\00\04\00\00\00\04\00\00\00\cf\00\00\00ElemStore\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00\d0\00\00\00ConstRefY\00\00\00\04\00\00\00\04\00\00\00\d1\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00\d2\00\00\00ReachedUnreachableNeedMoreIllegalOpcode\00Y\00\00\00\04\00\00\00\04\00\00\00E\00\00\00no entry found for keyend and else labels must be different\00\0a<\10\00%\00\00\00rwasm/src/engine/func_builder/control_frame.rs\00\008<\10\00.\00\00\00\b9\00\00\00\09\00\00\00assertion failed: self.end_of_then_is_reachable.is_none()\00\00\008<\10\00.\00\00\00\ea\00\00\00\09\00\00\00can only update the consume fuel instruction if it existed before\00\00\00\c4<\10\00A\00\00\008<\10\00.\00\00\00\08\01\00\00\09\00\00\00tried to get `branch_destination` for an unreachable control frame:  =\10\00D\00\00\008<\10\00.\00\00\00k\01\00\00)\00\00\00tried to get `end_label` for a loop control frame: \00|=\10\003\00\00\008<\10\00.\00\00\00{\01\00\00\11\00\00\00tried to get `end_label` for an unreachable control frame: \00\c8=\10\00;\00\00\008<\10\00.\00\00\00~\01\00\00\11\00\00\00wasmi does not support the `exception-handling` Wasm proposal\00\00\00\1c>\10\00=\00\00\00rwasm/src/module/export.rs\00\00d>\10\00\1a\00\00\00w\00\00\00\11\00\00\00mainrwasm/src/rwasm/compiler/mod.rscode section must be empty\00\00\00\b3>\10\00\1a\00\00\00\94>\10\00\1f\00\00\00\bd\00\00\00\09\00\00\00can't eval offsetnot zero index\00\94>\10\00\1f\00\00\00\05\01\00\00+\00\00\00assertion failed: global_index < global_inits.len() as u32\00\00\94>\10\00\1f\00\00\00\08\01\00\00\09\00\00\00assertion failed: global_index < globals.len() as u32\00\00\00\94>\10\00\1f\00\00\00\06\01\00\00\09\00\00\00only static global variables supporteddeclared mode for element segments is not supportedonly funcref type is supported for element segmentsonly funcref type is supported for tablesassertion failed: table_index < self.module.tables.len() as u32\94>\10\00\1f\00\00\00\1b\01\00\00\09\00\00\00\94>\10\00\1f\00\00\00c\01\00\00\19\00\00\00internal error: entered unreachable code: incorrect instr after break adjust (\00\00\c0@\10\00N\00\00\00\e2Y\10\00\01\00\00\00\94>\10\00\1f\00\00\00\86\01\00\00\12\00\00\00\94>\10\00\1f\00\00\00\8f\01\00\00\12\00\00\00\94>\10\00\1f\00\00\00\b7\01\00\00G\00\00\00\94>\10\00\1f\00\00\00\b9\01\00\00G\00\00\00\94>\10\00\1f\00\00\00\d8\01\00\00\16\00\00\00\94>\10\00\1f\00\00\00\fc\01\00\00\16\00\00\00internal error: entered unreachable code: wait, should it call translate host call?\00\80A\10\00S\00\00\00\94>\10\00\1f\00\00\00\e8\01\00\00\11\00\00\00internal error: entered unreachable code: check this\ecA\10\004\00\00\00\94>\10\00\1f\00\00\00\ef\01\00\00\11\00\00\00memory must be provided\008B\10\00\17\00\00\00\94>\10\00\1f\00\00\00)\02\00\00\11\00\00\00\94>\10\00\1f\00\00\00\1e\02\00\00K\00\00\00\94>\10\00\1f\00\00\00\b6\02\00\00(\00\00\00\94>\10\00\1f\00\00\00\c8\02\00\00,\00\00\00this is not supported right now, no ref func for host calls\00\98B\10\00;\00\00\00\94>\10\00\1f\00\00\00\bf\02\00\00\19\00\00\00\94>\10\00\1f\00\00\00w\02\00\00!\00\00\00\94>\10\00\1f\00\00\00\95\02\00\00#\00\00\00\94>\10\00\1f\00\00\00{\02\00\000\00\00\00\94>\10\00\1f\00\00\00z\02\00\00#\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00z\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00D\00\00\00BlockControlFrameblock_type\00Y\00\00\00\0c\00\00\00\04\00\00\00\d3\00\00\00stack_heightend_label\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00\d4\00\00\00consume_fuelY\00\00\00\04\00\00\00\04\00\00\00\d5\00\00\00LoopControlFramehead_labelelse_labelend_of_then_is_reachable]C\10\00\0a\00\00\00xC\10\00\0c\00\00\00\84C\10\00\09\00\00\00\d6C\10\00\0a\00\00\00\e0C\10\00\18\00\00\00\a0C\10\00\0c\00\00\00h\00\00\00\01\00\00\00\01\00\00\00\d6\00\00\00IfControlFrameUnreachableControlFrame\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00\d7\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00\d8\00\00\00Y\00\00\00\04\00\00\00\04\00\00\000\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00\d9\00\00\00Y\00\00\00\04\00\00\00\04\00\00\001\00\00\00Global\00\00Y\00\00\00\04\00\00\00\04\00\00\00\da\00\00\00Memory\00\00Y\00\00\00\04\00\00\00\04\00\00\00\db\00\00\00Table\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00\dc\00\00\00Linker\00\00Y\00\00\00\04\00\00\00\04\00\00\00\dd\00\00\00Instantiation\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00\de\00\00\00Module\00\00Y\00\00\00\04\00\00\00\04\00\00\00\df\00\00\00Store\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00\e0\00\00\00FuncY\00\00\00\04\00\00\00\04\00\00\00\e1\00\00\00TrapY\00\00\00\04\00\00\00\04\00\00\00\e2\00\00\00ExportedFuncNotFoundMismatchingParameterTypeMismatchingParameterLenMismatchingResultTypeMismatchingResultLenFuncIdx\00_\00\00\00\10\00\00\00\04\00\00\00`\00\00\00indexImportsExternalsLenMismatchImportsExternalsMismatchexpectedactual\00\00Y\00\00\00\04\00\00\00\04\00\00\00\e3\00\00\00SignatureMismatch\00\00\00a\00\00\00\0c\00\00\00\04\00\00\00b\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00c\00\00\00ElementSegmentDoesNotFitY\00\00\00\08\00\00\00\04\00\00\00\e4\00\00\00amountFoundStartFnTooManyInstancesModuleError\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00\e5\00\00\00MissingEntrypointMissingFunctionNotSupportedY\00\00\00\04\00\00\00\04\00\00\00\e6\00\00\00OutOfBufferBinaryFormat\00Y\00\00\00\04\00\00\00\04\00\00\00\e7\00\00\00NotSupportedImportUnknownImport\00Y\00\00\00\04\00\00\00\04\00\00\00[\00\00\00MemoryUsageTooBigDropKeepOutOfBoundsh\00\00\00\01\00\00\00\01\00\00\00{\00\00\00GrowOutOfBoundsmaximumcurrentdeltaElementTypeMismatch\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00>\00\00\00AccessOutOfBoundsCopyOutOfBoundsInvalidSubtype\00\00Y\00\00\00\10\00\00\00\04\00\00\00d\00\00\00other\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00e\00\00\00TooManyTablesCapacityOverflowAllocErrlayout\00Y\00\00\00\04\00\00\00\04\00\00\00\e8\00\00\00H\00\00\00\04\00\00\00\04\00\00\00\e9\00\00\00\ea\00\00\00\eb\00\00\00H\00\00\00\04\00\00\00\04\00\00\00\ec\00\00\00\ed\00\00\00\ee\00\00\00\00\00\00\00H\00\00\00\04\00\00\00\04\00\00\00\ef\00\00\00\0alibrary/std/src/thread/mod.rsfailed to generate unique thread ID: bitspace exhausted\00\00\00\06I\10\007\00\00\00\e9H\10\00\1d\00\00\00J\04\00\00\0d\00\00\00RUST_BACKTRACE\00\000w\10\00\00\00\00\00already borrowedL\00\00\00\00\00\00\00\01\00\00\00\f0\00\00\00library/std/src/io/mod.rsfailed to write whole buffer\00\00\00\a9I\10\00\1c\00\00\00\17\00\00\00\90I\10\00\19\00\00\00-\06\00\00$\00\00\00formatter error\00\e4I\10\00\0f\00\00\00(\00\00\00\f1\00\00\00\0c\00\00\00\04\00\00\00\f2\00\00\00\f3\00\00\00\f4\00\00\00library/std/src/panic.rs\18J\10\00\18\00\00\00\f5\00\00\00\12\00\00\00fullcannot recursively acquire mutexDJ\10\00 \00\00\00library/std/src/sys/wasi/../unsupported/locks/mutex.rs\00\00lJ\10\006\00\00\00\14\00\00\00\09\00\00\00stack backtrace:\0a\00\00\00\b4J\10\00\11\00\00\00note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.\0a\d0J\10\00X\00\00\00library/std/src/sys_common/thread_info.rs\00\00\000K\10\00)\00\00\00\15\00\00\003\00\00\00memory allocation of  bytes failed\0a\00lK\10\00\15\00\00\00\81K\10\00\0e\00\00\00library/std/src/panicking.rsBox<dyn Any><unnamed>thread '' panicked at :\0a\00\00\00\d1K\10\00\08\00\00\00\d9K\10\00\0e\00\00\00\e7K\10\00\02\00\00\00\e8H\10\00\01\00\00\00note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\0a\00\00\0cL\10\00N\00\00\00\a0K\10\00\1c\00\00\00R\02\00\00\1e\00\00\00\f5\00\00\00\0c\00\00\00\04\00\00\00\f6\00\00\00H\00\00\00\08\00\00\00\04\00\00\00\f7\00\00\00H\00\00\00\08\00\00\00\04\00\00\00\f8\00\00\00\f9\00\00\00\fa\00\00\00\10\00\00\00\04\00\00\00\fb\00\00\00\fc\00\00\00L\00\00\00\00\00\00\00\01\00\00\00O\00\00\00\0apanicked after panic::always_abort(), aborting.\0a\00\00\000w\10\00\00\00\00\00\ccL\10\001\00\00\00thread panicked while processing panic. aborting.\0a\00\00\10M\10\002\00\00\00thread caused non-unwinding panic. aborting.\0a\00\00\00LM\10\00-\00\00\00fatal runtime error: rwlock locked for writing\0a\00\84M\10\00/\00\00\00/rustc/cc66ad468955717ab92600c770da8c1601a4ff33/library/alloc/src/collections/btree/map/entry.rs\bcM\10\00`\00\00\00p\01\00\006\00\00\00assertion failed: idx < CAPACITY/rustc/cc66ad468955717ab92600c770da8c1601a4ff33/library/alloc/src/collections/btree/node.rs\00LN\10\00[\00\00\00\8f\02\00\00\09\00\00\00LN\10\00[\00\00\00\a0\02\00\00\09\00\00\00assertion failed: edge.height == self.height - 1LN\10\00[\00\00\00\9c\02\00\00\09\00\00\00assertion failed: src.len() == dst.len()LN\10\00[\00\00\00\1c\07\00\00\05\00\00\00LN\10\00[\00\00\00\9c\04\00\00#\00\00\00LN\10\00[\00\00\00\a0\04\00\00#\00\00\00LN\10\00[\00\00\00\dc\04\00\00$\00\00\00assertion failed: edge.height == self.node.height - 1\00\00\00LN\10\00[\00\00\00\dd\03\00\00\09\00\00\00/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wasmparser-nostd-0.100.1/src/validator/operators.rstoo many locals: locals exceed maximum\b8O\10\00v\00\00\00+\01\00\005\00\00\00control frames remain at end of function: END opcode expected\00\00\00dP\10\00=\00\00\00operators remaining after end of function\00\00\00\acP\10\00)\00\00\00\b8O\10\00v\00\00\00\aa\01\00\00!\00\00\00a typetype mismatch: expected  but nothing on stack\00\f6P\10\00\18\00\00\00\0eQ\10\00\15\00\00\00, found \f6P\10\00\18\00\00\004Q\10\00\08\00\00\00unknown local : local index out of bounds\00\00\00LQ\10\00\0e\00\00\00ZQ\10\00\1b\00\00\00\b8O\10\00v\00\00\00\09\02\00\00\1f\00\00\00type mismatch: values remaining on stack at end of block\98Q\10\008\00\00\00unknown label: branch depth too large\00\00\00\d8Q\10\00%\00\00\00\b8O\10\00v\00\00\00\16\02\00\00*\00\00\00xj\10\00\0f\00\00\00offset out of range: must be <= 2**32\00\00\00 R\10\00%\00\00\00alignment must not be larger than natural\00\00\00PR\10\00)\00\00\00floating-point instruction disallowed\00\00\00\84R\10\00%\00\00\00atomic instructions must always specify maximum alignment\00\00\00\b4R\10\009\00\00\00SIMD index out of bounds\f8R\10\00\18\00\00\00blocks, loops, and ifs may only produce a resulttype when multi-value is not enabled\18S\10\00T\00\00\00\c4i\10\00\11\00\00\00(b\10\00\1e\00\00\00unknown table: table index out of bounds\84S\10\00(\00\00\00indirect calls must go through a table of funcref\00\00\00\b4S\10\001\00\00\00\b8O\10\00v\00\00\00\97\02\00\00,\00\00\00unknown type: type index out of bounds\00\00\00T\10\00&\00\00\00unknown tag : tag index out of bounds\00\00\000T\10\00\0c\00\00\00<T\10\00\19\00\00\00i32i64f32f64v128funcrefexternref support is not enabled\000w\10\00\00\00\00\00\88T\10\00\17\00\00\00else found outside of an `if` block\00\b0T\10\00#\00\00\00catch found outside of an `try` block\00\00\00\dcT\10\00%\00\00\00result type expected to be empty for exception\00\00\0cU\10\00.\00\00\00invalid rethrow label: target was not a `catch` block\00\00\00DU\10\005\00\00\00delegate found outside of an `try` block\84U\10\00(\00\00\00catch_all found outside of a `try` block\b4U\10\00(\00\00\00only one catch_all allowed per `try` block\00\00\e4U\10\00*\00\00\00\00\00\00\00\b8O\10\00v\00\00\00K\04\00\00\0d\00\00\00type mismatch: br_table target labels have different number of types,V\10\00D\00\00\00reference-types not enabled: zero byte expected\00xV\10\00/\00\00\00type mismatch: select operands have different types\00\b0V\10\003\00\00\00type mismatch: select only takes integral types\00\ecV\10\00/\00\00\00unknown global: global index out of bounds\00\00$W\10\00*\00\00\00global is immutable: cannot modify it with `global.set`\00XW\10\007\00\00\00multi-memory not enabled: zero byte expected\98W\10\00,\00\00\00invalid non-reference type in ref.null\00\00\ccW\10\00&\00\00\00type mismatch: invalid reference type in ref.is_null\fcW\10\004\00\00\00undeclared function reference\00\00\008X\10\00\1d\00\00\00data count section required\00`X\10\00\1b\00\00\00unknown data segment \00\00\00\84X\10\00\15\00\00\00unknown elem segment : segment index out of bounds\00\00\a4X\10\00\15\00\00\00\b9X\10\00\1d\00\00\00type mismatch\00\00\00\e8X\10\00\0d\00\00\00table index out of bounds\00\00\00\00Y\10\00\19\00\00\00\b8O\10\00v\00\00\00\9b\0c\00\00,\00\00\00exceptionstail callsreference typessign extension operationssaturating float to int conversionsbulk memorymemory controlthreadsSIMDrelaxed SIMD\00X\00\00\00\00\00\00\00\01\00\00\00\c0\00\00\00 (at offset 0x)\000w\10\00\00\00\00\00\d4Y\10\00\0e\00\00\00\e2Y\10\00\01\00\00\00/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wasmparser-nostd-0.100.1/src/binary_reader.rs\fcY\10\00p\00\00\00\a4\00\00\00\15\00\00\00external kind size is out of bounds\000w\10\00\00\00\00\00\89Z\10\00\16\00\00\00\fcY\10\00p\00\00\00\fd\00\00\00\0d\00\00\00alignment too largebr_table\00\fcY\10\00p\00\00\00$\01\00\00?\00\00\00\fcY\10\00p\00\00\00E\01\00\00\18\00\00\00\fcY\10\00p\00\00\00e\01\00\00\18\00\00\00\fcY\10\00p\00\00\00g\01\00\00\12\00\00\00\fcY\10\00p\00\00\00s\01\00\00\18\00\00\00\fcY\10\00p\00\00\00u\01\00\00\12\00\00\00invalid var_u32: integer too largeinvalid var_u32: integer representation too longinvalid var_u64: integer too largeinvalid var_u64: integer representation too long\fcY\10\00p\00\00\00\e7\01\00\00\19\00\00\00string size out of boundsinvalid var_i32: integer too largeinvalid var_i32: integer representation too longinvalid var_s33: integer representation too longinvalid var_i64: integer too largeinvalid var_i64: integer representation too longinvalid UTF-8 encodinginvalid leading byte (0x) for \00\00\00\f3\5c\10\00\18\00\00\00\0b]\10\00\06\00\00\00invalid function typeinvalid result arityillegal opcode: 0x\00M]\10\00\12\00\00\00unknown 0xfc subopcode: 0x\00\00h]\10\00\1a\00\00\00unknown 0xfd subopcode: 0x\00\00\8c]\10\00\1a\00\00\00nonzero byte after `atomic.fence`\00\00\00\b0]\10\00!\00\00\00unknown 0xfe subopcode: 0x\00\00\dc]\10\00\1a\00\00\00invalid lane index\00\00\fcY\10\00p\00\00\00\d4\05\00\00\0f\00\00\00magic header not detected: bad magic numbertrailing data in br_tableBinaryReaderErrorinner\00\00Y\00\00\00\04\00\00\00\04\00\00\00\fd\00\00\00BinaryReaderErrorInnermessage\00\00\00\fe\00\00\00\0c\00\00\00\04\00\00\00\ff\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00z\00\00\00needed_hint\00Y\00\00\00\04\00\00\00\04\00\00\00\00\01\00\00BinaryReaderbuffer\00\00Y\00\00\00\08\00\00\00\04\00\00\00\01\01\00\00positionoriginal_offsetallow_memarg64\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00\c2\00\00\00invalid argsH_\10\00\0c\00\00\00/rustc/cc66ad468955717ab92600c770da8c1601a4ff33/library/core/src/fmt/mod.rs\00\5c_\10\00K\00\00\005\01\00\00\0d\00\00\00/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wasmparser-nostd-0.100.1/src/validator/component.rs`\00\b8_\10\00v\00\00\00\e8\03\00\00 \00\00\00\b8_\10\00v\00\00\00\e8\03\00\00B\00\00\00 type mismatch for export `` of module instantiation argument `\000w\10\00\00\00\00\00P`\10\00\1b\00\00\00k`\10\00$\00\00\00.`\10\00\01\00\00\00module instantiation argument `` exports an item named `` but it is not a \00\00\b0`\10\00\1f\00\00\00\cf`\10\00\19\00\00\00\e8`\10\00\12\00\00\00\b8_\10\00v\00\00\00\df\03\00\00.\00\00\00\b8_\10\00v\00\00\00\e1\03\00\00\1a\00\00\00duplicate module instantiation argument named `\004a\10\00/\00\00\00.`\10\00\01\00\00\00missing module instantiation argument named `\00\00\00ta\10\00-\00\00\00.`\10\00\01\00\00\00` does not export an item named `\00\00\00\b0`\10\00\1f\00\00\00\b4a\10\00!\00\00\00.`\10\00\01\00\00\00duplicate instantiation export name `\00\00\00\f0a\10\00%\00\00\00\dff\10\00\11\00\00\00: function index out of bounds: instance index out of boundsunknown core function \00\00db\10\00\16\00\00\00(b\10\00\1e\00\00\00unknown module : module index out of bounds\00\8cb\10\00\0f\00\00\00\9bb\10\00\1c\00\00\00unknown core instance \00\00\c8b\10\00\16\00\00\00Fb\10\00\1e\00\00\00/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wasmparser-nostd-0.100.1/src/validator/types.rs\00\00\f0b\10\00r\00\00\00V\02\00\00\13\00\00\00\f0b\10\00r\00\00\00V\02\00\00'\00\00\00\f0b\10\00r\00\00\00V\02\00\005\00\00\00\f0b\10\00r\00\00\00V\02\00\00I\00\00\00\f0b\10\00r\00\00\00`\02\00\00\13\00\00\00\f0b\10\00r\00\00\00`\02\00\00'\00\00\00\f0b\10\00r\00\00\00`\02\00\005\00\00\00\f0b\10\00r\00\00\00`\02\00\00I\00\00\00\f0b\10\00r\00\00\00\f9\02\00\009\00\00\00\f0b\10\00r\00\00\00\f9\02\00\00P\00\00\00\f0b\10\00r\00\00\00\eb\07\00\00'\00\00\00\f0b\10\00r\00\00\00\ec\07\00\00\1d\00\00\00section out of orderdata count and data section have inconsistent lengths\00\00\00\c0s\10\00q\00\00\00\84\00\00\00'\00\00\00code section entry exceeds number of functionsinvalid element type for table typetype mismatch: segment does not have funcref typebulk memory must be enabledmalformed reference typenumber of elements is out of boundsassertion failed: !validator.uninserted_funcref\00\c0s\10\00q\00\00\00\15\01\00\00\09\00\00\00constant expression required: non-constant operatorconstant expression required: global.get of mutable globalconstant expression required: global.get of locally defined globalfunc type returns multiple values but the multi-value feature is not enabledmutable global support is not enabled\c0s\10\00q\00\00\00\0c\02\00\00*\00\00\00duplicate export name `` already defined\c8f\10\00\17\00\00\00\dff\10\00\11\00\00\00\c0s\10\00q\00\00\00n\02\00\00\22\00\00\00unknown type : type index out of bounds\00\10g\10\00\0d\00\00\00\1dg\10\00\1a\00\00\00\c0s\10\00q\00\00\00\7f\02\00\00\0e\00\00\00type index  is not a function type\00\00Xg\10\00\0b\00\00\00cg\10\00\17\00\00\00\c0s\10\00q\00\00\00\8e\02\00\00,\00\00\00\c0s\10\00q\00\00\00\9a\02\00\00+\00\00\00minimum table size is out of boundselement is not reference typememory size must be at most 65536 pages (4GiB)memory size must be at most 2**48 pagesshared memory must have maximum sizethreads must be enabled for shared memoriesmemory64 must be enabled for 64-bit memoriesinvalid exception type: non-empty tag result typesize minimum must not be greater than maximum\00\00\c0s\10\00q\00\00\00W\03\00\00;\00\00\00\c0s\10\00q\00\00\00W\03\00\00,\00\00\00\c0s\10\00q\00\00\00[\03\00\00.\00\00\00\c0s\10\00q\00\00\00_\03\00\001\00\00\00\c0s\10\00q\00\00\00c\03\00\000\00\00\00\c0s\10\00q\00\00\00g\03\00\00*\00\00\00unknown  : exported  index out of bounds|i\10\00\08\00\00\00\84i\10\00\01\00\00\00\85i\10\00\0b\00\00\00\90i\10\00\14\00\00\00unknown function : func index out of bounds\00\c4i\10\00\11\00\00\00\d5i\10\00\1a\00\00\00unknown global : global index out of bounds\00\00j\10\00\0f\00\00\00\0fj\10\00\1c\00\00\00unknown table : table index out of bounds\00\00\00<j\10\00\0e\00\00\00Jj\10\00\1b\00\00\00unknown memory : memory index out of bounds\00xj\10\00\0f\00\00\00\87j\10\00\1c\00\00\00\c0s\10\00q\00\00\00\ce\03\00\00\17\00\00\00\c0s\10\00q\00\00\00\d0\03\00\00\12\00\00\00\c0s\10\00q\00\00\00\fa\03\00\00&\00\00\00\c0s\10\00q\00\00\00\fa\03\00\00.\00\00\00\c0s\10\00q\00\00\00\fc\03\00\00\12\00\00\00\c0s\10\00q\00\00\00\06\04\00\00&\00\00\00\c0s\10\00q\00\00\00\06\04\00\00.\00\00\00\c0s\10\00q\00\00\00\08\04\00\00\12\00\00\00/rustc/cc66ad468955717ab92600c770da8c1601a4ff33/library/alloc/src/vec/mod.rs4k\10\00L\00\00\00\c9\07\00\00$\00\00\00\c0s\10\00q\00\00\00F\04\00\00\1b\00\00\00multiple \00\00\00\a0k\10\00\09\00\00\00 count exceeds limit of 0w\10\00\00\00\00\00\b4k\10\00\18\00\00\00effective type size exceeds the limit of \00\00\00\dck\10\00)\00\00\00\a0\86\01\00unexpected section before header was parsedunexpected section after parsing has completedunexpected module  section while parsing a component\00\00\00ml\10\00\12\00\00\00\7fl\10\00\22\00\00\00/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wasmparser-nostd-0.100.1/src/validator.rs\b4l\10\00l\00\00\00\b0\00\00\00\12\00\00\00unexpected component  section while parsing a module0m\10\00\15\00\00\00Em\10\00\1f\00\00\00\b4l\10\00l\00\00\00\bd\00\00\00\12\00\00\00floating-point support is disabledSIMD support is not enabledreference types support is not enabledexpected a version header for a \00\e7m\10\00 \00\00\00componentassertion failed: self.module.is_none()\b4l\10\00l\00\00\00\fc\01\00\00\15\00\00\00unknown component version: \00Pn\10\00\1b\00\00\00unsupported component version: \00tn\10\00\1f\00\00\00, note: the WebAssembly component model feature is not enabled\00\00\e8t\10\00\18\00\00\00\9cn\10\00>\00\00\00wasm version header out of ordertypesimportfunctionfunctionstablesmemoriestagexceptions proposal not enabledtagsglobalglobalsexportexports\00\00\b4l\10\00l\00\00\00\ef\02\00\00*\00\00\00invalid start function typeelementelement segments\00\00\b4l\10\00l\00\00\00!\03\00\00*\00\00\00data count section specifies too many data segmentscode\00\b4l\10\00l\00\00\006\03\00\00*\00\00\00code section without function sectionfunction and code section have inconsistent lengths\b4l\10\00l\00\00\00f\03\00\00*\00\00\00datadata segments\00\00\00\b4l\10\00l\00\00\00\a0\03\00\005\00\00\00instances\00\00\00\b4l\10\00l\00\00\00\ae\03\00\00\16\00\00\00malformed section id: \00\00\bcp\10\00\16\00\00\00cannot call `end` before a header has been parsed\00\00\00\b4l\10\00l\00\00\00\c1\04\00\004\00\00\00\b4l\10\00l\00\00\00\d1\04\00\00;\00\00\00value index  was not used as part of an instantiation, start function, or export0q\10\00\0c\00\00\00<q\10\00D\00\00\00cannot call `end` after parsing has completed\00\00\00\b4l\10\00l\00\00\00\01\05\00\00*\00\00\00component model feature is not enabled/rustc/cc66ad468955717ab92600c770da8c1601a4ff33/library/alloc/src/collections/btree/navigate.rs\00\00\00\f6q\10\00_\00\00\00Y\02\00\000\00\00\00\f6q\10\00_\00\00\00\c7\00\00\00'\00\00\00/rustc/cc66ad468955717ab92600c770da8c1601a4ff33/library/alloc/src/collections/btree/map.rs\00\00xr\10\00Z\00\00\00\f9\00\00\00?\00\00\00xr\10\00Z\00\00\00\1e\01\00\00.\00\00\00/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/indexmap-nostd-0.4.0/src/map.rs\00\00\f4r\10\00b\00\00\00\b1\00\00\007\00\00\00\f4r\10\00b\00\00\00\d3\00\00\00$\00\00\00\f4r\10\00b\00\00\00\ff\02\00\00\18\00\00\00\f4r\10\00b\00\00\007\03\00\00\18\00\00\00internal error: entered unreachable code/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wasmparser-nostd-0.100.1/src/validator/core.rs\00\00\00\c0s\10\00q\00\00\00c\04\00\00\0d\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00\d2\00\00\00NoneSomeY\00\00\00\04\00\00\00\04\00\00\00D\00\00\00/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wasmparser-nostd-0.100.1/src/parser.rs\00\00\00lt\10\00i\00\00\00\df\01\00\00\13\00\00\00unknown binary version: \e8t\10\00\18\00\00\00 section is too large\00\00\000w\10\00\00\00\00\00\08u\10\00\15\00\00\00modulecomponent startcomponent startdata countsection too largemalformed section idtrailing bytes at end of sectionunexpected content in the  section\00\00\00\a3u\10\00\1a\00\00\00\bdu\10\00\08\00\00\00unexpected end-of-filecore instantiation argumentscore instanceinstantiation arg kindstart function argumentsstart function resultsunexpected end of section or function: data segment extends past end of the sectioninvalid flags byte in data segmentmodule has a duplicate import name `:` that is not allowed in components\d0v\10\00$\00\00\00\f4v\10\00\01\00\00\00\f5v\10\00#\00\00\00called `Option::unwrap()` on a `None` valuecalled `Result::unwrap()` on an `Err` value\00\00\86\00\00\00\04\00\00\00\04\00\00\00\87\00\00\00BrTablecountY\00\00\00\04\00\00\00\04\00\00\00z\00\00\00defaulttargets\00\00\02\01\00\00\0c\00\00\00\04\00\00\00\03\01\00\00reader\00\00Y\00\00\00\14\00\00\00\04\00\00\00\04\01\00\00only the function external type is supported in elem segmentinvalid flags byte in element segmentmalformed mutability\00\00\00Mx\10\00\14\00\00\00invalid memory limits flags\00lx\10\00\1b\00\00\00unexpected data at the end of operatorsinvalid table resizable limits flags\00\b7x\10\00$\00\00\00invalid tag attributes\00\00\e4x\10\00\16\00\00\00invalid value type\00\00\04y\10\00\12\00\00\00/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wasmparser-nostd-0.100.1/src/readers/core/types.rsFuncTypeassertion failed: len_params <= params_results.len()\00\00\00 y\10\00u\00\00\00{\00\00\00\09\00\00\00 y\10\00u\00\00\00\85\00\00\00\1d\00\00\00 y\10\00u\00\00\00\8b\00\00\00\1d\00\00\00typefunction paramsfunction returns/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wasmparser-nostd-0.100.1/src/resources.rs\00'z\10\00l\00\00\00b\00\00\001\00\00\00'z\10\00l\00\00\00q\00\00\001\00\00\00'z\10\00l\00\00\00\98\00\00\002\00\00\00'z\10\00l\00\00\00\a7\00\00\002\00\00\00/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wasmparser-nostd-0.100.1/src/validator/func.rs\00\00\00\d4z\10\00q\00\00\00;\00\00\00Q\00\00\00TypekindY\00\00\00\04\00\00\00\04\00\00\00D\00\00\00Empty\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00u\00\00\00MemArgalign\00h\00\00\00\01\00\00\00\01\00\00\00\05\01\00\00max_alignoffset\00\8f\00\00\00\08\00\00\00\08\00\00\00\06\01\00\00memoryIeee32Ieee64\00\00Y\00\00\00\04\00\00\00\04\00\00\00y\00\00\00V128Y\00\00\00\04\00\00\00\04\00\00\00\07\01\00\00UnreachableNopBlockblockty\00\00Y\00\00\00\04\00\00\00\04\00\00\00t\00\00\00LoopIfElseTryCatchtag_indexThrowRethrowrelative_depthEndBrBrIf\00\00Y\00\00\00\04\00\00\00\04\00\00\00\08\01\00\00ReturnCallfunction_indexCallIndirecttype_indextable_indextable_byte\00Y\00\00\00\04\00\00\00\04\00\00\00E\00\00\00ReturnCallReturnCallIndirectDelegateCatchAllDropSelectTypedSelecttyLocalGetlocal_indexLocalSetLocalTeeGlobalGetglobal_indexGlobalSetI32Loadmemarg\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00\09\01\00\00I64LoadF32LoadF64LoadI32Load8SI32Load8UI32Load16SI32Load16UI64Load8SI64Load8UI64Load16SI64Load16UI64Load32SI64Load32UI32StoreI64StoreF32StoreF64StoreI32Store8I32Store16I64Store8I64Store16I64Store32MemorySizememmem_byteMemoryGrowI32Constvalue\00\00\00Y\00\00\00\04\00\00\00\04\00\00\00n\00\00\00I64ConstY\00\00\00\04\00\00\00\04\00\00\00\0a\01\00\00F32ConstY\00\00\00\04\00\00\00\04\00\00\00\0b\01\00\00F64ConstY\00\00\00\04\00\00\00\04\00\00\00\0c\01\00\00RefNullRefIsNullRefFuncI32EqzI32EqI32NeI32LtSI32LtUI32GtSI32GtUI32LeSI32LeUI32GeSI32GeUI64EqzI64EqI64NeI64LtSI64LtUI64GtSI64GtUI64LeSI64LeUI64GeSI64GeUF32EqF32NeF32LtF32GtF32LeF32GeF64EqF64NeF64LtF64GtF64LeF64GeI32ClzI32CtzI32PopcntI32AddI32SubI32MulI32DivSI32DivUI32RemSI32RemUI32AndI32OrI32XorI32ShlI32ShrSI32ShrUI32RotlI32RotrI64ClzI64CtzI64PopcntI64AddI64SubI64MulI64DivSI64DivUI64RemSI64RemUI64AndI64OrI64XorI64ShlI64ShrSI64ShrUI64RotlI64RotrF32AbsF32NegF32CeilF32FloorF32TruncF32NearestF32SqrtF32AddF32SubF32MulF32DivF32MinF32MaxF32CopysignF64AbsF64NegF64CeilF64FloorF64TruncF64NearestF64SqrtF64AddF64SubF64MulF64DivF64MinF64MaxF64CopysignI32WrapI64I32TruncF32SI32TruncF32UI32TruncF64SI32TruncF64UI64ExtendI32SI64ExtendI32UI64TruncF32SI64TruncF32UI64TruncF64SI64TruncF64UF32ConvertI32SF32ConvertI32UF32ConvertI64SF32ConvertI64UF32DemoteF64F64ConvertI32SF64ConvertI32UF64ConvertI64SF64ConvertI64UF64PromoteF32I32ReinterpretF32I64ReinterpretF64F32ReinterpretI32F64ReinterpretI64I32Extend8SI32Extend16SI64Extend8SI64Extend16SI64Extend32SI32TruncSatF32SI32TruncSatF32UI32TruncSatF64SI32TruncSatF64UI64TruncSatF32SI64TruncSatF32UI64TruncSatF64SI64TruncSatF64UMemoryInitdata_indexDataDropMemoryCopydst_memsrc_memMemoryFillTableInitelem_indextableElemDropTableCopydst_tablesrc_tableTableFillTableGetTableSetTableGrowTableSizeMemoryDiscardMemoryAtomicNotifyMemoryAtomicWait32MemoryAtomicWait64AtomicFenceI32AtomicLoadI64AtomicLoadI32AtomicLoad8UI32AtomicLoad16UI64AtomicLoad8UI64AtomicLoad16UI64AtomicLoad32UI32AtomicStoreI64AtomicStoreI32AtomicStore8I32AtomicStore16I64AtomicStore8I64AtomicStore16I64AtomicStore32I32AtomicRmwAddI64AtomicRmwAddI32AtomicRmw8AddUI32AtomicRmw16AddUI64AtomicRmw8AddUI64AtomicRmw16AddUI64AtomicRmw32AddUI32AtomicRmwSubI64AtomicRmwSubI32AtomicRmw8SubUI32AtomicRmw16SubUI64AtomicRmw8SubUI64AtomicRmw16SubUI64AtomicRmw32SubUI32AtomicRmwAndI64AtomicRmwAndI32AtomicRmw8AndUI32AtomicRmw16AndUI64AtomicRmw8AndUI64AtomicRmw16AndUI64AtomicRmw32AndUI32AtomicRmwOrI64AtomicRmwOrI32AtomicRmw8OrUI32AtomicRmw16OrUI64AtomicRmw8OrUI64AtomicRmw16OrUI64AtomicRmw32OrUI32AtomicRmwXorI64AtomicRmwXorI32AtomicRmw8XorUI32AtomicRmw16XorUI64AtomicRmw8XorUI64AtomicRmw16XorUI64AtomicRmw32XorUI32AtomicRmwXchgI64AtomicRmwXchgI32AtomicRmw8XchgUI32AtomicRmw16XchgUI64AtomicRmw8XchgUI64AtomicRmw16XchgUI64AtomicRmw32XchgUI32AtomicRmwCmpxchgI64AtomicRmwCmpxchgI32AtomicRmw8CmpxchgUI32AtomicRmw16CmpxchgUI64AtomicRmw8CmpxchgUI64AtomicRmw16CmpxchgUI64AtomicRmw32CmpxchgUV128LoadV128Load8x8SV128Load8x8UV128Load16x4SV128Load16x4UV128Load32x2SV128Load32x2UV128Load8SplatV128Load16SplatV128Load32SplatV128Load64SplatV128Load32ZeroV128Load64ZeroV128StoreV128Load8Lane\00\8f\00\00\00\10\00\00\00\08\00\00\00\0d\01\00\00laneV128Load16LaneV128Load32LaneV128Load64LaneV128Store8LaneV128Store16LaneV128Store32LaneV128Store64LaneV128Const\00\00Y\00\00\00\04\00\00\00\04\00\00\00\0e\01\00\00I8x16ShufflelanesI8x16ExtractLaneSI8x16ExtractLaneUI8x16ReplaceLaneI16x8ExtractLaneSI16x8ExtractLaneUI16x8ReplaceLaneI32x4ExtractLaneI32x4ReplaceLaneI64x2ExtractLaneI64x2ReplaceLaneF32x4ExtractLaneF32x4ReplaceLaneF64x2ExtractLaneF64x2ReplaceLaneI8x16SwizzleI8x16SplatI16x8SplatI32x4SplatI64x2SplatF32x4SplatF64x2SplatI8x16EqI8x16NeI8x16LtSI8x16LtUI8x16GtSI8x16GtUI8x16LeSI8x16LeUI8x16GeSI8x16GeUI16x8EqI16x8NeI16x8LtSI16x8LtUI16x8GtSI16x8GtUI16x8LeSI16x8LeUI16x8GeSI16x8GeUI32x4EqI32x4NeI32x4LtSI32x4LtUI32x4GtSI32x4GtUI32x4LeSI32x4LeUI32x4GeSI32x4GeUI64x2EqI64x2NeI64x2LtSI64x2GtSI64x2LeSI64x2GeSF32x4EqF32x4NeF32x4LtF32x4GtF32x4LeF32x4GeF64x2EqF64x2NeF64x2LtF64x2GtF64x2LeF64x2GeV128NotV128AndV128AndNotV128OrV128XorV128BitselectV128AnyTrueI8x16AbsI8x16NegI8x16PopcntI8x16AllTrueI8x16BitmaskI8x16NarrowI16x8SI8x16NarrowI16x8UI8x16ShlI8x16ShrSI8x16ShrUI8x16AddI8x16AddSatSI8x16AddSatUI8x16SubI8x16SubSatSI8x16SubSatUI8x16MinSI8x16MinUI8x16MaxSI8x16MaxUI8x16AvgrUI16x8ExtAddPairwiseI8x16SI16x8ExtAddPairwiseI8x16UI16x8AbsI16x8NegI16x8Q15MulrSatSI16x8AllTrueI16x8BitmaskI16x8NarrowI32x4SI16x8NarrowI32x4UI16x8ExtendLowI8x16SI16x8ExtendHighI8x16SI16x8ExtendLowI8x16UI16x8ExtendHighI8x16UI16x8ShlI16x8ShrSI16x8ShrUI16x8AddI16x8AddSatSI16x8AddSatUI16x8SubI16x8SubSatSI16x8SubSatUI16x8MulI16x8MinSI16x8MinUI16x8MaxSI16x8MaxUI16x8AvgrUI16x8ExtMulLowI8x16SI16x8ExtMulHighI8x16SI16x8ExtMulLowI8x16UI16x8ExtMulHighI8x16UI32x4ExtAddPairwiseI16x8SI32x4ExtAddPairwiseI16x8UI32x4AbsI32x4NegI32x4AllTrueI32x4BitmaskI32x4ExtendLowI16x8SI32x4ExtendHighI16x8SI32x4ExtendLowI16x8UI32x4ExtendHighI16x8UI32x4ShlI32x4ShrSI32x4ShrUI32x4AddI32x4SubI32x4MulI32x4MinSI32x4MinUI32x4MaxSI32x4MaxUI32x4DotI16x8SI32x4ExtMulLowI16x8SI32x4ExtMulHighI16x8SI32x4ExtMulLowI16x8UI32x4ExtMulHighI16x8UI64x2AbsI64x2NegI64x2AllTrueI64x2BitmaskI64x2ExtendLowI32x4SI64x2ExtendHighI32x4SI64x2ExtendLowI32x4UI64x2ExtendHighI32x4UI64x2ShlI64x2ShrSI64x2ShrUI64x2AddI64x2SubI64x2MulI64x2ExtMulLowI32x4SI64x2ExtMulHighI32x4SI64x2ExtMulLowI32x4UI64x2ExtMulHighI32x4UF32x4CeilF32x4FloorF32x4TruncF32x4NearestF32x4AbsF32x4NegF32x4SqrtF32x4AddF32x4SubF32x4MulF32x4DivF32x4MinF32x4MaxF32x4PMinF32x4PMaxF64x2CeilF64x2FloorF64x2TruncF64x2NearestF64x2AbsF64x2NegF64x2SqrtF64x2AddF64x2SubF64x2MulF64x2DivF64x2MinF64x2MaxF64x2PMinF64x2PMaxI32x4TruncSatF32x4SI32x4TruncSatF32x4UF32x4ConvertI32x4SF32x4ConvertI32x4UI32x4TruncSatF64x2SZeroI32x4TruncSatF64x2UZeroF64x2ConvertLowI32x4SF64x2ConvertLowI32x4UF32x4DemoteF64x2ZeroF64x2PromoteLowF32x4I8x16RelaxedSwizzleI32x4RelaxedTruncSatF32x4SI32x4RelaxedTruncSatF32x4UI32x4RelaxedTruncSatF64x2SZeroI32x4RelaxedTruncSatF64x2UZeroF32x4RelaxedFmaF32x4RelaxedFnmaF64x2RelaxedFmaF64x2RelaxedFnmaI8x16RelaxedLaneselectI16x8RelaxedLaneselectI32x4RelaxedLaneselectI64x2RelaxedLaneselectF32x4RelaxedMinF32x4RelaxedMaxF64x2RelaxedMinF64x2RelaxedMaxI16x8RelaxedQ15mulrSI16x8DotI8x16I7x16SI32x4DotI8x16I7x16AddSF32x4RelaxedDotBf16x8AddF32x4I32I64F32F64FuncRefExternRefExceptionTagTypeX\00\00\00\00\00\00\00\01\00\00\00\0f\01\00\00func_type_idxsection size mismatch: unexpected data at the end of the section\00\00\00\16\00\00\00\11\00\00\00\10\00\00\00\12\00\00\00\15\00\00\00\0f\00\00\00\16\00\00\00\0d\00\00\00\0c\00\00\00\09\00\00\00\16\00\00\00\a4\1a\10\00\ba\1a\10\00\cb\1a\10\00\db\1a\10\00\ed\1a\10\00\02\1b\10\00\11\1b\10\00'\1b\10\004\1b\10\00\188\10\00@\1b\10\00\03\00\00\00\03\00\00\00\03\00\00\00\03\00\00\00\07\00\00\00\09\00\00\00\18\95\10\00\1b\95\10\00\1e\95\10\00!\95\10\00$\95\10\00+\95\10\00\01\00\00\00\00\00\00\00\01\00\00\00\01\00\00\00\01\00\00\00\01\00\00\00\14\00\00\00\18\00\00\00\17\00\00\00\15\00\00\00\14\00\00\00\88E\10\00\9cE\10\00\b4E\10\00\cbE\10\00\e0E\10\00\05\00\00\00\04\00\00\00\02\00\00\00\0a|\10\00(|\10\00,|\10\00hT\10\00kT\10\00nT\10\00qT\10\00tT\10\00xT\10\00\7fT\10\00\03\00\00\00\03\00\00\00\03\00\00\00\03\00\00\00\04\00\00\00\07\00\00\00\09\00\00\00\08\00\00\00\05\00\00\00\06\00\00\00\06\00\00\00\03\00\00\00\17o\10\00\95\83\10\00\c4{\10\00\5co\10\006o\10\00\03\00\00\00\03\00\00\00\03\00\00\00\03\00\00\00\04\00\00\00\07\00\00\00\09\00\00\00\18\95\10\00\1b\95\10\00\1e\95\10\00!\95\10\00\e8{\10\00$\95\10\00+\95\10\00/\00\06\05\07\07\07\07\07\07\07\07\07\07\04\03\02\01\00")
   (data $.data (i32.const 1087280) "\01\00\00\00\1c\97\10\00\ff\ff\ff\ff"))

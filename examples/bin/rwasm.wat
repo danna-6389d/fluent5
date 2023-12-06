@@ -54,7 +54,7 @@
       local.get 0
       local.get 1
       local.get 2
-      call 10
+      call 13
     end)
   (func (;5;) (type 0) (param i32)
     (local i32)
@@ -492,7 +492,7 @@
               i32.add
               i32.const 4
               i32.add
-              call 12
+              call 7
               i32.const 0
               local.set 0
               local.get 5
@@ -575,7 +575,7 @@
           i32.ne
           br_if 0 (;@3;)
           local.get 0
-          call 24
+          call 8
         end
         local.get 6
         i32.const -1
@@ -690,13 +690,64 @@
       local.get 2
       i32.const 8
       i32.const 240
-      call 10
+      call 13
     end
     local.get 1
     i32.const 16
     i32.add
     global.set 0)
   (func (;7;) (type 0) (param i32)
+    (local i32)
+    local.get 0
+    i32.load
+    local.tee 1
+    local.get 1
+    i32.load
+    local.tee 1
+    i32.const -1
+    i32.add
+    i32.store
+    block  ;; label = @1
+      local.get 1
+      i32.const 1
+      i32.ne
+      br_if 0 (;@1;)
+      local.get 0
+      call 8
+    end)
+  (func (;8;) (type 0) (param i32)
+    (local i32 i32)
+    block  ;; label = @1
+      local.get 0
+      i32.load
+      local.tee 1
+      i32.const -1
+      i32.eq
+      br_if 0 (;@1;)
+      local.get 0
+      i32.load offset=4
+      local.set 2
+      local.get 1
+      local.get 1
+      i32.load offset=4
+      local.tee 0
+      i32.const -1
+      i32.add
+      i32.store offset=4
+      local.get 0
+      i32.const 1
+      i32.ne
+      br_if 0 (;@1;)
+      local.get 1
+      i32.const 4
+      local.get 2
+      i32.const 11
+      i32.add
+      i32.const -4
+      i32.and
+      call 4
+    end)
+  (func (;9;) (type 0) (param i32)
     local.get 0
     i32.load
     local.get 0
@@ -709,7 +760,7 @@
     i32.add
     i32.load
     call 3)
-  (func (;8;) (type 0) (param i32)
+  (func (;10;) (type 0) (param i32)
     (local i32 i32)
     block  ;; label = @1
       local.get 0
@@ -738,7 +789,19 @@
       local.get 2
       call 4
     end)
-  (func (;9;) (type 0) (param i32)
+  (func (;11;) (type 0) (param i32)
+    block  ;; label = @1
+      local.get 0
+      i32.load
+      i32.const 5
+      i32.ne
+      br_if 0 (;@1;)
+      local.get 0
+      i32.const 4
+      i32.add
+      call 7
+    end)
+  (func (;12;) (type 0) (param i32)
     (local i32 i32 i32)
     block  ;; label = @1
       block  ;; label = @2
@@ -830,7 +893,7 @@
               local.get 0
               i32.const 4
               i32.const 12
-              call 10
+              call 13
               return
             end
             block  ;; label = @5
@@ -846,19 +909,19 @@
                         local.get 0
                         i32.const 8
                         i32.add
-                        call 7
+                        call 9
                         return
                       end
                       local.get 0
                       i32.const 4
                       i32.add
-                      call 7
+                      call 9
                       return
                     end
                     local.get 0
                     i32.const 4
                     i32.add
-                    call 7
+                    call 9
                     local.get 0
                     i32.const 20
                     i32.add
@@ -868,7 +931,7 @@
                   local.get 0
                   i32.const 4
                   i32.add
-                  call 7
+                  call 9
                   local.get 0
                   i32.const 20
                   i32.add
@@ -882,27 +945,27 @@
                 local.get 0
                 i32.const 4
                 i32.add
-                call 7
+                call 9
                 local.get 0
                 i32.const 20
                 i32.add
-                call 12
+                call 7
                 local.get 0
                 i32.const 32
                 i32.add
-                call 12
+                call 7
                 return
               end
               local.get 0
               i32.const 4
               i32.add
-              call 7
+              call 9
               return
             end
             local.get 0
             i32.const 4
             i32.add
-            call 7
+            call 9
             return
           end
           block  ;; label = @4
@@ -922,11 +985,11 @@
           local.get 0
           i32.const 8
           i32.add
-          call 12
+          call 7
           local.get 0
           i32.const 20
           i32.add
-          call 12
+          call 7
           return
         end
         block  ;; label = @3
@@ -947,28 +1010,28 @@
             br_if 0 (;@4;)
             local.get 0
             i32.load offset=4
-            call 13
+            call 14
           end
           local.get 0
           i32.const 4
           i32.const 8
-          call 10
+          call 13
           return
         end
         local.get 0
         i32.const 8
         i32.add
         i32.load
-        call 13
+        call 14
         return
       end
       local.get 0
       i32.const 4
       i32.add
-      call 7
+      call 9
       return
     end)
-  (func (;10;) (type 6) (param i32 i32 i32)
+  (func (;13;) (type 6) (param i32 i32 i32)
     (local i32)
     global.get 0
     i32.const 16
@@ -1047,38 +1110,7 @@
     i32.const 16
     i32.add
     global.set 0)
-  (func (;11;) (type 0) (param i32)
-    block  ;; label = @1
-      local.get 0
-      i32.load
-      i32.const 5
-      i32.ne
-      br_if 0 (;@1;)
-      local.get 0
-      i32.const 4
-      i32.add
-      call 12
-    end)
-  (func (;12;) (type 0) (param i32)
-    (local i32)
-    local.get 0
-    i32.load
-    local.tee 1
-    local.get 1
-    i32.load
-    local.tee 1
-    i32.const -1
-    i32.add
-    i32.store
-    block  ;; label = @1
-      local.get 1
-      i32.const 1
-      i32.ne
-      br_if 0 (;@1;)
-      local.get 0
-      call 24
-    end)
-  (func (;13;) (type 0) (param i32)
+  (func (;14;) (type 0) (param i32)
     local.get 0
     i32.const 8
     i32.add
@@ -1091,9 +1123,9 @@
     local.get 0
     i32.const 4
     i32.const 24
-    call 10)
-  (func (;14;) (type 8))
-  (func (;15;) (type 8)
+    call 13)
+  (func (;15;) (type 8))
+  (func (;16;) (type 8)
     (local i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i64)
     global.get 0
     i32.const 2576
@@ -1135,13 +1167,13 @@
           i32.store16 offset=1548
           i32.const 16
           i32.const 8
-          call 16
+          call 17
           local.tee 3
           i32.const 10
           i32.store16
           i32.const 12
           i32.const 4
-          call 16
+          call 17
           local.tee 4
           i32.const 0
           i32.store16 offset=8
@@ -1153,7 +1185,7 @@
           drop
           i32.const 8
           i32.const 240
-          call 17
+          call 18
           local.tee 5
           i32.eqz
           br_if 1 (;@2;)
@@ -1687,7 +1719,7 @@
           i32.const 3
           i32.add
           local.get 1
-          call 18
+          call 19
           block  ;; label = @4
             local.get 0
             i32.load offset=1760
@@ -1817,7 +1849,7 @@
             i32.add
             i32.const 1048576
             i32.const 1048632
-            call 19
+            call 20
             unreachable
           end
           local.get 0
@@ -2034,7 +2066,7 @@
           local.get 0
           i32.const 1888
           i32.add
-          call 20
+          call 21
           local.get 0
           i32.load8_u offset=1648
           i32.const 25
@@ -2089,7 +2121,7 @@
             i32.add
             i32.const 12
             i32.add
-            call 21
+            call 22
           end
           local.get 0
           i32.load offset=1908
@@ -2113,7 +2145,7 @@
               i32.add
               local.set 5
               local.get 4
-              call 7
+              call 9
               local.get 4
               i32.const 20
               i32.add
@@ -2214,7 +2246,7 @@
               i32.add
               local.set 5
               local.get 4
-              call 8
+              call 10
               local.get 4
               i32.const 16
               i32.add
@@ -2236,7 +2268,7 @@
           local.get 0
           i32.const 1996
           i32.add
-          call 22
+          call 23
           block  ;; label = @4
             local.get 0
             i32.const 1976
@@ -2282,7 +2314,7 @@
                   br_if 1 (;@6;)
                 end
                 local.get 5
-                call 8
+                call 10
               end
               local.get 5
               i32.const 24
@@ -2302,7 +2334,7 @@
                 i32.ne
                 br_if 0 (;@6;)
                 local.get 2
-                call 23
+                call 24
               end
               local.get 4
               i32.const -1
@@ -2349,7 +2381,7 @@
                 i32.eq
                 br_if 0 (;@6;)
                 local.get 5
-                call 8
+                call 10
               end
               local.get 5
               i32.const 24
@@ -2369,7 +2401,7 @@
                 i32.ne
                 br_if 0 (;@6;)
                 local.get 2
-                call 24
+                call 8
               end
               local.get 4
               i32.const -1
@@ -2486,9 +2518,9 @@
     i32.add
     i32.const 1048576
     i32.const 1048648
-    call 19
+    call 20
     unreachable)
-  (func (;16;) (type 2) (param i32 i32) (result i32)
+  (func (;17;) (type 2) (param i32 i32) (result i32)
     block  ;; label = @1
       local.get 1
       local.get 0
@@ -2502,7 +2534,7 @@
     local.get 0
     call 30
     unreachable)
-  (func (;17;) (type 2) (param i32 i32) (result i32)
+  (func (;18;) (type 2) (param i32 i32) (result i32)
     (local i32 i32)
     global.get 0
     i32.const 16
@@ -2585,7 +2617,7 @@
     i32.add
     global.set 0
     local.get 0)
-  (func (;18;) (type 4) (param i32 i32 i32 i32)
+  (func (;19;) (type 4) (param i32 i32 i32 i32)
     (local i32 i32 i32 i32 i32 i32 i32 i32 i32 i64 i32 i64 i32 i32 i64 i64 i32 i32 i64 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32)
     global.get 0
     i32.const 416
@@ -4208,7 +4240,7 @@
                                                                                           local.get 11
                                                                                           i32.const 2
                                                                                           i32.shl
-                                                                                          call 10
+                                                                                          call 13
                                                                                           br 24 (;@19;)
                                                                                         end
                                                                                         local.get 4
@@ -5826,7 +5858,7 @@
                               local.get 16
                               i32.const 4
                               i32.const 24
-                              call 10
+                              call 13
                               i32.const 1
                               local.set 11
                               local.get 26
@@ -6199,7 +6231,7 @@
                     local.get 1
                     i32.const 676
                     i32.add
-                    call 22
+                    call 23
                     block  ;; label = @9
                       local.get 1
                       i32.const 644
@@ -8323,7 +8355,7 @@
           i32.add
           i32.const 1056492
           i32.const 1056600
-          call 19
+          call 20
           unreachable
         end
         local.get 6
@@ -8336,7 +8368,7 @@
     local.get 11
     call 30
     unreachable)
-  (func (;19;) (type 9) (param i32 i32 i32 i32 i32)
+  (func (;20;) (type 9) (param i32 i32 i32 i32 i32)
     (local i32)
     global.get 0
     i32.const 64
@@ -8399,7 +8431,7 @@
     local.get 4
     call 33
     unreachable)
-  (func (;20;) (type 3) (param i32 i32)
+  (func (;21;) (type 3) (param i32 i32)
     (local i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i64 i32 i32 i32 i32 i64 i32 i32 i32 i64 i64 i32 i32 i32 i64 i32 i32 i32 i32 i32 i32 i32)
     global.get 0
     i32.const 352
@@ -10098,7 +10130,7 @@
                                                   local.get 2
                                                   i32.const 324
                                                   i32.add
-                                                  call 12
+                                                  call 7
                                                   br 2 (;@21;)
                                                 end
                                                 local.get 7
@@ -11516,7 +11548,7 @@
                           local.get 2
                           i32.const 324
                           i32.add
-                          call 12
+                          call 7
                           br 3 (;@8;)
                         end
                         local.get 2
@@ -12712,7 +12744,7 @@
     i32.const 352
     i32.add
     global.set 0)
-  (func (;21;) (type 0) (param i32)
+  (func (;22;) (type 0) (param i32)
     (local i32 i32)
     block  ;; label = @1
       local.get 0
@@ -12746,7 +12778,7 @@
       i32.and
       call 4
     end)
-  (func (;22;) (type 0) (param i32)
+  (func (;23;) (type 0) (param i32)
     (local i32 i32 i32 i32 i32 i32 i32)
     global.get 0
     i32.const 16
@@ -12972,7 +13004,7 @@
     i32.const 16
     i32.add
     global.set 0)
-  (func (;23;) (type 0) (param i32)
+  (func (;24;) (type 0) (param i32)
     (local i32 i32 i32 i32 i32 i32)
     local.get 0
     i32.load
@@ -13052,38 +13084,6 @@
       i32.shl
       i32.const 8
       i32.or
-      call 4
-    end)
-  (func (;24;) (type 0) (param i32)
-    (local i32 i32)
-    block  ;; label = @1
-      local.get 0
-      i32.load
-      local.tee 1
-      i32.const -1
-      i32.eq
-      br_if 0 (;@1;)
-      local.get 0
-      i32.load offset=4
-      local.set 2
-      local.get 1
-      local.get 1
-      i32.load offset=4
-      local.tee 0
-      i32.const -1
-      i32.add
-      i32.store offset=4
-      local.get 0
-      i32.const 1
-      i32.ne
-      br_if 0 (;@1;)
-      local.get 1
-      i32.const 4
-      local.get 2
-      i32.const 11
-      i32.add
-      i32.const -4
-      i32.and
       call 4
     end)
   (func (;25;) (type 3) (param i32 i32)
@@ -13550,7 +13550,7 @@
           drop
           i32.const 1
           local.get 2
-          call 17
+          call 18
           local.tee 3
           i32.eqz
           br_if 2 (;@1;)
@@ -13706,7 +13706,7 @@
               drop
               i32.const 1
               local.get 2
-              call 17
+              call 18
               local.set 1
               br 2 (;@3;)
             end
@@ -13724,7 +13724,7 @@
           drop
           i32.const 1
           local.get 2
-          call 17
+          call 18
           local.set 1
         end
         block  ;; label = @3
@@ -13781,7 +13781,7 @@
     block  ;; label = @1
       local.get 2
       local.get 3
-      call 17
+      call 18
       local.tee 4
       i32.eqz
       br_if 0 (;@1;)
@@ -13798,7 +13798,7 @@
       local.get 0
       local.get 2
       local.get 1
-      call 10
+      call 13
     end
     local.get 4)
   (func (;40;) (type 3) (param i32 i32)
@@ -13917,7 +13917,7 @@
       i32.load
       i32.const 1
       local.get 1
-      call 10
+      call 13
     end)
   (func (;43;) (type 1) (param i32 i32 i32) (result i32)
     (local i32)
@@ -14487,7 +14487,7 @@
           drop
           i32.const 1
           local.get 2
-          call 17
+          call 18
           local.tee 3
           i32.eqz
           br_if 2 (;@1;)
@@ -14570,7 +14570,7 @@
     i32.add
     i32.const 1048892
     i32.const 1048936
-    call 19
+    call 20
     unreachable)
   (func (;49;) (type 2) (param i32 i32) (result i32)
     local.get 0
@@ -21058,7 +21058,7 @@
     drop
     local.get 0
     local.get 1
-    call 17)
+    call 18)
   (func (;104;) (type 20) (result i32)
     (local i32)
     block  ;; label = @1
@@ -21333,7 +21333,7 @@
     i32.const 184
     local.get 2
     select
-    call 10
+    call 13
     local.get 0
     local.get 5
     i32.store
@@ -21372,7 +21372,7 @@
     i32.const 184
     local.get 2
     select
-    call 10
+    call 13
     local.get 0
     local.get 5
     i32.store
@@ -21411,7 +21411,7 @@
     i32.const 144
     local.get 2
     select
-    call 10
+    call 13
     local.get 0
     local.get 5
     i32.store
@@ -22221,7 +22221,7 @@
     (local i32)
     i32.const 8
     i32.const 4
-    call 16
+    call 17
     local.tee 1
     local.get 0
     i32.store offset=4
@@ -22239,7 +22239,7 @@
       drop
       local.get 1
       local.get 2
-      call 17
+      call 18
       local.set 1
     end
     local.get 0
@@ -23546,7 +23546,7 @@
       local.get 0
       i32.load offset=8
       local.get 2
-      call 10
+      call 13
     end)
   (func (;153;) (type 3) (param i32 i32)
     (local i32 i32)
@@ -24566,7 +24566,7 @@
     i32.add
     i32.const 1064408
     i32.const 1065972
-    call 19
+    call 20
     unreachable)
   (func (;159;) (type 3) (param i32 i32)
     (local i32 i32 i32 i32 i32)
@@ -24950,7 +24950,7 @@
           i32.ne
           br_if 1 (;@2;)
           local.get 2
-          call 24
+          call 8
           br 1 (;@2;)
         end
         return
@@ -24973,7 +24973,7 @@
       local.get 0
       i32.const 1
       local.get 1
-      call 10
+      call 13
     end)
   (func (;166;) (type 3) (param i32 i32)
     (local i32 i32)
@@ -25018,7 +25018,7 @@
           i32.ne
           br_if 1 (;@2;)
           local.get 3
-          call 23
+          call 24
           br 1 (;@2;)
         end
         return
@@ -25113,7 +25113,7 @@
       i32.add
       i32.const 1053196
       i32.const 1053440
-      call 19
+      call 20
       unreachable
     end
     local.get 0
@@ -25325,12 +25325,12 @@
       local.get 1
       i32.const 4
       i32.const 24
-      call 10
+      call 13
     end
     local.get 0
     i32.const 4
     i32.const 8
-    call 10)
+    call 13)
   (func (;177;) (type 25) (param i32 i64) (result i32)
     (local i32 i32 i64)
     global.get 0
@@ -26182,7 +26182,7 @@
       local.get 0
       i32.const 8
       i32.const 4
-      call 16
+      call 17
       local.tee 2
       i32.store offset=4
       local.get 2
@@ -28114,17 +28114,17 @@
           br_if 0 (;@3;)
           local.get 1
           i32.load offset=4
-          call 13
+          call 14
         end
         local.get 1
         i32.const 4
         i32.const 8
-        call 10
+        call 13
       end
       return
     end
     local.get 1
-    call 13)
+    call 14)
   (func (;246;) (type 2) (param i32 i32) (result i32)
     local.get 0
     i32.load
@@ -28288,7 +28288,7 @@
       i32.add
       i32.const 1054436
       i32.const 1056600
-      call 19
+      call 20
       unreachable
     end
     local.get 7
@@ -28370,7 +28370,7 @@
                   local.get 2
                   i32.load offset=8
                   local.get 3
-                  call 10
+                  call 13
                   br 1 (;@6;)
                 end
                 local.get 0
@@ -28386,7 +28386,7 @@
               local.get 0
               i32.const 4
               i32.const 12
-              call 10
+              call 13
               return
             end
             block  ;; label = @5
@@ -28442,11 +28442,11 @@
                 local.get 0
                 i32.const 20
                 i32.add
-                call 12
+                call 7
                 local.get 0
                 i32.const 32
                 i32.add
-                call 12
+                call 7
                 return
               end
               local.get 0
@@ -28478,11 +28478,11 @@
           local.get 0
           i32.const 8
           i32.add
-          call 12
+          call 7
           local.get 0
           i32.const 20
           i32.add
-          call 12
+          call 7
           return
         end
         local.get 0
@@ -33031,7 +33031,7 @@
       i32.add
       i32.const 1057168
       i32.const 1057264
-      call 19
+      call 20
       unreachable
     end
     local.get 2
@@ -33069,7 +33069,7 @@
       i32.add
       i32.const 1057168
       i32.const 1057232
-      call 19
+      call 20
       unreachable
     end
     local.get 2
@@ -33107,7 +33107,7 @@
       i32.add
       i32.const 1057168
       i32.const 1057200
-      call 19
+      call 20
       unreachable
     end
     local.get 2
@@ -44233,7 +44233,7 @@
                   i32.add
                   i32.const 1056492
                   i32.const 1056584
-                  call 19
+                  call 20
                   unreachable
                 end
                 local.get 9
@@ -46077,7 +46077,7 @@
     local.get 1
     i32.const 3
     i32.shl
-    call 10)
+    call 13)
   (func (;307;) (type 10) (param i32 i32 i32 i32) (result i32)
     (local i32)
     global.get 0
@@ -46480,7 +46480,7 @@
     local.get 0
     i32.const 3
     i32.shl
-    call 17)
+    call 18)
   (func (;317;) (type 6) (param i32 i32 i32)
     block  ;; label = @1
       block  ;; label = @2
@@ -47767,7 +47767,7 @@
                 i32.add
                 i32.const 1057948
                 i32.const 1058300
-                call 19
+                call 20
                 unreachable
               end
               i32.const 1
@@ -47858,7 +47858,7 @@
       i32.add
       i32.const 1057948
       i32.const 1058224
-      call 19
+      call 20
       unreachable
     end
     local.get 2
@@ -47880,7 +47880,7 @@
     i32.add
     i32.const 1057964
     i32.const 1058376
-    call 19
+    call 20
     unreachable)
   (func (;363;) (type 6) (param i32 i32 i32)
     local.get 0
@@ -55221,7 +55221,7 @@
                                                                                                                                                                                                                                                                                                                                                 local.get 3
                                                                                                                                                                                                                                                                                                                                                 i32.const 616
                                                                                                                                                                                                                                                                                                                                                 i32.add
-                                                                                                                                                                                                                                                                                                                                                call 12
+                                                                                                                                                                                                                                                                                                                                                call 7
                                                                                                                                                                                                                                                                                                                                                 br 162 (;@4;)
                                                                                                                                                                                                                                                                                                                                               end
                                                                                                                                                                                                                                                                                                                                               local.get 3
@@ -55231,7 +55231,7 @@
                                                                                                                                                                                                                                                                                                                                             local.get 3
                                                                                                                                                                                                                                                                                                                                             i32.const 616
                                                                                                                                                                                                                                                                                                                                             i32.add
-                                                                                                                                                                                                                                                                                                                                            call 12
+                                                                                                                                                                                                                                                                                                                                            call 7
                                                                                                                                                                                                                                                                                                                                             br 161 (;@3;)
                                                                                                                                                                                                                                                                                                                                           end
                                                                                                                                                                                                                                                                                                                                           local.get 1
@@ -55446,7 +55446,7 @@
                                                                                                                                                                                                                                                                                                                                               local.get 3
                                                                                                                                                                                                                                                                                                                                               i32.const 616
                                                                                                                                                                                                                                                                                                                                               i32.add
-                                                                                                                                                                                                                                                                                                                                              call 12
+                                                                                                                                                                                                                                                                                                                                              call 7
                                                                                                                                                                                                                                                                                                                                               br 162 (;@3;)
                                                                                                                                                                                                                                                                                                                                             end
                                                                                                                                                                                                                                                                                                                                             local.get 3
@@ -55456,7 +55456,7 @@
                                                                                                                                                                                                                                                                                                                                           local.get 3
                                                                                                                                                                                                                                                                                                                                           i32.const 616
                                                                                                                                                                                                                                                                                                                                           i32.add
-                                                                                                                                                                                                                                                                                                                                          call 12
+                                                                                                                                                                                                                                                                                                                                          call 7
                                                                                                                                                                                                                                                                                                                                           br 160 (;@3;)
                                                                                                                                                                                                                                                                                                                                         end
                                                                                                                                                                                                                                                                                                                                         local.get 1
@@ -55604,7 +55604,7 @@
                                                                                                                                                                                                                                                                                                                                         local.get 3
                                                                                                                                                                                                                                                                                                                                         i32.const 680
                                                                                                                                                                                                                                                                                                                                         i32.add
-                                                                                                                                                                                                                                                                                                                                        call 12
+                                                                                                                                                                                                                                                                                                                                        call 7
                                                                                                                                                                                                                                                                                                                                         local.get 3
                                                                                                                                                                                                                                                                                                                                         i32.const 19
                                                                                                                                                                                                                                                                                                                                         i32.store16 offset=680
@@ -55758,7 +55758,7 @@
                                                                                                                                                                                                                                                                                                                                       local.get 3
                                                                                                                                                                                                                                                                                                                                       i32.const 616
                                                                                                                                                                                                                                                                                                                                       i32.add
-                                                                                                                                                                                                                                                                                                                                      call 12
+                                                                                                                                                                                                                                                                                                                                      call 7
                                                                                                                                                                                                                                                                                                                                       br 157 (;@4;)
                                                                                                                                                                                                                                                                                                                                     end
                                                                                                                                                                                                                                                                                                                                     local.get 4
@@ -66143,7 +66143,7 @@
                 drop
                 i32.const 1
                 local.get 7
-                call 17
+                call 18
                 local.tee 6
                 i32.eqz
                 br_if 3 (;@3;)
@@ -66179,7 +66179,7 @@
             drop
             i32.const 4
             i32.const 24
-            call 17
+            call 18
             local.tee 6
             i32.eqz
             br_if 3 (;@1;)
@@ -66219,7 +66219,7 @@
       i32.add
       i32.const 1048836
       i32.const 1048876
-      call 19
+      call 20
       unreachable
     end
     i32.const 24
@@ -66862,7 +66862,7 @@
     block  ;; label = @1
       i32.const 4
       i32.const 24
-      call 17
+      call 18
       local.tee 0
       br_if 0 (;@1;)
       i32.const 24
@@ -66957,7 +66957,7 @@
     i32.add
     i32.const 1070172
     i32.const 1070532
-    call 19
+    call 20
     unreachable)
   (func (;430;) (type 2) (param i32 i32) (result i32)
     (local i32 i32)
@@ -84376,7 +84376,7 @@
       i32.ne
       br_if 0 (;@1;)
       local.get 0
-      call 24
+      call 8
     end)
   (func (;501;) (type 0) (param i32)
     block  ;; label = @1
@@ -94494,7 +94494,7 @@
                       local.get 4
                       i32.const 8
                       local.get 0
-                      call 10
+                      call 13
                       local.get 6
                       i32.load offset=4
                       local.set 7
@@ -94508,7 +94508,7 @@
                     drop
                     i32.const 8
                     local.get 9
-                    call 17
+                    call 18
                     local.tee 4
                     br_if 4 (;@4;)
                   end
@@ -94541,7 +94541,7 @@
             i32.add
             i32.const 1064424
             i32.const 1064568
-            call 19
+            call 20
             unreachable
           end
           local.get 4
@@ -95055,7 +95055,7 @@
       local.get 1
       i32.load offset=8
       local.get 2
-      call 10
+      call 13
     end)
   (func (;542;) (type 2) (param i32 i32) (result i32)
     (local i32)
@@ -103503,7 +103503,7 @@
     block  ;; label = @1
       local.get 1
       local.get 0
-      call 17
+      call 18
       local.tee 1
       i32.eqz
       br_if 0 (;@1;)
@@ -105381,7 +105381,7 @@
       local.get 0
       i32.const 4
       i32.const 176
-      call 10
+      call 13
     end)
   (func (;593;) (type 0) (param i32)
     local.get 0
@@ -105568,7 +105568,7 @@
     i32.add
     i32.const 1070172
     i32.const 1070500
-    call 19
+    call 20
     unreachable)
   (func (;599;) (type 3) (param i32 i32)
     (local i32 i32 i32 i32 i32 i32 i32 i32 i32)
@@ -106359,7 +106359,7 @@
         end
         local.get 1
         i32.load offset=12
-        call 13
+        call 14
       end
       local.get 2
       i32.const 2
@@ -106463,7 +106463,7 @@
       local.get 1
       i32.const 2
       i32.shl
-      call 10
+      call 13
     end)
   (func (;609;) (type 4) (param i32 i32 i32 i32)
     (local i32)
@@ -107435,7 +107435,7 @@
                                                                                                                                     local.get 25
                                                                                                                                     i32.const 1
                                                                                                                                     local.get 24
-                                                                                                                                    call 10
+                                                                                                                                    call 13
                                                                                                                                     br 50 (;@14;)
                                                                                                                                   end
                                                                                                                                   local.get 21
@@ -107737,7 +107737,7 @@
                                                                                                                                                   local.get 7
                                                                                                                                                   i32.const 1
                                                                                                                                                   local.get 8
-                                                                                                                                                  call 10
+                                                                                                                                                  call 13
                                                                                                                                                 end
                                                                                                                                                 local.get 3
                                                                                                                                                 local.get 23
@@ -107952,7 +107952,7 @@
                                                                                                                                                     local.get 3
                                                                                                                                                     i32.const 1384
                                                                                                                                                     i32.add
-                                                                                                                                                    call 12
+                                                                                                                                                    call 7
                                                                                                                                                     local.get 5
                                                                                                                                                     local.get 6
                                                                                                                                                     i32.const 2
@@ -107998,7 +107998,7 @@
                                                                                                                                             i32.add
                                                                                                                                             i32.const 1054436
                                                                                                                                             i32.const 1056600
-                                                                                                                                            call 19
+                                                                                                                                            call 20
                                                                                                                                             unreachable
                                                                                                                                           end
                                                                                                                                           local.get 6
@@ -111329,7 +111329,7 @@
                                                                                                                 local.get 8
                                                                                                                 i32.const 4
                                                                                                                 i32.shl
-                                                                                                                call 10
+                                                                                                                call 13
                                                                                                                 br 3 (;@51;)
                                                                                                               end
                                                                                                               i32.const 0
@@ -111625,7 +111625,7 @@
                                                                                                           local.get 5
                                                                                                           i32.const 12
                                                                                                           i32.mul
-                                                                                                          call 10
+                                                                                                          call 13
                                                                                                         end
                                                                                                         i32.const 1
                                                                                                         local.set 8
@@ -114818,7 +114818,7 @@
                                                                                       local.get 3
                                                                                       i32.const 1496
                                                                                       i32.add
-                                                                                      call 12
+                                                                                      call 7
                                                                                       local.get 12
                                                                                       local.get 3
                                                                                       i32.const 728
@@ -115342,7 +115342,7 @@
                                                                               i32.add
                                                                               i32.const 1077564
                                                                               i32.const 1077816
-                                                                              call 19
+                                                                              call 20
                                                                               unreachable
                                                                             end
                                                                             local.get 10
@@ -115418,7 +115418,7 @@
                                                                                 local.get 3
                                                                                 i32.const 1384
                                                                                 i32.add
-                                                                                call 12
+                                                                                call 7
                                                                                 local.get 3
                                                                                 i32.const 888
                                                                                 i32.add
@@ -116283,7 +116283,7 @@
                                                                   drop
                                                                   i32.const 4
                                                                   i32.const 52
-                                                                  call 17
+                                                                  call 18
                                                                   local.tee 8
                                                                   i32.eqz
                                                                   br_if 1 (;@30;)
@@ -119142,7 +119142,7 @@
                                                                           i32.const 2147483632
                                                                           i32.and
                                                                           local.tee 29
-                                                                          call 17
+                                                                          call 18
                                                                           local.tee 22
                                                                           i32.eqz
                                                                           br_if 0 (;@35;)
@@ -119174,7 +119174,7 @@
                                                                                 local.get 22
                                                                                 i32.const 4
                                                                                 local.get 29
-                                                                                call 10
+                                                                                call 13
                                                                                 br 12 (;@26;)
                                                                               end
                                                                               block  ;; label = @38
@@ -120691,7 +120691,7 @@
                                                       local.get 1
                                                       i32.const 676
                                                       i32.add
-                                                      call 22
+                                                      call 23
                                                       local.get 1
                                                       local.get 15
                                                       i32.store offset=684
@@ -120710,7 +120710,7 @@
                                                     local.get 3
                                                     i32.const 504
                                                     i32.add
-                                                    call 22
+                                                    call 23
                                                     local.get 32
                                                     i64.const 255
                                                     i64.and
@@ -124318,7 +124318,7 @@
       local.get 8
       i32.const 2
       i32.shl
-      call 10
+      call 13
     end
     local.get 3
     i32.const 2144
@@ -124402,7 +124402,7 @@
       local.get 0
       i32.const 4
       i32.const 52
-      call 10
+      call 13
     end)
   (func (;614;) (type 3) (param i32 i32)
     block  ;; label = @1
@@ -127983,7 +127983,7 @@
       block  ;; label = @2
         i32.const 4
         i32.const 40
-        call 17
+        call 18
         local.tee 7
         i32.eqz
         br_if 0 (;@2;)
@@ -128423,7 +128423,7 @@
           drop
           i32.const 4
           i32.const 176
-          call 17
+          call 18
           local.tee 2
           br_if 1 (;@2;)
           i32.const 176
@@ -128939,7 +128939,7 @@
         br_if 0 (;@2;)
         local.get 1
         i32.load
-        call 13
+        call 14
       end
       local.get 2
       i32.const 6
@@ -129034,7 +129034,7 @@
         br_if 0 (;@2;)
         local.get 1
         i32.load offset=8
-        call 13
+        call 14
       end
       local.get 2
       br_if 0 (;@1;)
@@ -134707,7 +134707,7 @@
                   i32.load offset=4
                   i32.const 1
                   local.get 3
-                  call 10
+                  call 13
                   br 5 (;@2;)
                 end
                 local.get 4
@@ -134810,7 +134810,7 @@
           local.get 6
           i32.const 28
           i32.mul
-          call 10
+          call 13
         end
         local.get 4
         i32.const 16
@@ -134855,7 +134855,7 @@
         local.get 6
         i32.const 28
         i32.mul
-        call 10
+        call 13
         br 0 (;@2;)
       end
     end)
@@ -135127,7 +135127,7 @@
     drop
     i32.const 4
     local.get 0
-    call 17)
+    call 18)
   (func (;721;) (type 20) (result i32)
     (local i32)
     block  ;; label = @1
@@ -135547,7 +135547,7 @@
     i32.const 316
     local.get 2
     select
-    call 10
+    call 13
     local.get 0
     local.get 5
     i32.store
@@ -135586,7 +135586,7 @@
     i32.const 140
     local.get 2
     select
-    call 10
+    call 13
     local.get 0
     local.get 5
     i32.store
@@ -135625,7 +135625,7 @@
     i32.const 52
     local.get 2
     select
-    call 10
+    call 13
     local.get 0
     local.get 5
     i32.store
@@ -135664,7 +135664,7 @@
     i32.const 140
     local.get 2
     select
-    call 10
+    call 13
     local.get 0
     local.get 5
     i32.store
@@ -135703,7 +135703,7 @@
     i32.const 96
     local.get 2
     select
-    call 10
+    call 13
     local.get 0
     local.get 5
     i32.store
@@ -137899,7 +137899,7 @@
     block  ;; label = @1
       i32.const 4
       i32.const 24
-      call 17
+      call 18
       local.tee 5
       br_if 0 (;@1;)
       i32.const 24
@@ -146281,7 +146281,7 @@
         end
         local.get 1
         i32.load offset=12
-        call 13
+        call 14
       end
       local.get 2
       i32.const 2
@@ -146603,7 +146603,7 @@
       local.get 1
       i32.const 4
       i32.shl
-      call 10
+      call 13
     end)
   (func (;809;) (type 0) (param i32)
     (local i32 i32 i32)
@@ -146701,7 +146701,7 @@
       local.get 0
       i32.const 4
       i32.const 40
-      call 10
+      call 13
     end)
   (func (;812;) (type 8)
     i32.const 1074936
@@ -146941,7 +146941,7 @@
       i32.eqz
       br_if 0 (;@1;)
       local.get 0
-      call 13
+      call 14
     end)
   (func (;819;) (type 7) (param i32) (result i32)
     (local i32 i32 i32)
@@ -147011,7 +147011,7 @@
         br_table 1 (;@1;) 0 (;@2;) 1 (;@1;) 0 (;@2;)
       end
       local.get 1
-      call 13
+      call 14
     end)
   (func (;821;) (type 3) (param i32 i32)
     (local i32 i32 i32)
@@ -148262,7 +148262,7 @@
     local.get 0
     i32.const 4
     i32.const 24
-    call 10)
+    call 13)
   (func (;839;) (type 0) (param i32)
     local.get 0
     i32.load
@@ -150028,9 +150028,9 @@
   (global (;1;) i32 (i32.const 1086857))
   (global (;2;) i32 (i32.const 1086864))
   (export "memory" (memory 0))
-  (export "deploy" (func 14))
-  (export "main" (func 15))
+  (export "deploy" (func 15))
+  (export "main" (func 16))
   (export "__data_end" (global 1))
   (export "__heap_base" (global 2))
-  (elem (;0;) (i32.const 1) func 860 862 601 70 59 60 34 255 49 61 90 91 64 63 150 782 355 357 359 356 358 360 305 542 182 349 200 595 596 334 323 324 368 417 93 240 239 238 237 236 235 234 233 231 230 229 228 227 226 225 224 223 222 221 220 219 218 216 476 66 640 68 396 169 168 709 804 831 9 298 42 43 44 45 41 67 101 62 71 72 74 95 100 176 386 509 857 371 507 844 320 308 312 354 310 391 390 715 348 96 407 347 406 350 513 502 94 367 834 330 847 369 340 339 341 326 345 394 327 531 528 530 532 520 395 516 519 529 523 514 515 524 351 399 344 343 840 352 832 388 392 389 387 511 842 850 518 370 385 402 814 329 319 325 383 398 503 508 510 393 342 366 499 505 498 384 403 311 375 328 506 309 533 501 534 500 247 246 401 400 517 405 838 512 716 404 504 521 522 565 566 562 546 547 576 569 570 558 559 556 557 554 555 544 545 577 578 567 568 560 561 571 552 553 572 573 563 564 549 550 574 575 579 580 581 346 353 717 817 799 801 813 829 839 803 781 848 835 841 837 845 849 836 833 846 843 851 853 861 858 859)
+  (elem (;0;) (i32.const 1) func 860 862 601 70 59 60 34 255 49 61 90 91 64 63 150 782 355 357 359 356 358 360 305 542 182 349 200 595 596 334 323 324 368 417 93 240 239 238 237 236 235 234 233 231 230 229 228 227 226 225 224 223 222 221 220 219 218 216 476 66 640 68 396 169 168 709 804 831 12 298 42 43 44 45 41 67 101 62 71 72 74 95 100 176 386 509 857 371 507 844 320 308 312 354 310 391 390 715 348 96 407 347 406 350 513 502 94 367 834 330 847 369 340 339 341 326 345 394 327 531 528 530 532 520 395 516 519 529 523 514 515 524 351 399 344 343 840 352 832 388 392 389 387 511 842 850 518 370 385 402 814 329 319 325 383 398 503 508 510 393 342 366 499 505 498 384 403 311 375 328 506 309 533 501 534 500 247 246 401 400 517 405 838 512 716 404 504 521 522 565 566 562 546 547 576 569 570 558 559 556 557 554 555 544 545 577 578 567 568 560 561 571 552 553 572 573 563 564 549 550 574 575 579 580 581 346 353 717 817 799 801 813 829 839 803 781 848 835 841 837 845 849 836 833 846 843 851 853 861 858 859)
   (data (;0;) (i32.const 1048576) "E\00\00\004\00\00\00\04\00\00\00F\00\00\00examples/src/rwasm.rs\00\00\00\10\00\10\00\15\00\00\00\07\00\00\004\00\00\00\10\00\10\00\15\00\00\00\07\00\00\00F\00\00\00\10\00\10\00\15\00\00\00\08\00\00\00.\00\00\00G\00\00\00\0c\00\00\00\04\00\00\00H\00\00\00I\00\00\00J\00\00\00library/alloc/src/raw_vec.rsp\00\10\00\1c\00\00\00\17\02\00\00\05\00\00\00memory allocation of  bytes failed\00\00\9c\00\10\00\15\00\00\00\b1\00\10\00\0d\00\00\00a formatting trait implementation returned an error\00K\00\00\00\00\00\00\00\01\00\00\00L\00\00\00library/alloc/src/fmt.rs\14\01\10\00\18\00\00\00b\02\00\00 \00\00\00K\00\00\00\00\00\00\00\01\00\00\00M\00\00\00library/alloc/src/sync.rs\00\00\00L\01\10\00\19\00\00\00o\01\00\002\00\00\00 (1 << \00\08\8c\10\00\00\00\00\00x\01\10\00\07\00\00\00zT\10\00\01\00\00\00library/core/src/fmt/mod.rs\00\aeF\10\00\02\00\00\000123456789abcdef\08\8c\10\00\00\00\00\00[index out of bounds: the len is  but the index is \00\d5\01\10\00 \00\00\00\f5\01\10\00\12\00\00\00==!=assertion `left  right` failed\0a  left: \0a right: \1c\02\10\00\10\00\00\00,\02\10\00\17\00\00\00C\02\10\00\09\00\00\00 right` failed: \0a  left: \00\00\00\1c\02\10\00\10\00\00\00d\02\10\00\10\00\00\00t\02\10\00\09\00\00\00C\02\10\00\09\00\00\00: \00\00\08\8c\10\00\00\00\00\00\a0\02\10\00\02\00\00\00N\00\00\00\0c\00\00\00\04\00\00\00O\00\00\00P\00\00\00Q\00\00\00     {  {\0a,\0a} }((\0a,\0alibrary/core/src/fmt/num.rs\00\e0\02\10\00\1b\00\00\00i\00\00\00\17\00\00\000x00010203040506070809101112131415161718192021222324252627282930313233343536373839404142434445464748495051525354555657585960616263646566676869707172737475767778798081828384858687888990919293949596979899\00\00N\00\00\00\08\00\00\00\04\00\00\00\05\00\00\00falsetrue\00\00\00\98\01\10\00\1b\00\00\002\09\00\00\1a\00\00\00\98\01\10\00\1b\00\00\00+\09\00\00\22\00\00\00()range start index  out of range for slice of length \00\00\16\04\10\00\12\00\00\00(\04\10\00\22\00\00\00range end index \5c\04\10\00\10\00\00\00(\04\10\00\22\00\00\00slice index starts at  but ends at \00|\04\10\00\16\00\00\00\92\04\10\00\0d\00\00\00source slice length () does not match destination slice length (\b0\04\10\00\15\00\00\00\c5\04\10\00+\00\00\00zT\10\00\01\00\00\00\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\01\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\02\03\03\03\03\03\03\03\03\03\03\03\03\03\03\03\03\04\04\04\04\04\00\00\00\00\00\00\00\00\00\00\00[...]begin <= end ( <= ) when slicing `\00\0d\06\10\00\0e\00\00\00\1b\06\10\00\04\00\00\00\1f\06\10\00\10\00\00\00VZ\10\00\01\00\00\00byte index  is not a char boundary; it is inside  (bytes ) of `\00P\06\10\00\0b\00\00\00[\06\10\00&\00\00\00\81\06\10\00\08\00\00\00\89\06\10\00\06\00\00\00VZ\10\00\01\00\00\00 is out of bounds of `\00\00P\06\10\00\0b\00\00\00\b8\06\10\00\16\00\00\00VZ\10\00\01\00\00\00library/core/src/str/mod.rs\00\e8\06\10\00\1b\00\00\00\09\01\00\00,\00\00\00library/core/src/unicode/printable.rs\00\00\00\14\07\10\00%\00\00\00\1a\00\00\006\00\00\00\14\07\10\00%\00\00\00\0a\00\00\00+\00\00\00\00\06\01\01\03\01\04\02\05\07\07\02\08\08\09\02\0a\05\0b\02\0e\04\10\01\11\02\12\05\13\11\14\01\15\02\17\02\19\0d\1c\05\1d\08\1f\01$\01j\04k\02\af\03\b1\02\bc\02\cf\02\d1\02\d4\0c\d5\09\d6\02\d7\02\da\01\e0\05\e1\02\e7\04\e8\02\ee \f0\04\f8\02\fa\03\fb\01\0c';>NO\8f\9e\9e\9f{\8b\93\96\a2\b2\ba\86\b1\06\07\096=>V\f3\d0\d1\04\14\1867VW\7f\aa\ae\af\bd5\e0\12\87\89\8e\9e\04\0d\0e\11\12)14:EFIJNOde\5c\b6\b7\1b\1c\07\08\0a\0b\14\1769:\a8\a9\d8\d9\097\90\91\a8\07\0a;>fi\8f\92\11o_\bf\ee\efZb\f4\fc\ffST\9a\9b./'(U\9d\a0\a1\a3\a4\a7\a8\ad\ba\bc\c4\06\0b\0c\15\1d:?EQ\a6\a7\cc\cd\a0\07\19\1a\22%>?\e7\ec\ef\ff\c5\c6\04 #%&(38:HJLPSUVXZ\5c^`cefksx}\7f\8a\a4\aa\af\b0\c0\d0\ae\afno\be\93^\22{\05\03\04-\03f\03\01/.\80\82\1d\031\0f\1c\04$\09\1e\05+\05D\04\0e*\80\aa\06$\04$\04(\084\0bNC\817\09\16\0a\08\18;E9\03c\08\090\16\05!\03\1b\05\01@8\04K\05/\04\0a\07\09\07@ '\04\0c\096\03:\05\1a\07\04\0c\07PI73\0d3\07.\08\0a\81&RK+\08*\16\1a&\1c\14\17\09N\04$\09D\0d\19\07\0a\06H\08'\09u\0bB>*\06;\05\0a\06Q\06\01\05\10\03\05\80\8bb\1eH\08\0a\80\a6^\22E\0b\0a\06\0d\13:\06\0a6,\04\17\80\b9<dS\0cH\09\0aFE\1bH\08S\0dI\07\0a\80\f6F\0a\1d\03GI7\03\0e\08\0a\069\07\0a\816\19\07;\03\1cV\01\0f2\0d\83\9bfu\0b\80\c4\8aLc\0d\840\10\16\8f\aa\82G\a1\b9\829\07*\04\5c\06&\0aF\0a(\05\13\82\b0[eK\049\07\11@\05\0b\02\0e\97\f8\08\84\d6*\09\a2\e7\813\0f\01\1d\06\0e\04\08\81\8c\89\04k\05\0d\03\09\07\10\92`G\09t<\80\f6\0as\08p\15Fz\14\0c\14\0cW\09\19\80\87\81G\03\85B\0f\15\84P\1f\06\06\80\d5+\05>!\01p-\03\1a\04\02\81@\1f\11:\05\01\81\d0*\82\e6\80\f7)L\04\0a\04\02\83\11DL=\80\c2<\06\01\04U\05\1b4\02\81\0e,\04d\0cV\0a\80\ae8\1d\0d,\04\09\07\02\0e\06\80\9a\83\d8\04\11\03\0d\03w\04_\06\0c\04\01\0f\0c\048\08\0a\06(\08\22N\81T\0c\1d\03\09\076\08\0e\04\09\07\09\07\80\cb%\0a\84\06\00\01\03\05\05\06\06\02\07\06\08\07\09\11\0a\1c\0b\19\0c\1a\0d\10\0e\0c\0f\04\10\03\12\12\13\09\16\01\17\04\18\01\19\03\1a\07\1b\01\1c\02\1f\16 \03+\03-\0b.\010\031\022\01\a7\02\a9\02\aa\04\ab\08\fa\02\fb\05\fd\02\fe\03\ff\09\adxy\8b\8d\a20WX\8b\8c\90\1c\dd\0e\0fKL\fb\fc./?\5c]_\e2\84\8d\8e\91\92\a9\b1\ba\bb\c5\c6\c9\ca\de\e4\e5\ff\00\04\11\12)147:;=IJ]\84\8e\92\a9\b1\b4\ba\bb\c6\ca\ce\cf\e4\e5\00\04\0d\0e\11\12)14:;EFIJ^de\84\91\9b\9d\c9\ce\cf\0d\11):;EIW[\5c^_de\8d\91\a9\b4\ba\bb\c5\c9\df\e4\e5\f0\0d\11EIde\80\84\b2\bc\be\bf\d5\d7\f0\f1\83\85\8b\a4\a6\be\bf\c5\c7\cf\da\dbH\98\bd\cd\c6\ce\cfINOWY^_\89\8e\8f\b1\b6\b7\bf\c1\c6\c7\d7\11\16\17[\5c\f6\f7\fe\ff\80mq\de\df\0e\1fno\1c\1d_}~\ae\af\7f\bb\bc\16\17\1e\1fFGNOXZ\5c^~\7f\b5\c5\d4\d5\dc\f0\f1\f5rs\8ftu\96&./\a7\af\b7\bf\c7\cf\d7\df\9a@\97\980\8f\1f\d2\d4\ce\ffNOZ[\07\08\0f\10'/\ee\efno7=?BE\90\91Sgu\c8\c9\d0\d1\d8\d9\e7\fe\ff\00 _\22\82\df\04\82D\08\1b\04\06\11\81\ac\0e\80\ab\05\1f\09\81\1b\03\19\08\01\04/\044\04\07\03\01\07\06\07\11\0aP\0f\12\07U\07\03\04\1c\0a\09\03\08\03\07\03\02\03\03\03\0c\04\05\03\0b\06\01\0e\15\05N\07\1b\07W\07\02\06\17\0cP\04C\03-\03\01\04\11\06\0f\0c:\04\1d%_ m\04j%\80\c8\05\82\b0\03\1a\06\82\fd\03Y\07\16\09\18\09\14\0c\14\0cj\06\0a\06\1a\06Y\07+\05F\0a,\04\0c\04\01\031\0b,\04\1a\06\0b\03\80\ac\06\0a\06/1M\03\80\a4\08<\03\0f\03<\078\08+\05\82\ff\11\18\08/\11-\03!\0f!\0f\80\8c\04\82\97\19\0b\15\88\94\05/\05;\07\02\0e\18\09\80\be\22t\0c\80\d6\1a\0c\05\80\ff\05\80\df\0c\f2\9d\037\09\81\5c\14\80\b8\08\80\cb\05\0a\18;\03\0a\068\08F\08\0c\06t\0b\1e\03Z\04Y\09\80\83\18\1c\0a\16\09L\04\80\8a\06\ab\a4\0c\17\041\a1\04\81\da&\07\0c\05\05\80\a6\10\81\f5\07\01 *\06L\04\80\8d\04\80\be\03\1b\03\0f\0dlibrary/core/src/unicode/unicode_data.rs\d8\0c\10\00(\00\00\00P\00\00\00(\00\00\00\d8\0c\10\00(\00\00\00\5c\00\00\00\16\00\00\00library/core/src/escape.rs\5cu{\00\00\00 \0d\10\00\1a\00\00\00b\00\00\00#\00\00\00TryFromIntError\00N\00\00\00\04\00\00\00\04\00\00\00R\00\00\00TryFromSliceError\00\00\00N\00\00\00\04\00\00\00\04\00\00\00\0d\00\00\00Error\00\00\00\00\03\00\00\83\04 \00\91\05`\00]\13\a0\00\12\17 \1f\0c `\1f\ef,\a0+*0 ,o\a6\e0,\02\a8`-\1e\fb`.\00\fe 6\9e\ff`6\fd\01\e16\01\0a!7$\0d\e17\ab\0ea9/\18\a190\1caH\f3\1e\a1L@4aP\f0j\a1QOo!R\9d\bc\a1R\00\cfaSe\d1\a1S\00\da!T\00\e0\e1U\ae\e2aW\ec\e4!Y\d0\e8\a1Y \00\eeY\f0\01\7fZ\00p\00\07\00-\01\01\01\02\01\02\01\01H\0b0\15\10\01e\07\02\06\02\02\01\04#\01\1e\1b[\0b:\09\09\01\18\04\01\09\01\03\01\05+\03<\08*\18\01 7\01\01\01\04\08\04\01\03\07\0a\02\1d\01:\01\01\01\02\04\08\01\09\01\0a\02\1a\01\02\029\01\04\02\04\02\02\03\03\01\1e\02\03\01\0b\029\01\04\05\01\02\04\01\14\02\16\06\01\01:\01\01\02\01\04\08\01\07\03\0a\02\1e\01;\01\01\01\0c\01\09\01(\01\03\017\01\01\03\05\03\01\04\07\02\0b\02\1d\01:\01\02\01\02\01\03\01\05\02\07\02\0b\02\1c\029\02\01\01\02\04\08\01\09\01\0a\02\1d\01H\01\04\01\02\03\01\01\08\01Q\01\02\07\0c\08b\01\02\09\0b\07I\02\1b\01\01\01\01\017\0e\01\05\01\02\05\0b\01$\09\01f\04\01\06\01\02\02\02\19\02\04\03\10\04\0d\01\02\02\06\01\0f\01\00\03\00\03\1d\02\1e\02\1e\02@\02\01\07\08\01\02\0b\09\01-\03\01\01u\02\22\01v\03\04\02\09\01\06\03\db\02\02\01:\01\01\07\01\01\01\01\02\08\06\0a\02\010\1f1\040\07\01\01\05\01(\09\0c\02 \04\02\02\01\038\01\01\02\03\01\01\03:\08\02\02\98\03\01\0d\01\07\04\01\06\01\03\02\c6@\00\01\c3!\00\03\8d\01` \00\06i\02\00\04\01\0a \02P\02\00\01\03\01\04\01\19\02\05\01\97\02\1a\12\0d\01&\08\19\0b.\030\01\02\04\02\02'\01C\06\02\02\02\02\0c\01\08\01/\013\01\01\03\02\02\05\02\01\01*\02\08\01\ee\01\02\01\04\01\00\01\00\10\10\10\00\02\00\01\e2\01\95\05\00\03\01\02\05\04(\03\04\01\a5\02\00\04\00\02P\03F\0b1\04{\016\0f)\01\02\02\0a\031\04\02\02\07\01=\03$\05\01\08>\01\0c\024\09\0a\04\02\01_\03\02\01\01\02\06\01\02\01\9d\01\03\08\15\029\02\01\01\01\01\16\01\0e\07\03\05\c3\08\02\03\01\01\17\01Q\01\02\06\01\01\02\01\01\02\01\02\eb\01\02\04\06\02\01\02\1b\02U\08\02\01\01\02j\01\01\01\02\06\01\01e\03\02\04\01\05\00\09\01\02\f5\01\0a\02\01\01\04\01\90\04\02\02\04\01 \0a(\06\02\04\08\01\09\06\02\03.\0d\01\02\00\07\01\06\01\01R\16\02\07\01\02\01\02z\06\03\01\01\02\01\07\01\01H\02\03\01\01\01\00\02\0b\024\05\05\01\01\01\00\01\06\0f\00\05;\07\00\01?\04Q\01\00\02\00.\02\17\00\01\01\03\04\05\08\08\02\07\1e\04\94\03\007\042\08\01\0e\01\16\05\01\0f\00\07\01\11\02\07\01\02\01\05d\01\a0\07\00\01=\04\00\04\00\07m\07\00`\80\f0\00Layoutsize\00\00\00N\00\00\00\04\00\00\00\04\00\00\00S\00\00\00LayoutErrorassertion failed: old_left_len >= count\00\00\d4H\10\00[\00\00\00\ca\05\00\00\0d\00\00\00assertion failed: len > 0\00\00\00\d4H\10\00[\00\00\00e\01\00\00\09\00\00\00\88>\10\00\11\00\00\00/rustc/4b85902b438f791c5bfcb6b1c5b476d5b88e2bef/library/alloc/src/vec/spec_from_iter_nested.rs\00\00\8c\11\10\00^\00\00\00;\00\00\00\12\00\00\00L^\10\00L\00\00\00S\0b\00\00\0d\00\00\00T\00\00\00\04\00\00\00\04\00\00\00U\00\00\00rwasm/src/engine/func_builder/locals_registry.rstried to register too many local variables for function: got , additional \00\00L\12\10\00=\00\00\00\89\12\10\00\0d\00\00\00\1c\12\10\000\00\00\000\00\00\00\0d\00\00\00rwasm/src/engine/func_builder/translator.rsbase fuel costs must be valid\b8\12\10\00+\00\00\00\de\00\00\00;\00\00\00frame is reachable\00\00\b8\12\10\00+\00\00\00:\01\00\002\00\00\00encountered value stack underflow: current height , original height 4\13\10\002\00\00\00f\13\10\00\12\00\00\00\b8\12\10\00+\00\00\00;\01\00\00\09\00\00\00tried to keep  values while having only  values available on the frame\00\00\98\13\10\00\0e\00\00\00\a6\13\10\00\1a\00\00\00\c0\13\10\00\1e\00\00\00\b8\12\10\00+\00\00\00T\01\00\00\09\00\00\00control flow frame stack must not be empty\00\00\b8\12\10\00+\00\00\00c\01\00\00\0e\00\00\00drop_keep_return cannot be called with the frame stack emptyD\14\10\00<\00\00\00\b8\12\10\00+\00\00\00n\01\00\00\09\00\00\00cannot convert local index into local depth: \00\00\00\98\14\10\00-\00\00\00\b8\12\10\00+\00\00\00\85\01\00\00 \00\00\00encountered emulated value stack underflow with stack height  and  block parameters\00\e0\14\10\00=\00\00\00\1d\15\10\00\05\00\00\00\22\15\10\00\11\00\00\00\b8\12\10\00+\00\00\00\9e\01\00\00\0d\00\00\00\b8\12\10\00+\00\00\00\01\03\00\00\09\00\00\00expected `if` control flow frame on top for `else` but found: \00\00l\15\10\00>\00\00\00\b8\12\10\00+\00\00\00\b7\03\00\00\1b\00\00\00encountered unexpected invalid relative depth for `br_table` target: \00\00\00\c4\15\10\00E\00\00\00\b8\12\10\00+\00\00\00\8a\04\00\00\19\00\00\00wasmi does not support the `exception-handling` Wasm proposal\00\00\00$\16\10\00=\00\00\00rwasm/src/module/export.rs\00\00l\16\10\00\1a\00\00\00w\00\00\00\11\00\00\00V\00\00\00\04\00\00\00\04\00\00\00C\00\00\00no entry found for keyassertion failed: mid <= self.len()\00\00\00W\00\00\00\00\00\00\00\01\00\00\00M\00\00\00params\00\00V\00\00\00\08\00\00\00\04\00\00\00X\00\00\00resultsrwasm/src/func/func_type.rs\00\00\13\17\10\00\1b\00\00\00A\00\00\00\1d\00\00\00\13\17\10\00\1b\00\00\00F\00\00\00\1d\00\00\00\13\17\10\00\1b\00\00\00K\00\00\00\1d\00\00\00mainrwasm/src/rwasm/compiler/mod.rscode section must be empty\00\00\00\83\17\10\00\1a\00\00\00d\17\10\00\1f\00\00\00\d3\00\00\00\09\00\00\00can't eval offsetnot zero index\00d\17\10\00\1f\00\00\00\1b\01\00\00+\00\00\00assertion failed: global_index < globals.len() as u32\00\00\00d\17\10\00\1f\00\00\00\1c\01\00\00\09\00\00\00assertion failed: global_index < global_inits.len() as u32\00\00d\17\10\00\1f\00\00\00\1e\01\00\00\09\00\00\00only static global variables supportedassertion failed: table_index < self.module.tables.len() as u32\00\00\00d\17\10\00\1f\00\00\001\01\00\00\09\00\00\00declared mode for element segments is not supportedonly funcref type is supported for element segmentsonly funcref type is supported for tables\00d\17\10\00\1f\00\00\00y\01\00\00\19\00\00\00internal error: entered unreachable code: incorrect instr after break adjust (\00\00\94\19\10\00N\00\00\00zT\10\00\01\00\00\00d\17\10\00\1f\00\00\00\a0\01\00\00\12\00\00\00d\17\10\00\1f\00\00\00\a9\01\00\00\12\00\00\00d\17\10\00\1f\00\00\00\d2\01\00\00G\00\00\00d\17\10\00\1f\00\00\00\d4\01\00\00G\00\00\00d\17\10\00\1f\00\00\00\f3\01\00\00\16\00\00\00d\17\10\00\1f\00\00\00\19\02\00\00\16\00\00\00internal error: entered unreachable code: wait, should it call translate host call?\00T\1a\10\00S\00\00\00d\17\10\00\1f\00\00\00\03\02\00\00\11\00\00\00internal error: entered unreachable code: check this\c0\1a\10\004\00\00\00d\17\10\00\1f\00\00\00\0a\02\00\00\11\00\00\00memory must be provided\00\0c\1b\10\00\17\00\00\00d\17\10\00\1f\00\00\00F\02\00\00\11\00\00\00d\17\10\00\1f\00\00\00;\02\00\00K\00\00\00d\17\10\00\1f\00\00\00\d4\02\00\00(\00\00\00d\17\10\00\1f\00\00\00\e7\02\00\00,\00\00\00this is not supported right now, no ref func for host calls\00l\1b\10\00;\00\00\00d\17\10\00\1f\00\00\00\dd\02\00\00\19\00\00\00d\17\10\00\1f\00\00\00\95\02\00\00!\00\00\00d\17\10\00\1f\00\00\00\b3\02\00\00#\00\00\00d\17\10\00\1f\00\00\00\99\02\00\000\00\00\00d\17\10\00\1f\00\00\00\98\02\00\00#\00\00\00ModuleError\00V\00\00\00\04\00\00\00\04\00\00\00Y\00\00\00MissingEntrypointMissingFunctionNotSupportedV\00\00\00\04\00\00\00\04\00\00\00Z\00\00\00OutOfBufferBinaryFormat\00V\00\00\00\04\00\00\00\04\00\00\00[\00\00\00NotSupportedImportUnknownImport\00V\00\00\00\04\00\00\00\04\00\00\00\5c\00\00\00MemoryUsageTooBigDropKeepOutOfBoundsIndex out of bounds\00\d4\1c\10\00\13\00\00\00/rustc/4b85902b438f791c5bfcb6b1c5b476d5b88e2bef/library/core/src/slice/mod.rs\00\00\00\f0\1c\10\00M\00\00\00\d0\03\00\00!\00\00\00\f0\1c\10\00M\00\00\00\d0\03\00\00.\00\00\00\f0\1c\10\00M\00\00\00\d4\03\00\00 \00\00\00\f0\1c\10\00M\00\00\00\d4\03\00\00+\00\00\00/rustc/4b85902b438f791c5bfcb6b1c5b476d5b88e2bef/library/core/src/slice/sort.rs\00\00\80\1d\10\00N\00\00\004\04\00\00\0e\00\00\00\80\1d\10\00N\00\00\00A\04\00\00\1c\00\00\00\80\1d\10\00N\00\00\00B\04\00\00\1d\00\00\00\80\1d\10\00N\00\00\00C\04\00\00%\00\00\00\80\1d\10\00N\00\00\00I\04\00\00\11\00\00\00\80\1d\10\00N\00\00\00\87\04\00\00@\00\00\00\80\1d\10\00N\00\00\00\ad\04\00\00N\00\00\00\80\1d\10\00N\00\00\00\bb\04\00\00V\00\00\00assertion failed: end >= start && end <= len\80\1d\10\00N\00\00\00&\05\00\00\05\00\00\00\80\1d\10\00N\00\00\007\05\00\00)\00\00\00assertion failed: offset != 0 && offset <= len\00\00\80\1d\10\00N\00\00\00\9b\00\00\00\05\00\00\00\80\1d\10\00N\00\00\00\a3\00\00\00\1f\00\00\00W\00\00\00\00\00\00\00\01\00\00\00M\00\00\00/rustc/4b85902b438f791c5bfcb6b1c5b476d5b88e2bef/library/alloc/src/sync.rs\00\00\00\fc\1e\10\00I\00\00\00^\07\00\00)\00\00\00\fc\1e\10\00I\00\00\00\ac\07\00\00)\00\00\00wasmi does not support the `exception-handling` Wasm proposal but found: \00\00\00h\1f\10\00I\00\00\00rwasm/src/module/import.rs\00\00\bc\1f\10\00\1a\00\00\00F\00\00\00\11\00\00\00wasmi does not support the `simd` Wasm proposal\00\e8\1f\10\00/\00\00\00\96%\10\00\19\00\00\00t\00\00\00*\00\00\00ExportedFuncNotFoundMismatchingParameterTypeMismatchingParameterLenMismatchingResultTypeMismatchingResultLenBlockType\00\00\00V\00\00\00\04\00\00\00\04\00\00\00]\00\00\00Returns\00V\00\00\00\04\00\00\00\04\00\00\00!\00\00\00V\00\00\00\04\00\00\00\04\00\00\00^\00\00\00ImportName\00\00_\00\00\00\08\00\00\00\04\00\00\00`\00\00\00field\00\00\00V\00\00\00\04\00\00\00\04\00\00\00a\00\00\00V\00\00\00\04\00\00\00\04\00\00\00b\00\00\00ReachedUnreachableNeedMoreIllegalOpcode\00V\00\00\00\04\00\00\00\04\00\00\00D\00\00\00V\00\00\00\04\00\00\00\04\00\00\00c\00\00\00chunk size must be non-zero\00l!\10\00\1b\00\00\00W\00\00\00\00\00\00\00\01\00\00\00d\00\00\00&-\10\00]\00\00\00Q\08\00\00\1f\00\00\00&-\10\00]\00\00\00Q\08\00\000\00\00\00&-\10\00]\00\00\00V\08\00\00\1f\00\00\00&-\10\00]\00\00\00V\08\00\000\00\00\00&-\10\00]\00\00\00[\08\00\00\1f\00\00\00&-\10\00]\00\00\00[\08\00\000\00\00\00failed to pin label: \00\00\00\00\22\10\00\15\00\00\00\c8)\10\00-\00\00\00\82\00\00\00#\00\00\00\c8)\10\00-\00\00\00\d3\00\00\00\09\00\00\00\c8)\10\00-\00\00\00\e5\00\00\00\17\00\00\00\c8)\10\00-\00\00\00\f7\00\00\00\13\00\00\00trying to pin already pinned label  (pinned to \00`\22\10\00#\00\00\00\83\22\10\00\0c\00\00\00zT\10\00\01\00\00\00trying to resolve unpinned label: \00\00\a8\22\10\00\22\00\00\00rwasm/src/engine/func_builder/labels.rs\00\d4\22\10\00'\00\00\00e\00\00\00\15\00\00\00\d4\22\10\00'\00\00\00k\00\00\00\19\00\00\00failed to resolve user: \1c#\10\00\18\00\00\00\d4\22\10\00'\00\00\00\cc\00\00\00#\00\00\00\d80\10\00\22\00\00\00\87\00\00\00 \00\00\00\d80\10\00\22\00\00\00\8d\00\00\00\1a\00\00\00internal error: entered unreachable code: not supported chunk size: l#\10\00D\00\00\00\d80\10\00\22\00\00\00\8e\00\00\00\1a\00\00\00\d80\10\00\22\00\00\00\a3\00\00\00 \00\00\00\d80\10\00\22\00\00\00\a9\00\00\00\1a\00\00\00\d80\10\00\22\00\00\00\aa\00\00\00\1a\00\00\00GuardedEntityguard_idx\00\00V\00\00\00\04\00\00\00\04\00\00\00e\00\00\00entity_idx\00\00V\00\00\00\04\00\00\00\04\00\00\00f\00\00\00V\00\00\00\04\00\00\00\04\00\00\00g\00\00\00V\00\00\00\04\00\00\00\04\00\00\00h\00\00\00V\00\00\00\04\00\00\00\04\00\00\00i\00\00\00V\00\00\00\04\00\00\00\04\00\00\00j\00\00\00Instr\00\00\00V\00\00\00\04\00\00\00\04\00\00\00C\00\00\00LabelRefW\00\00\00\00\00\00\00\01\00\00\00k\00\00\00V\00\00\00\18\00\00\00\04\00\00\00l\00\00\00rwasm/src/engine/func_types.rsencountered foreign entity in func type registry: \da$\10\002\00\00\00\bc$\10\00\1e\00\00\00c\00\00\00\0d\00\00\00failed to resolve stored function type: $%\10\00(\00\00\00\bc$\10\00\1e\00\00\00|\00\00\00 \00\00\00wasm32 memories must have a valid u32 minimum sizerwasm/src/module/utils.rs\00\96%\10\00\19\00\00\00%\00\00\00\0e\00\00\00wasm32 memories must have a valid u32 maximum size if any\00\00\00\96%\10\00\19\00\00\00*\00\00\00\0e\00\00\00encountered invalid wasmparser::MemoryType after validation\00\96%\10\00\19\00\00\00,\00\00\00\0e\00\00\00wasmi does not support the `threads` Wasm proposal\00\00X&\10\002\00\00\00\96%\10\00\19\00\00\00\1e\00\00\00\09\00\00\00wasmi does not support the `memory64` Wasm proposal\00\a4&\10\003\00\00\00\96%\10\00\19\00\00\00\1a\00\00\00\09\00\00\00Pages\00\00\00V\00\00\00\04\00\00\00\04\00\00\00C\00\00\00UntypedValuebitsV\00\00\00\04\00\00\00\04\00\00\00m\00\00\00DedupFuncTypeIdxDedupFuncType\00\00\00V\00\00\00\04\00\00\00\04\00\00\00n\00\00\00ImmutableWriteTypeMismatch\00\00o\00\00\00\01\00\00\00\01\00\00\00p\00\00\00encountered\00V\00\00\00\04\00\00\00\04\00\00\00!\00\00\00UnsatisfyingGlobalTypeunsatisfying\00\00o\00\00\00\02\00\00\00\01\00\00\00q\00\00\00requiredV\00\00\00\04\00\00\00\04\00\00\00r\00\00\00ConstVarGlobalTypecontentmutability\00V\00\00\00\04\00\00\00\04\00\00\00s\00\00\00V\00\00\00\04\00\00\00\04\00\00\00t\00\00\00MemoryIdxMemoryTypeinitial_pagesV\00\00\00\04\00\00\00\04\00\00\00u\00\00\00maximum_pages\00\00\00V\00\00\00\04\00\00\00\04\00\00\00v\00\00\00V\00\00\00\04\00\00\00\04\00\00\00w\00\00\00/rustc/4b85902b438f791c5bfcb6b1c5b476d5b88e2bef/library/core/src/slice/cmp.rs\00\00\00\90(\10\00M\00\00\00\a3\00\00\00\18\00\00\00\90(\10\00M\00\00\00\a4\00\00\00\19\00\00\00\90(\10\00M\00\00\00\a7\00\00\00\13\00\00\00\90(\10\00M\00\00\00\a7\00\00\00\1f\00\00\00rwasm/src/engine/bytecode/mod.rsexpected Instruction::ConsumeFuel but found: \00\00\00@)\10\00-\00\00\00 )\10\00 \00\00\00n\02\00\00\16\00\00\00tried to update call index of a non-call instruction: \00\00\88)\10\006\00\00\00rwasm/src/engine/func_builder/inst_builder.rs\00\00\00\c8)\10\00-\00\00\00\0e\01\00\00\12\00\00\00tried to update branch offset of a non-branch instruction: \00\08*\10\00;\00\00\00\c8)\10\00-\00\00\00\1f\01\00\00\12\00\00\00rwasm/src/module/read.rs\5c*\10\00\18\00\00\00A\00\00\00\1c\00\00\00rwasm/src/rwasm/binary_format/instruction.rsinternal error: entered unreachable code: not supported opcode: \b0*\10\00@\00\00\00\84*\10\00,\00\00\00\f6\00\00\00\12\00\00\00V\00\00\00\04\00\00\00\04\00\00\00x\00\00\00V\00\00\00\04\00\00\00\04\00\00\00y\00\00\00BrIndirectBrIfEqzBrIfNezBrAdjustBrAdjustIfNez\00\00\00V\00\00\00\04\00\00\00\04\00\00\00z\00\00\00ConsumeFuel\00V\00\00\00\04\00\00\00\04\00\00\00{\00\00\00V\00\00\00\04\00\00\00\04\00\00\00|\00\00\00ReturnIfNezReturnCallInternal\00\00\00V\00\00\00\04\00\00\00\04\00\00\00}\00\00\00V\00\00\00\04\00\00\00\04\00\00\00~\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\7f\00\00\00CallInternalV\00\00\00\04\00\00\00\04\00\00\00\80\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\81\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\82\00\00\00DataStore8DataStore16DataStore32DataStore64\00V\00\00\00\04\00\00\00\04\00\00\00\83\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\84\00\00\00ElemStore\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\85\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\86\00\00\00OutOfBoundsAllocationOutOfBoundsGrowthOutOfBoundsAccessInvalidMemoryTypeV\00\00\00\0c\00\00\00\04\00\00\00\87\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\88\00\00\00TooManyMemoriesEndOfStreamUnknownError/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/byteorder-1.5.0/src/lib.rs\00&-\10\00]\00\00\00\c5\07\00\00\0c\00\00\00tried to pop control flow frame from empty control flow stackrwasm/src/engine/func_builder/control_stack.rs\00\d1-\10\00.\00\00\000\00\00\00\0e\00\00\00tried to exclusively peek the last control flow frame from an empty control flow stack\00\00\d1-\10\00.\00\00\005\00\00\00\1c\00\00\00tried to peek the -th control flow frame but there are only  control flow framesx.\10\00\12\00\00\00\8a.\10\00*\00\00\00\b4.\10\00\14\00\00\00\d1-\10\00.\00\00\00H\00\00\00\11\00\00\00rwasm/src/rwasm/binary_format/reader_writer.rs\00\00\f0.\10\00.\00\00\00\11\00\00\00\09\00\00\00\f0.\10\00.\00\00\00/\00\00\00,\00\00\00assertion failed: self.sink.len() >= self.pos + n\00\00\00\f0.\10\00.\00\00\00J\00\00\00\09\00\00\00\f0.\10\00.\00\00\00P\00\00\00\12\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\89\00\00\00V\00\00\00\04\00\00\00\04\00\00\00 \00\00\00V\00\00\00\04\00\00\00\04\00\00\00C\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\8a\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\1f\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\8b\00\00\00must initialize with a proper non-zero index\f4/\10\00,\00\00\00h6\10\00\1c\00\00\006\00\00\00\09\00\00\00invalid maximum stack height for function\00\00\0080\10\00)\00\00\00h6\10\00\1c\00\00\00[\00\00\00 \00\00\00func  is already initialized|0\10\00\05\00\00\00\810\10\00\17\00\00\00h6\10\00\1c\00\00\00\c3\00\00\00\09\00\00\00h6\10\00\1c\00\00\00\cb\00\00\00\15\00\00\00h6\10\00\1c\00\00\00\ff\00\00\00\16\00\00\00rwasm/src/rwasm/instruction_set.rs\00\00\d80\10\00\22\00\00\00n\00\00\00\09\00\00\00\08\00\00\00\04\00\00\00\02\00\00\00\01\00\00\00internal error: entered unreachable code: missing [drop_locals] call/s somewhere\1c1\10\00P\00\00\00\d80\10\00\22\00\00\00\d3\00\00\00\0d\00\00\00\d80\10\00\22\00\00\00\ea\01\00\00\22\00\00\00reason\00\00V\00\00\00\04\00\00\00\04\00\00\00\8c\00\00\00InstructionTrap\00V\00\00\00\04\00\00\00\04\00\00\00\8d\00\00\00I32ExitMessage\00\00V\00\00\00\04\00\00\00\04\00\00\00a\00\00\00HostV\00\00\00\04\00\00\00\04\00\00\00\8e\00\00\00UnreachableCodeReachedMemoryOutOfBoundsTableOutOfBoundsIndirectCallToNullIntegerDivisionByZeroIntegerOverflowBadConversionToIntegerStackOverflowBadSignatureGrowthOperationLimitedCompiledFuncTranslationError\00\00V\00\00\00\04\00\00\00\04\00\00\00\8f\00\00\00ValidateV\00\00\00\04\00\00\00\04\00\00\00\90\00\00\00UnsupportedBlockTypeV\00\00\00\04\00\00\00\04\00\00\00\91\00\00\00UnsupportedValueTypeV\00\00\00\04\00\00\00\04\00\00\00\92\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\93\00\00\00BranchTableTargetsOutOfBoundsBranchOffsetOutOfBoundsBlockFuelOutOfBoundsConstRefOutOfBoundsRead\00V\00\00\00\04\00\00\00\04\00\00\00\94\00\00\00ParserTranslation\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\95\00\00\00assertion failed: new_height <= self.heightrwasm/src/engine/func_builder/value_stack.rs\00\0f4\10\00,\00\00\00T\00\00\00\09\00\00\00rwasm/src/module/element.rsfailed to parse element item: \00\00\00g4\10\00\1e\00\00\00L4\10\00\1b\00\00\00,\00\00\001\00\00\00L4\10\00\1b\00\00\004\00\00\001\00\00\00only reftypes are allowed as element types but found: \00\00\b04\10\006\00\00\00L4\10\00\1b\00\00\00|\00\00\00\09\00\00\00rwasm/src/table/mod.rsassertion failed: min <= max\00\00\005\10\00\16\00\00\00@\00\00\00\0d\00\00\00ConstRefV\00\00\00\04\00\00\00\04\00\00\00C\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\96\00\00\00o\00\00\00\01\00\00\00\01\00\00\00p\00\00\00StoreIdxFuelMeteringDisabledOutOfFuelTableTypeminmaxV\00\00\00\04\00\00\00\04\00\00\00\97\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\98\00\00\00Too many lock readers, cannot safely proceed/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/spin-0.9.8/src/rwlock.rs\00\fc5\10\00[\00\00\00\0d\01\00\00\0d\00\00\00rwasm/src/engine/code_map.rsh6\10\00\1c\00\00\00\f5\00\00\00\18\00\00\00h6\10\00\1c\00\00\00\f6\00\00\00\17\00\00\00end and else labels must be different\00\00\00\a46\10\00%\00\00\00rwasm/src/engine/func_builder/control_frame.rs\00\00\d46\10\00.\00\00\00\b9\00\00\00\09\00\00\00assertion failed: self.end_of_then_is_reachable.is_none()\00\00\00\d46\10\00.\00\00\00\ea\00\00\00\09\00\00\00can only update the consume fuel instruction if it existed before\00\00\00`7\10\00A\00\00\00\d46\10\00.\00\00\00\08\01\00\00\09\00\00\00tried to get `branch_destination` for an unreachable control frame: \bc7\10\00D\00\00\00\d46\10\00.\00\00\00k\01\00\00)\00\00\00tried to get `end_label` for a loop control frame: \00\188\10\003\00\00\00\d46\10\00.\00\00\00{\01\00\00\11\00\00\00tried to get `end_label` for an unreachable control frame: \00d8\10\00;\00\00\00\d46\10\00.\00\00\00~\01\00\00\11\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\96\00\00\00V\00\00\00\04\00\00\00\04\00\00\00C\00\00\00BlockControlFrameblock_type\00V\00\00\00\0c\00\00\00\04\00\00\00\99\00\00\00stack_heightend_label\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\9a\00\00\00consume_fuelV\00\00\00\04\00\00\00\04\00\00\00\9b\00\00\00LoopControlFramehead_labelelse_labelend_of_then_is_reachable\e98\10\00\0a\00\00\00\049\10\00\0c\00\00\00\109\10\00\09\00\00\00b9\10\00\0a\00\00\00l9\10\00\18\00\00\00,9\10\00\0c\00\00\00o\00\00\00\01\00\00\00\01\00\00\00\9c\00\00\00IfControlFrameUnreachableControlFrame\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\9d\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\9e\00\00\00V\00\00\00\04\00\00\00\04\00\00\00;\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\9f\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\1b\00\00\00EngineIdx\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\a0\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\a1\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\a2\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\a3\00\00\00Linker\00\00V\00\00\00\04\00\00\00\04\00\00\00\a4\00\00\00Instantiation\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\a5\00\00\00Module\00\00V\00\00\00\04\00\00\00\04\00\00\00\a6\00\00\00Store\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\a7\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\a8\00\00\00TrapV\00\00\00\04\00\00\00\04\00\00\00\a9\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\aa\00\00\00DuplicateDefinitionimport_name\00\00V\00\00\00\04\00\00\00\04\00\00\00\5c\00\00\00MissingDefinitionname\00\00\00\ab\00\00\00\10\00\00\00\04\00\00\00\ac\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\ad\00\00\00InvalidTypeDefinitionexpected\00\00\00\ae\00\00\00\10\00\00\00\04\00\00\00\af\00\00\00foundFuncTypeMismatch\00\00\00\b0\00\00\00\0c\00\00\00\04\00\00\00\b1\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\b2\00\00\00InvalidTableSubtype\00V\00\00\00\10\00\00\00\04\00\00\00\b3\00\00\00other\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\b4\00\00\00InvalidMemorySubtypeV\00\00\00\0c\00\00\00\04\00\00\00\87\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\88\00\00\00GlobalTypeMismatch\00\00o\00\00\00\02\00\00\00\01\00\00\00q\00\00\00V\00\00\00\04\00\00\00\04\00\00\00r\00\00\00ImportsExternalsLenMismatchImportsExternalsMismatchactual\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\b5\00\00\00SignatureMismatchElementSegmentDoesNotFit\00\00\00V\00\00\00\08\00\00\00\04\00\00\00\b6\00\00\00amountFoundStartFnindexTooManyInstancesGrowOutOfBoundsmaximumcurrentdeltaElementTypeMismatcho\00\00\00\01\00\00\00\01\00\00\00p\00\00\00V\00\00\00\04\00\00\00\04\00\00\00!\00\00\00AccessOutOfBoundsCopyOutOfBoundsInvalidSubtypeTooManyTables\00\b7\00\00\00\04\00\00\00\04\00\00\00\b8\00\00\00V\00\00\00\08\00\00\00\04\00\00\00\b9\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\ba\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\bb\00\00\00/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/smallvec-1.11.2/src/lib.rs\00\00\00\18>\10\00]\00\00\00R\01\00\00.\00\00\00capacity overflow\00\00\00\18>\10\00]\00\00\00A\01\00\006\00\00\00\18>\10\00]\00\00\00\ce\04\00\00\0e\00\00\00assertion failed: new_cap >= len\18>\10\00]\00\00\00\99\04\00\00\0d\00\00\00DropKeepdrop\bc\00\00\00\02\00\00\00\02\00\00\00\bd\00\00\00keeprwasm/src/module/builder.rs\00\0c?\10\00\1b\00\00\00W\00\00\00\1d\00\00\00\0c?\10\00\1b\00\00\00\5c\00\00\00\18\00\00\00\0c?\10\00\1b\00\00\00a\00\00\00\19\00\00\00\0c?\10\00\1b\00\00\00m\00\00\00%\00\00\00\0c?\10\00\1b\00\00\00z\00\00\003\00\00\00tried to initialize module function types twice\00x?\10\00/\00\00\00\0c?\10\00\1b\00\00\00\a6\00\00\00\09\00\00\00\0c?\10\00\1b\00\00\00\cb\00\00\004\00\00\00tried to initialize module function declarations twice\00\00\d0?\10\006\00\00\00\0c?\10\00\1b\00\00\00\f7\00\00\00\09\00\00\00\0c?\10\00\1b\00\00\00\fe\00\00\00,\00\00\00tried to initialize module table declarations twice\000@\10\003\00\00\00\0c?\10\00\1b\00\00\00\12\01\00\00\09\00\00\00tried to initialize module linear memory declarations twice\00|@\10\00;\00\00\00\0c?\10\00\1b\00\00\00+\01\00\00\09\00\00\00tried to initialize module global variable declarations twice\00\00\00\d0@\10\00=\00\00\00\0c?\10\00\1b\00\00\00N\01\00\00\09\00\00\00tried to initialize module export declarations twice(A\10\004\00\00\00\0c?\10\00\1b\00\00\00z\01\00\00\09\00\00\00encountered multiple start functions: , tA\10\00&\00\00\00\9aA\10\00\02\00\00\00\0c?\10\00\1b\00\00\00\91\01\00\00\0d\00\00\00\0c?\10\00\1b\00\00\00\a7\01\00\00\09\00\00\00tried to initialize module linear memory data segments twice\ccA\10\00<\00\00\00\0c?\10\00\1b\00\00\00\bc\01\00\00\09\00\00\00rwasm/src/module/init_expr.rs\00\00\00V\00\00\00\0c\00\00\00\04\00\00\00\be\00\00\00\bf\00\00\00\bf\00\00\00\c0\00\00\00\10\00\00\00\08\00\00\00\c1\00\00\00\c2\00\00\00\c2\00\00\00\c3\00\00\00\10\00\00\00\04\00\00\00\c4\00\00\00\c5\00\00\00\c5\00\00\00V\00\00\00\0c\00\00\00\04\00\00\00\c6\00\00\00\c7\00\00\00\c7\00\00\00V\00\00\00\0c\00\00\00\04\00\00\00\c8\00\00\00\c9\00\00\00\c9\00\00\00\c0\00\00\00\10\00\00\00\08\00\00\00\ca\00\00\00\cb\00\00\00\cb\00\00\00\c0\00\00\00\18\00\00\00\08\00\00\00\cc\00\00\00\cd\00\00\00\cd\00\00\00\c3\00\00\00\10\00\00\00\04\00\00\00\ce\00\00\00\cf\00\00\00\cf\00\00\00V\00\00\00\0c\00\00\00\04\00\00\00\d0\00\00\00\d1\00\00\00\d1\00\00\00\c3\00\00\00\10\00\00\00\04\00\00\00\d2\00\00\00\d3\00\00\00\d3\00\00\00\d4\00\00\00\18\00\00\00\08\00\00\00\d5\00\00\00\d6\00\00\00\d6\00\00\00\d4\00\00\00\18\00\00\00\08\00\00\00\d7\00\00\00\d8\00\00\00\d8\00\00\00\c0\00\00\00\10\00\00\00\08\00\00\00\d9\00\00\00\da\00\00\00\da\00\00\00\c0\00\00\00\10\00\00\00\08\00\00\00\db\00\00\00\dc\00\00\00\dc\00\00\00\c3\00\00\00\10\00\00\00\04\00\00\00\dd\00\00\00\de\00\00\00\de\00\00\00\df\00\00\00\14\00\00\00\04\00\00\00\e0\00\00\00\e1\00\00\00\e1\00\00\00due to Wasm validation this is guaranteed to suceed\00 B\10\00\1d\00\00\00=\01\00\00\0e\00\00\00due to Wasm validation must have one operator on the stack\00\00 B\10\00\1d\00\00\00@\01\00\00\0e\00\00\00due to Wasm validation operator stack must be empty now\00PD\10\007\00\00\00 B\10\00\1d\00\00\00A\01\00\00\09\00\00\00encountered invalid value type for RefNull: \a0D\10\00,\00\00\00 B\10\00\1d\00\00\00*\01\00\00\1f\00\00\00encountered invalid Wasm const expression operator: \e4D\10\004\00\00\00 B\10\00\1d\00\00\008\01\00\00\17\00\00\00must have rhs operator on the stack due to Wasm validation\00\00 B\10\00\1d\00\00\00\f5\00\00\00\12\00\00\00must have lhs operator on the stack due to Wasm validation\00\00 B\10\00\1d\00\00\00\f8\00\00\00\12\00\00\00unexpectedly encountered invalid const expression operator: \c8E\10\00<\00\00\00 B\10\00\1d\00\00\00\14\01\00\00\11\00\00\00W\00\00\00\00\00\00\00\01\00\00\00\1c\00\00\00\1d\00\00\00rwasm/src/module/parser.rs\00\000F\10\00\1a\00\00\00\94\00\00\001\00\00\000F\10\00\1a\00\00\00\e2\01\00\008\00\00\00wasmi does not support the `component-model` Wasm proposal: bytes[..]\00\00\00lF\10\00B\00\00\00\aeF\10\00\02\00\00\00\b0F\10\00\01\00\00\000F\10\00\1a\00\00\00\0d\02\00\00\09\00\00\00FuncIdx\00V\00\00\00\04\00\00\00\04\00\00\00C\00\00\00TableIdxSignatureIdxLocalDepthGlobalIdxDataSegmentIdxElementSegmentIdxBranchTableTargetsBlockFuelAddressOffsetBranchOffset\00\00V\00\00\00\04\00\00\00\04\00\00\00\89\00\00\00KeepOutOfBoundsDropOutOfBoundsGlobalV\00\00\00\04\00\00\00\04\00\00\00\e2\00\00\00TableMemory\00V\00\00\00\04\00\00\00\04\00\00\00\e3\00\00\00FuncV\00\00\00\04\00\00\00\04\00\00\00r\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\b4\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\88\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\b2\00\00\00CapacityOverflowAllocErrlayout\00\00V\00\00\00\04\00\00\00\04\00\00\00\e4\00\00\00/rustc/4b85902b438f791c5bfcb6b1c5b476d5b88e2bef/library/alloc/src/collections/btree/map/entry.rsDH\10\00`\00\00\00p\01\00\006\00\00\00assertion failed: idx < CAPACITY/rustc/4b85902b438f791c5bfcb6b1c5b476d5b88e2bef/library/alloc/src/collections/btree/node.rs\00\d4H\10\00[\00\00\00\8f\02\00\00\09\00\00\00assertion failed: edge.height == self.height - 1\d4H\10\00[\00\00\00\9c\02\00\00\09\00\00\00\d4H\10\00[\00\00\00\a0\02\00\00\09\00\00\00assertion failed: src.len() == dst.len()\d4H\10\00[\00\00\00\1c\07\00\00\05\00\00\00\d4H\10\00[\00\00\00\9c\04\00\00#\00\00\00\d4H\10\00[\00\00\00\a0\04\00\00#\00\00\00\d4H\10\00[\00\00\00\dc\04\00\00$\00\00\00assertion failed: edge.height == self.node.height - 1\00\00\00\d4H\10\00[\00\00\00\dd\03\00\00\09\00\00\00\96m\10\00_\00\00\00Y\02\00\000\00\00\00/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wasmparser-nostd-0.100.1/src/validator/operators.rstoo many locals: locals exceed maximumPJ\10\00v\00\00\00+\01\00\005\00\00\00control frames remain at end of function: END opcode expected\00\00\00\fcJ\10\00=\00\00\00operators remaining after end of function\00\00\00DK\10\00)\00\00\00PJ\10\00v\00\00\00\aa\01\00\00!\00\00\00a typetype mismatch: expected  but nothing on stack\00\8eK\10\00\18\00\00\00\a6K\10\00\15\00\00\00, found \8eK\10\00\18\00\00\00\ccK\10\00\08\00\00\00unknown local : local index out of bounds\00\00\00\e4K\10\00\0e\00\00\00\f2K\10\00\1b\00\00\00PJ\10\00v\00\00\00\09\02\00\00\1f\00\00\00type mismatch: values remaining on stack at end of block0L\10\008\00\00\00unknown label: branch depth too large\00\00\00pL\10\00%\00\00\00PJ\10\00v\00\00\00\16\02\00\00*\00\00\00\fcd\10\00\0f\00\00\00offset out of range: must be <= 2**32\00\00\00\b8L\10\00%\00\00\00alignment must not be larger than natural\00\00\00\e8L\10\00)\00\00\00floating-point instruction disallowed\00\00\00\1cM\10\00%\00\00\00atomic instructions must always specify maximum alignment\00\00\00LM\10\009\00\00\00SIMD index out of bounds\90M\10\00\18\00\00\00blocks, loops, and ifs may only produce a resulttype when multi-value is not enabled\b0M\10\00T\00\00\00Hd\10\00\11\00\00\00P\5c\10\00\1e\00\00\00unknown table: table index out of bounds\1cN\10\00(\00\00\00indirect calls must go through a table of funcref\00\00\00LN\10\001\00\00\00PJ\10\00v\00\00\00\97\02\00\00,\00\00\00unknown type: type index out of bounds\00\00\98N\10\00&\00\00\00unknown tag : tag index out of bounds\00\00\00\c8N\10\00\0c\00\00\00\d4N\10\00\19\00\00\00i32i64f32f64v128funcrefexternref support is not enabled\00\08\8c\10\00\00\00\00\00 O\10\00\17\00\00\00else found outside of an `if` block\00HO\10\00#\00\00\00catch found outside of an `try` block\00\00\00tO\10\00%\00\00\00result type expected to be empty for exception\00\00\a4O\10\00.\00\00\00invalid rethrow label: target was not a `catch` block\00\00\00\dcO\10\005\00\00\00delegate found outside of an `try` block\1cP\10\00(\00\00\00catch_all found outside of a `try` blockLP\10\00(\00\00\00only one catch_all allowed per `try` block\00\00|P\10\00*\00\00\00\00\00\00\00PJ\10\00v\00\00\00K\04\00\00\0d\00\00\00type mismatch: br_table target labels have different number of types\c4P\10\00D\00\00\00reference-types not enabled: zero byte expected\00\10Q\10\00/\00\00\00type mismatch: select only takes integral types\00HQ\10\00/\00\00\00type mismatch: select operands have different types\00\80Q\10\003\00\00\00unknown global: global index out of bounds\00\00\bcQ\10\00*\00\00\00global is immutable: cannot modify it with `global.set`\00\f0Q\10\007\00\00\00multi-memory not enabled: zero byte expected0R\10\00,\00\00\00invalid non-reference type in ref.null\00\00dR\10\00&\00\00\00type mismatch: invalid reference type in ref.is_null\94R\10\004\00\00\00undeclared function reference\00\00\00\d0R\10\00\1d\00\00\00data count section required\00\f8R\10\00\1b\00\00\00unknown data segment \00\00\00\1cS\10\00\15\00\00\00unknown elem segment : segment index out of bounds\00\00<S\10\00\15\00\00\00QS\10\00\1d\00\00\00type mismatch\00\00\00\80S\10\00\0d\00\00\00table index out of bounds\00\00\00\98S\10\00\19\00\00\00PJ\10\00v\00\00\00\9b\0c\00\00,\00\00\00exceptionstail callsreference typessign extension operationssaturating float to int conversionsbulk memorymemory controlthreadsSIMDrelaxed SIMD\00W\00\00\00\00\00\00\00\01\00\00\00d\00\00\00 (at offset 0x)\00\08\8c\10\00\00\00\00\00lT\10\00\0e\00\00\00zT\10\00\01\00\00\00/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wasmparser-nostd-0.100.1/src/binary_reader.rs\94T\10\00p\00\00\00\a4\00\00\00\15\00\00\00external kind size is out of bounds\00\08\8c\10\00\00\00\00\00!U\10\00\16\00\00\00\94T\10\00p\00\00\00\fd\00\00\00\0d\00\00\00alignment too largebr_table\00\94T\10\00p\00\00\00$\01\00\00?\00\00\00\94T\10\00p\00\00\00E\01\00\00\18\00\00\00\94T\10\00p\00\00\00e\01\00\00\18\00\00\00\94T\10\00p\00\00\00g\01\00\00\12\00\00\00\94T\10\00p\00\00\00s\01\00\00\18\00\00\00\94T\10\00p\00\00\00u\01\00\00\12\00\00\00invalid var_u32: integer too largeinvalid var_u32: integer representation too longinvalid var_u64: integer too largeinvalid var_u64: integer representation too long\94T\10\00p\00\00\00\e7\01\00\00\19\00\00\00string size out of boundsinvalid var_i32: integer too largeinvalid var_i32: integer representation too longinvalid var_s33: integer representation too longinvalid var_i64: integer too largeinvalid var_i64: integer representation too longinvalid UTF-8 encodinginvalid leading byte (0x) for \00\00\00\8bW\10\00\18\00\00\00\a3W\10\00\06\00\00\00invalid function typeinvalid result arityillegal opcode: 0x\00\e5W\10\00\12\00\00\00unknown 0xfc subopcode: 0x\00\00\00X\10\00\1a\00\00\00unknown 0xfd subopcode: 0x\00\00$X\10\00\1a\00\00\00nonzero byte after `atomic.fence`\00\00\00HX\10\00!\00\00\00unknown 0xfe subopcode: 0x\00\00tX\10\00\1a\00\00\00invalid lane index\00\00\94T\10\00p\00\00\00\d4\05\00\00\0f\00\00\00magic header not detected: bad magic numbertrailing data in br_tableBinaryReaderErrorinner\00\00V\00\00\00\04\00\00\00\04\00\00\00\e5\00\00\00BinaryReaderErrorInnermessage\00\00\00\e6\00\00\00\0c\00\00\00\04\00\00\00\e7\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\96\00\00\00needed_hint\00V\00\00\00\04\00\00\00\04\00\00\00\e8\00\00\00BinaryReaderbuffer\00\00V\00\00\00\08\00\00\00\04\00\00\00\e9\00\00\00positionoriginal_offsetallow_memarg64\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\8b\00\00\00/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wasmparser-nostd-0.100.1/src/validator/component.rs`\00\e0Y\10\00v\00\00\00\e8\03\00\00 \00\00\00\e0Y\10\00v\00\00\00\e8\03\00\00B\00\00\00 type mismatch for export `` of module instantiation argument `\00\08\8c\10\00\00\00\00\00xZ\10\00\1b\00\00\00\93Z\10\00$\00\00\00VZ\10\00\01\00\00\00module instantiation argument `` exports an item named `` but it is not a \00\00\d8Z\10\00\1f\00\00\00\f7Z\10\00\19\00\00\00\10[\10\00\12\00\00\00\e0Y\10\00v\00\00\00\df\03\00\00.\00\00\00\e0Y\10\00v\00\00\00\e1\03\00\00\1a\00\00\00duplicate module instantiation argument named `\00\5c[\10\00/\00\00\00VZ\10\00\01\00\00\00missing module instantiation argument named `\00\00\00\9c[\10\00-\00\00\00VZ\10\00\01\00\00\00` does not export an item named `\00\00\00\d8Z\10\00\1f\00\00\00\dc[\10\00!\00\00\00VZ\10\00\01\00\00\00duplicate instantiation export name `\00\00\00\18\5c\10\00%\00\00\00ca\10\00\11\00\00\00: function index out of bounds: instance index out of boundsunknown core function \00\00\8c\5c\10\00\16\00\00\00P\5c\10\00\1e\00\00\00unknown module : module index out of bounds\00\b4\5c\10\00\0f\00\00\00\c3\5c\10\00\1c\00\00\00unknown core instance \00\00\f0\5c\10\00\16\00\00\00n\5c\10\00\1e\00\00\00/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wasmparser-nostd-0.100.1/src/validator/types.rs\00\00\18]\10\00r\00\00\00V\02\00\00\13\00\00\00\18]\10\00r\00\00\00V\02\00\00'\00\00\00\18]\10\00r\00\00\00V\02\00\005\00\00\00\18]\10\00r\00\00\00V\02\00\00I\00\00\00\18]\10\00r\00\00\00`\02\00\00\13\00\00\00\18]\10\00r\00\00\00`\02\00\00'\00\00\00\18]\10\00r\00\00\00`\02\00\005\00\00\00\18]\10\00r\00\00\00`\02\00\00I\00\00\00\18]\10\00r\00\00\00\f9\02\00\009\00\00\00\18]\10\00r\00\00\00\f9\02\00\00P\00\00\00\18]\10\00r\00\00\00\eb\07\00\00'\00\00\00\18]\10\00r\00\00\00\ec\07\00\00\1d\00\00\00/rustc/4b85902b438f791c5bfcb6b1c5b476d5b88e2bef/library/alloc/src/vec/mod.rsL^\10\00L\00\00\00\01\08\00\00$\00\00\00section out of orderdata count and data section have inconsistent lengths\00\00\00 g\10\00q\00\00\00\84\00\00\00'\00\00\00code section entry exceeds number of functionsmalformed reference typeinvalid element type for table typebulk memory must be enabledtype mismatch: segment does not have funcref typenumber of elements is out of boundsassertion failed: !validator.uninserted_funcref\00 g\10\00q\00\00\00\15\01\00\00\09\00\00\00constant expression required: non-constant operatorconstant expression required: global.get of mutable globalconstant expression required: global.get of locally defined globalfunc type returns multiple values but the multi-value feature is not enabledmutable global support is not enabled g\10\00q\00\00\00\0c\02\00\00*\00\00\00duplicate export name `` already definedLa\10\00\17\00\00\00ca\10\00\11\00\00\00 g\10\00q\00\00\00n\02\00\00\22\00\00\00unknown type : type index out of bounds\00\94a\10\00\0d\00\00\00\a1a\10\00\1a\00\00\00 g\10\00q\00\00\00\7f\02\00\00\0e\00\00\00type index  is not a function type\00\00\dca\10\00\0b\00\00\00\e7a\10\00\17\00\00\00 g\10\00q\00\00\00\8e\02\00\00,\00\00\00 g\10\00q\00\00\00\9a\02\00\00+\00\00\00element is not reference typeminimum table size is out of boundsmemory size must be at most 65536 pages (4GiB)memory64 must be enabled for 64-bit memoriesmemory size must be at most 2**48 pagesthreads must be enabled for shared memoriesshared memory must have maximum sizeinvalid exception type: non-empty tag result typesize minimum must not be greater than maximum\00\00 g\10\00q\00\00\00W\03\00\00;\00\00\00 g\10\00q\00\00\00W\03\00\00,\00\00\00 g\10\00q\00\00\00[\03\00\00.\00\00\00 g\10\00q\00\00\00_\03\00\001\00\00\00 g\10\00q\00\00\00c\03\00\000\00\00\00 g\10\00q\00\00\00g\03\00\00*\00\00\00unknown  : exported  index out of bounds\00d\10\00\08\00\00\00\08d\10\00\01\00\00\00\09d\10\00\0b\00\00\00\14d\10\00\14\00\00\00unknown function : func index out of bounds\00Hd\10\00\11\00\00\00Yd\10\00\1a\00\00\00unknown global : global index out of bounds\00\84d\10\00\0f\00\00\00\93d\10\00\1c\00\00\00unknown table : table index out of bounds\00\00\00\c0d\10\00\0e\00\00\00\ced\10\00\1b\00\00\00unknown memory : memory index out of bounds\00\fcd\10\00\0f\00\00\00\0be\10\00\1c\00\00\00 g\10\00q\00\00\00\ce\03\00\00\17\00\00\00 g\10\00q\00\00\00\d0\03\00\00\12\00\00\00 g\10\00q\00\00\00\fa\03\00\00&\00\00\00 g\10\00q\00\00\00\fa\03\00\00.\00\00\00 g\10\00q\00\00\00\fc\03\00\00\12\00\00\00 g\10\00q\00\00\00\06\04\00\00&\00\00\00 g\10\00q\00\00\00\06\04\00\00.\00\00\00 g\10\00q\00\00\00\08\04\00\00\12\00\00\00floating-point support is disabledSIMD support is not enabledreference types support is not enabled/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/indexmap-nostd-0.4.0/src/map.rs\00\00\00\1bf\10\00b\00\00\00\b1\00\00\007\00\00\00\1bf\10\00b\00\00\00\d3\00\00\00$\00\00\00\1bf\10\00b\00\00\00\ff\02\00\00\18\00\00\00\1bf\10\00b\00\00\007\03\00\00\18\00\00\00V\00\00\00\04\00\00\00\04\00\00\00b\00\00\00NoneSomeV\00\00\00\04\00\00\00\04\00\00\00C\00\00\00 g\10\00q\00\00\00c\04\00\00\0d\00\00\00internal error: entered unreachable code/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wasmparser-nostd-0.100.1/src/validator/core.rs\00\00\00 g\10\00q\00\00\00F\04\00\00\1b\00\00\00multiple \00\00\00\a4g\10\00\09\00\00\00 count exceeds limit of \08\8c\10\00\00\00\00\00\b8g\10\00\18\00\00\00effective type size exceeds the limit of \00\00\00\e0g\10\00)\00\00\00\a0\86\01\00unexpected section before header was parsedunexpected section after parsing has completedunexpected module  section while parsing a component\00\00\00qh\10\00\12\00\00\00\83h\10\00\22\00\00\00/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wasmparser-nostd-0.100.1/src/validator.rs\b8h\10\00l\00\00\00\b0\00\00\00\12\00\00\00unexpected component  section while parsing a module4i\10\00\15\00\00\00Ii\10\00\1f\00\00\00\b8h\10\00l\00\00\00\bd\00\00\00\12\00\00\00expected a version header for a \88i\10\00 \00\00\00componentassertion failed: self.module.is_none()\b8h\10\00l\00\00\00\fc\01\00\00\15\00\00\00, note: the WebAssembly component model feature is not enabled\00\00\84\8c\10\00\18\00\00\00\f0i\10\00>\00\00\00unknown component version: \00@j\10\00\1b\00\00\00unsupported component version: \00dj\10\00\1f\00\00\00wasm version header out of ordertypesimportfunctionfunctionstablesmemoriesexceptions proposal not enabledtagtagsglobalglobalsexportexports\00\00\b8h\10\00l\00\00\00\ef\02\00\00*\00\00\00invalid start function typeelementelement segments\00\00\b8h\10\00l\00\00\00!\03\00\00*\00\00\00data count section specifies too many data segmentscode\00\b8h\10\00l\00\00\006\03\00\00*\00\00\00code section without function sectionfunction and code section have inconsistent lengths\b8h\10\00l\00\00\00f\03\00\00*\00\00\00datadata segments\00\00\00\b8h\10\00l\00\00\00\a0\03\00\005\00\00\00instances\00\00\00\b8h\10\00l\00\00\00\ae\03\00\00\16\00\00\00malformed section id: \00\00\5cl\10\00\16\00\00\00cannot call `end` before a header has been parsed\00\00\00\b8h\10\00l\00\00\00\c1\04\00\004\00\00\00\b8h\10\00l\00\00\00\d1\04\00\00;\00\00\00value index  was not used as part of an instantiation, start function, or export\d0l\10\00\0c\00\00\00\dcl\10\00D\00\00\00cannot call `end` after parsing has completed\00\00\00\b8h\10\00l\00\00\00\01\05\00\00*\00\00\00component model feature is not enabled/rustc/4b85902b438f791c5bfcb6b1c5b476d5b88e2bef/library/alloc/src/collections/btree/navigate.rs\00\00\00\96m\10\00_\00\00\00\c7\00\00\00'\00\00\00/rustc/4b85902b438f791c5bfcb6b1c5b476d5b88e2bef/library/alloc/src/collections/btree/map.rs\00\00\08n\10\00Z\00\00\00\f9\00\00\00?\00\00\00\08n\10\00Z\00\00\00\1e\01\00\00.\00\00\00called `Option::unwrap()` on a `None` valuecore instantiation argumentscore instanceinstantiation arg kindunexpected end of section or function: data segment extends past end of the sectioninvalid flags byte in data segmentonly the function external type is supported in elem segmentinvalid flags byte in element segmentsection size mismatch: unexpected data at the end of the section/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wasmparser-nostd-0.100.1/src/resources.rs\04p\10\00l\00\00\00b\00\00\001\00\00\00\04p\10\00l\00\00\00q\00\00\001\00\00\00\04p\10\00l\00\00\00\98\00\00\002\00\00\00\04p\10\00l\00\00\00\a7\00\00\002\00\00\00module has a duplicate import name `:` that is not allowed in components\b0p\10\00$\00\00\00\d4p\10\00\01\00\00\00\d5p\10\00#\00\00\00called `Result::unwrap()` on an `Err` value\00\b7\00\00\00\04\00\00\00\04\00\00\00\b8\00\00\00BrTablecountV\00\00\00\04\00\00\00\04\00\00\00\96\00\00\00defaulttargets\00\00\ea\00\00\00\0c\00\00\00\04\00\00\00\eb\00\00\00reader\00\00V\00\00\00\14\00\00\00\04\00\00\00\ec\00\00\00unexpected data at the end of operators/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wasmparser-nostd-0.100.1/src/validator/func.rs\c7q\10\00q\00\00\00;\00\00\00Q\00\00\00Typety\00\00V\00\00\00\04\00\00\00\04\00\00\00C\00\00\00Empty\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\92\00\00\00FuncTypeMemArgalign\00o\00\00\00\01\00\00\00\01\00\00\00\ed\00\00\00max_alignoffset\00\c0\00\00\00\08\00\00\00\08\00\00\00\ee\00\00\00memoryIeee32Ieee64\00\00V\00\00\00\04\00\00\00\04\00\00\00m\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\ef\00\00\00UnreachableNopBlockblockty\00\00V\00\00\00\04\00\00\00\04\00\00\00\91\00\00\00LoopIfElseTryCatchtag_indexThrowRethrowrelative_depthEndBrBrIf\00\00V\00\00\00\04\00\00\00\04\00\00\00\f0\00\00\00ReturnCallfunction_indexCallIndirecttype_indextable_indextable_byte\00V\00\00\00\04\00\00\00\04\00\00\00D\00\00\00ReturnCallReturnCallIndirectDelegateCatchAllDropSelectTypedSelectLocalGetlocal_indexLocalSetLocalTeeGlobalGetglobal_indexGlobalSetI32Loadmemarg\00V\00\00\00\04\00\00\00\04\00\00\00\f1\00\00\00I64LoadF32LoadF64LoadI32Load8SI32Load8UI32Load16SI32Load16UI64Load8SI64Load8UI64Load16SI64Load16UI64Load32SI64Load32UI32StoreI64StoreF32StoreF64StoreI32Store8I32Store16I64Store8I64Store16I64Store32MemorySizememmem_byteMemoryGrowI32Constvalue\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\89\00\00\00I64ConstV\00\00\00\04\00\00\00\04\00\00\00\f2\00\00\00F32ConstV\00\00\00\04\00\00\00\04\00\00\00\f3\00\00\00F64ConstV\00\00\00\04\00\00\00\04\00\00\00\f4\00\00\00RefNullRefIsNullRefFuncI32EqzI32EqI32NeI32LtSI32LtUI32GtSI32GtUI32LeSI32LeUI32GeSI32GeUI64EqzI64EqI64NeI64LtSI64LtUI64GtSI64GtUI64LeSI64LeUI64GeSI64GeUF32EqF32NeF32LtF32GtF32LeF32GeF64EqF64NeF64LtF64GtF64LeF64GeI32ClzI32CtzI32PopcntI32AddI32SubI32MulI32DivSI32DivUI32RemSI32RemUI32AndI32OrI32XorI32ShlI32ShrSI32ShrUI32RotlI32RotrI64ClzI64CtzI64PopcntI64AddI64SubI64MulI64DivSI64DivUI64RemSI64RemUI64AndI64OrI64XorI64ShlI64ShrSI64ShrUI64RotlI64RotrF32AbsF32NegF32CeilF32FloorF32TruncF32NearestF32SqrtF32AddF32SubF32MulF32DivF32MinF32MaxF32CopysignF64AbsF64NegF64CeilF64FloorF64TruncF64NearestF64SqrtF64AddF64SubF64MulF64DivF64MinF64MaxF64CopysignI32WrapI64I32TruncF32SI32TruncF32UI32TruncF64SI32TruncF64UI64ExtendI32SI64ExtendI32UI64TruncF32SI64TruncF32UI64TruncF64SI64TruncF64UF32ConvertI32SF32ConvertI32UF32ConvertI64SF32ConvertI64UF32DemoteF64F64ConvertI32SF64ConvertI32UF64ConvertI64SF64ConvertI64UF64PromoteF32I32ReinterpretF32I64ReinterpretF64F32ReinterpretI32F64ReinterpretI64I32Extend8SI32Extend16SI64Extend8SI64Extend16SI64Extend32SI32TruncSatF32SI32TruncSatF32UI32TruncSatF64SI32TruncSatF64UI64TruncSatF32SI64TruncSatF32UI64TruncSatF64SI64TruncSatF64UMemoryInitdata_indexDataDropMemoryCopydst_memsrc_memMemoryFillTableInitelem_indextableElemDropTableCopydst_tablesrc_tableTableFillTableGetTableSetTableGrowTableSizeMemoryDiscardMemoryAtomicNotifyMemoryAtomicWait32MemoryAtomicWait64AtomicFenceI32AtomicLoadI64AtomicLoadI32AtomicLoad8UI32AtomicLoad16UI64AtomicLoad8UI64AtomicLoad16UI64AtomicLoad32UI32AtomicStoreI64AtomicStoreI32AtomicStore8I32AtomicStore16I64AtomicStore8I64AtomicStore16I64AtomicStore32I32AtomicRmwAddI64AtomicRmwAddI32AtomicRmw8AddUI32AtomicRmw16AddUI64AtomicRmw8AddUI64AtomicRmw16AddUI64AtomicRmw32AddUI32AtomicRmwSubI64AtomicRmwSubI32AtomicRmw8SubUI32AtomicRmw16SubUI64AtomicRmw8SubUI64AtomicRmw16SubUI64AtomicRmw32SubUI32AtomicRmwAndI64AtomicRmwAndI32AtomicRmw8AndUI32AtomicRmw16AndUI64AtomicRmw8AndUI64AtomicRmw16AndUI64AtomicRmw32AndUI32AtomicRmwOrI64AtomicRmwOrI32AtomicRmw8OrUI32AtomicRmw16OrUI64AtomicRmw8OrUI64AtomicRmw16OrUI64AtomicRmw32OrUI32AtomicRmwXorI64AtomicRmwXorI32AtomicRmw8XorUI32AtomicRmw16XorUI64AtomicRmw8XorUI64AtomicRmw16XorUI64AtomicRmw32XorUI32AtomicRmwXchgI64AtomicRmwXchgI32AtomicRmw8XchgUI32AtomicRmw16XchgUI64AtomicRmw8XchgUI64AtomicRmw16XchgUI64AtomicRmw32XchgUI32AtomicRmwCmpxchgI64AtomicRmwCmpxchgI32AtomicRmw8CmpxchgUI32AtomicRmw16CmpxchgUI64AtomicRmw8CmpxchgUI64AtomicRmw16CmpxchgUI64AtomicRmw32CmpxchgUV128LoadV128Load8x8SV128Load8x8UV128Load16x4SV128Load16x4UV128Load32x2SV128Load32x2UV128Load8SplatV128Load16SplatV128Load32SplatV128Load64SplatV128Load32ZeroV128Load64ZeroV128StoreV128Load8Lane\00\c0\00\00\00\10\00\00\00\08\00\00\00\f5\00\00\00laneV128Load16LaneV128Load32LaneV128Load64LaneV128Store8LaneV128Store16LaneV128Store32LaneV128Store64LaneV128Const\00\00V\00\00\00\04\00\00\00\04\00\00\00\f6\00\00\00I8x16ShufflelanesI8x16ExtractLaneSI8x16ExtractLaneUI8x16ReplaceLaneI16x8ExtractLaneSI16x8ExtractLaneUI16x8ReplaceLaneI32x4ExtractLaneI32x4ReplaceLaneI64x2ExtractLaneI64x2ReplaceLaneF32x4ExtractLaneF32x4ReplaceLaneF64x2ExtractLaneF64x2ReplaceLaneI8x16SwizzleI8x16SplatI16x8SplatI32x4SplatI64x2SplatF32x4SplatF64x2SplatI8x16EqI8x16NeI8x16LtSI8x16LtUI8x16GtSI8x16GtUI8x16LeSI8x16LeUI8x16GeSI8x16GeUI16x8EqI16x8NeI16x8LtSI16x8LtUI16x8GtSI16x8GtUI16x8LeSI16x8LeUI16x8GeSI16x8GeUI32x4EqI32x4NeI32x4LtSI32x4LtUI32x4GtSI32x4GtUI32x4LeSI32x4LeUI32x4GeSI32x4GeUI64x2EqI64x2NeI64x2LtSI64x2GtSI64x2LeSI64x2GeSF32x4EqF32x4NeF32x4LtF32x4GtF32x4LeF32x4GeF64x2EqF64x2NeF64x2LtF64x2GtF64x2LeF64x2GeV128NotV128AndV128AndNotV128OrV128XorV128BitselectV128AnyTrueI8x16AbsI8x16NegI8x16PopcntI8x16AllTrueI8x16BitmaskI8x16NarrowI16x8SI8x16NarrowI16x8UI8x16ShlI8x16ShrSI8x16ShrUI8x16AddI8x16AddSatSI8x16AddSatUI8x16SubI8x16SubSatSI8x16SubSatUI8x16MinSI8x16MinUI8x16MaxSI8x16MaxUI8x16AvgrUI16x8ExtAddPairwiseI8x16SI16x8ExtAddPairwiseI8x16UI16x8AbsI16x8NegI16x8Q15MulrSatSI16x8AllTrueI16x8BitmaskI16x8NarrowI32x4SI16x8NarrowI32x4UI16x8ExtendLowI8x16SI16x8ExtendHighI8x16SI16x8ExtendLowI8x16UI16x8ExtendHighI8x16UI16x8ShlI16x8ShrSI16x8ShrUI16x8AddI16x8AddSatSI16x8AddSatUI16x8SubI16x8SubSatSI16x8SubSatUI16x8MulI16x8MinSI16x8MinUI16x8MaxSI16x8MaxUI16x8AvgrUI16x8ExtMulLowI8x16SI16x8ExtMulHighI8x16SI16x8ExtMulLowI8x16UI16x8ExtMulHighI8x16UI32x4ExtAddPairwiseI16x8SI32x4ExtAddPairwiseI16x8UI32x4AbsI32x4NegI32x4AllTrueI32x4BitmaskI32x4ExtendLowI16x8SI32x4ExtendHighI16x8SI32x4ExtendLowI16x8UI32x4ExtendHighI16x8UI32x4ShlI32x4ShrSI32x4ShrUI32x4AddI32x4SubI32x4MulI32x4MinSI32x4MinUI32x4MaxSI32x4MaxUI32x4DotI16x8SI32x4ExtMulLowI16x8SI32x4ExtMulHighI16x8SI32x4ExtMulLowI16x8UI32x4ExtMulHighI16x8UI64x2AbsI64x2NegI64x2AllTrueI64x2BitmaskI64x2ExtendLowI32x4SI64x2ExtendHighI32x4SI64x2ExtendLowI32x4UI64x2ExtendHighI32x4UI64x2ShlI64x2ShrSI64x2ShrUI64x2AddI64x2SubI64x2MulI64x2ExtMulLowI32x4SI64x2ExtMulHighI32x4SI64x2ExtMulLowI32x4UI64x2ExtMulHighI32x4UF32x4CeilF32x4FloorF32x4TruncF32x4NearestF32x4AbsF32x4NegF32x4SqrtF32x4AddF32x4SubF32x4MulF32x4DivF32x4MinF32x4MaxF32x4PMinF32x4PMaxF64x2CeilF64x2FloorF64x2TruncF64x2NearestF64x2AbsF64x2NegF64x2SqrtF64x2AddF64x2SubF64x2MulF64x2DivF64x2MinF64x2MaxF64x2PMinF64x2PMaxI32x4TruncSatF32x4SI32x4TruncSatF32x4UF32x4ConvertI32x4SF32x4ConvertI32x4UI32x4TruncSatF64x2SZeroI32x4TruncSatF64x2UZeroF64x2ConvertLowI32x4SF64x2ConvertLowI32x4UF32x4DemoteF64x2ZeroF64x2PromoteLowF32x4I8x16RelaxedSwizzleI32x4RelaxedTruncSatF32x4SI32x4RelaxedTruncSatF32x4UI32x4RelaxedTruncSatF64x2SZeroI32x4RelaxedTruncSatF64x2UZeroF32x4RelaxedFmaF32x4RelaxedFnmaF64x2RelaxedFmaF64x2RelaxedFnmaI8x16RelaxedLaneselectI16x8RelaxedLaneselectI32x4RelaxedLaneselectI64x2RelaxedLaneselectF32x4RelaxedMinF32x4RelaxedMaxF64x2RelaxedMinF64x2RelaxedMaxI16x8RelaxedQ15mulrSI16x8DotI8x16I7x16SI32x4DotI8x16I7x16AddSF32x4RelaxedDotBf16x8AddF32x4/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wasmparser-nostd-0.100.1/src/parser.rs\00\00\00\08\8c\10\00i\00\00\00\df\01\00\00\13\00\00\00unknown binary version: \84\8c\10\00\18\00\00\00 section is too large\00\00\00\08\8c\10\00\00\00\00\00\a4\8c\10\00\15\00\00\00modulecomponent startcomponent startdata countsection too largemalformed section idtrailing bytes at end of sectionunexpected content in the  section\00\00\00?\8d\10\00\1a\00\00\00Y\8d\10\00\08\00\00\00unexpected end-of-filestart function argumentsstart function resultsmalformed mutability\b8\8d\10\00\14\00\00\00invalid memory limits flags\00\d4\8d\10\00\1b\00\00\00invalid table resizable limits flags\f8\8d\10\00$\00\00\00invalid tag attributes\00\00$\8e\10\00\16\00\00\00invalid value type\00\00D\8e\10\00\12\00\00\00/Users/dmitry/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wasmparser-nostd-0.100.1/src/readers/core/types.rsassertion failed: len_params <= params_results.len()\00\00\00`\8e\10\00u\00\00\00{\00\00\00\09\00\00\00`\8e\10\00u\00\00\00\85\00\00\00\1d\00\00\00`\8e\10\00u\00\00\00\8b\00\00\00\1d\00\00\00typefunction paramsfunction returns\00V\00\00\00\04\00\00\00\04\00\00\00C\00\00\00kindI32I64F32F64V128FuncRefExternRefExceptionTagTypeW\00\00\00\00\00\00\00\01\00\00\00\f7\00\00\00func_type_idx\00\00\00V\00\00\00\04\00\00\00\04\00\00\00\f8\00\00\00\f9\00\00\00\02\00\00\00W\00\00\00\00\00\00\00\01\00\00\00\fa\00\00\00\fb\00\00\00\01\00\00\00\01\00\00\00\00\00\00\00\01\00\00\00\01\00\00\00\01\00\00\00\01\00\00\00\14\00\00\00\18\00\00\00\17\00\00\00\15\00\00\00\14\00\00\000 \10\00D \10\00\5c \10\00s \10\00\88 \10\00\03\00\00\00\03\00\00\00\03\00\00\00\03\00\00\00\07\00\00\00\09\00\00\00t\8f\10\00w\8f\10\00z\8f\10\00}\8f\10\00\84\8f\10\00\8b\8f\10\00\16\00\00\00\11\00\00\00\10\00\00\00\12\00\00\00\15\00\00\00\0f\00\00\00\16\00\00\00\0d\00\00\00\0c\00\00\00\09\00\00\00\16\00\00\00\002\10\00\162\10\00'2\10\0072\10\00I2\10\00^2\10\00m2\10\00\832\10\00\902\10\00\985\10\00\9c2\10\00\05\00\00\00\04\00\00\00\02\00\00\00\fer\10\00\1cs\10\00 s\10\00\00O\10\00\03O\10\00\06O\10\00\09O\10\00\0cO\10\00\10O\10\00\17O\10\00\03\00\00\00\03\00\00\00\03\00\00\00\03\00\00\00\04\00\00\00\07\00\00\00\09\00\00\00\08\00\00\00\05\00\00\00\06\00\00\00\06\00\00\00\03\00\00\00\b7j\10\00\85z\10\00\bcr\10\00\fcj\10\00\f5j\10\00\03\00\00\00\03\00\00\00\03\00\00\00\03\00\00\00\04\00\00\00\07\00\00\00\09\00\00\00t\8f\10\00w\8f\10\00z\8f\10\00}\8f\10\00\80\8f\10\00\84\8f\10\00\8b\8f\10\00\06\05\00\00\00\00\00\00\00\00\00\00\04\03\02\01\00"))

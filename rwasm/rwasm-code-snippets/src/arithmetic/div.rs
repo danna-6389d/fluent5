@@ -1,4 +1,4 @@
-use crate::consts::{BYTE_MAX_VAL, U256_BYTES_COUNT};
+use crate::{common::try_divide_close_numbers, consts::U256_BYTES_COUNT};
 
 #[no_mangle]
 pub fn arithmetic_div(
@@ -11,91 +11,14 @@ pub fn arithmetic_div(
     a2: u64,
     a3: u64,
 ) -> (u64, u64, u64, u64) {
-    #[inline]
-    fn subtract_with_remainder(
-        a_start_ptr: *mut u8,
-        a_len: usize,
-        b_start_ptr: *mut u8,
-        b_len: usize,
-    ) -> bool {
-        let mut res = false;
-        if b_len <= a_len {
-            // check if can subtract
-            for ai in 0..a_len {
-                let bi = (b_len as i32 - a_len as i32) + ai as i32;
-                let a_val = unsafe { *a_start_ptr.offset(ai as isize) };
-                if bi < 0 {
-                    if a_val > 0 {
-                        break;
-                    }
-                } else {
-                    let b_val = unsafe { *b_start_ptr.offset(bi as isize) };
-                    if a_val > b_val {
-                        break;
-                    } else if a_val < b_val {
-                        return false;
-                    }
-                }
-            }
-            let mut borrow: u8 = 0;
-            let mut ai = a_len as i32 - 1;
-            let mut bi = b_len as i32 - 1;
-            while ai >= 0 {
-                if bi < 0 {
-                    if borrow <= 0 {
-                        return true;
-                    }
-                    let a_val_ptr = unsafe { a_start_ptr.offset(ai as isize) };
-                    let a_val = unsafe { *a_val_ptr };
-                    if a_val >= borrow {
-                        unsafe {
-                            *a_val_ptr -= borrow;
-                        }
-                        borrow = 0
-                    } else {
-                        unsafe { *a_val_ptr = BYTE_MAX_VAL as u8 }
-                    }
-                    ai -= 1;
-                } else {
-                    let a_val_ptr = unsafe { a_start_ptr.offset(ai as isize) };
-                    let b_val = unsafe { *b_start_ptr.offset(bi as isize) };
-                    let a_val = unsafe { *a_val_ptr };
-                    // need cast because sum may be greater u8
-                    if a_val as u16 >= b_val as u16 + borrow as u16 {
-                        unsafe {
-                            *a_val_ptr -= b_val + borrow;
-                        }
-                        borrow = 0
-                    } else {
-                        unsafe {
-                            *a_val_ptr = BYTE_MAX_VAL as u8 - b_val + a_val + (1 - borrow);
-                        }
-                        borrow = 1;
-                    }
-                    ai -= 1;
-                    bi -= 1;
-                }
-            }
-            res = true
-        }
-        // if borrow > 0 {
-        //     panic!("borrow is still greater 0"); //impossible
-        // }
-        res
-    }
-
-    #[inline]
-    fn try_divide(a_start_ptr: *mut u8, a_len: usize, b_start_ptr: *mut u8, b_len: usize) -> u8 {
-        let mut res: u8 = 0;
-        while subtract_with_remainder(a_start_ptr, a_len, b_start_ptr, b_len) {
-            res += 1;
-        }
-        res
-    }
-
     let mut result = [0u64, 0u64, 0u64, 0u64];
 
-    if a0 == b0 && a1 == b1 && a2 == b2 && a3 == b3 {
+    if b3 == 0 && b2 == 0 && b1 == 0 && b0 == 1 {
+        result[0] = a0;
+        result[1] = a1;
+        result[2] = a2;
+        result[3] = a3;
+    } else if a3 == b3 && a2 == b2 && a1 == b1 && a0 == b0 {
         if a0 != 0 {
             result[0] = 1
         }
@@ -138,6 +61,8 @@ pub fn arithmetic_div(
         }
 
         let mut a_pos_end = a_pos_start + b_bytes.len() - b_pos_start;
+        let a_bytes_ptr = a_bytes.as_mut_ptr();
+        let b_bytes_ptr = b_bytes.as_mut_ptr();
         loop {
             // debug!(
             //     "a_pos_start={} a_pos_end={} a_chunk({})={:x?} b_bytes({})={:x?}",
@@ -148,11 +73,13 @@ pub fn arithmetic_div(
             //     &b_bytes[b_pos_start..].len(),
             //     &b_bytes[b_pos_start..],
             // );
-            let div_res = try_divide(
-                unsafe { a_bytes.as_mut_ptr().offset(a_pos_start as isize) },
-                a_pos_end - a_pos_start,
-                unsafe { b_bytes.as_mut_ptr().offset(b_pos_start as isize) },
-                b_bytes.len() - b_pos_start,
+            let a_len = a_pos_end - a_pos_start;
+            let b_len = b_bytes.len() - b_pos_start;
+            let div_res = try_divide_close_numbers(
+                unsafe { a_bytes_ptr.offset(a_pos_start as isize) },
+                a_len,
+                unsafe { b_bytes_ptr.offset(b_pos_start as isize) },
+                b_len,
             );
             // debug!(
             //     "a_chunk/b_bytes({}) = {:x?}",

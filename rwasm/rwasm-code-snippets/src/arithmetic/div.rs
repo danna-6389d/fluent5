@@ -13,11 +13,13 @@ pub fn arithmetic_div(
 ) -> (u64, u64, u64, u64) {
     let mut result = [0u64, 0u64, 0u64, 0u64];
 
-    if b3 == 0 && b2 == 0 && b1 == 0 && b0 == 1 {
-        result[0] = a0;
-        result[1] = a1;
-        result[2] = a2;
-        result[3] = a3;
+    if b3 == 0 && b2 == 0 && b1 == 0 && (b0 == 1 || b0 == 0) {
+        if b0 != 0 {
+            result[0] = a0;
+            result[1] = a1;
+            result[2] = a2;
+            result[3] = a3;
+        }
     } else if a3 == b3 && a2 == b2 && a1 == b1 && a0 == b0 {
         if a0 != 0 {
             result[0] = 1

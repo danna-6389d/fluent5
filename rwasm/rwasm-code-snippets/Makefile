@@ -9,7 +9,6 @@ all: $(FILES)
 
 TARGET=wasm32-unknown-unknown
 PROFILE=release
-TEST_CASE=arithmetic_sdiv
 
 .PHONY: $(FILES)
 $(FILES):
@@ -20,9 +19,6 @@ $(FILES):
 	#wasm-ld --stack-first --allow-undefined --no-entry --export=$@ ../../target/${TARGET}/${PROFILE}/libfluentbase_rwasm_code_snippets.a ./stack.o -o ./bin/$@.wasm
 	#wasm2wat ./bin/$@.wasm > ./bin/$@.wat
 	wasm2wat ../../target/${TARGET}/${PROFILE}/fluentbase_rwasm_code_snippets.wasm > ./bin/$@.wat
-
-test:
-	cargo test --features=${TEST_CASE} --release test_${TEST_CASE} -- --nocapture
 
 clean:
 	cargo clean

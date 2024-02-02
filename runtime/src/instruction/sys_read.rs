@@ -1,4 +1,5 @@
 use crate::RuntimeContext;
+use fluentbase_types::ExitCode;
 use rwasm::{common::Trap, Caller};
 
 pub struct SysRead;
@@ -10,14 +11,20 @@ impl SysRead {
         offset: u32,
         length: u32,
     ) -> Result<(), Trap> {
-        let input = caller
-            .data()
-            .read_input(offset, length)
-            .map_err(|err| err.into_trap())?
-            .to_vec();
+        let input = Self::fn_impl(caller.data(), offset, length).map_err(|err| err.into_trap())?;
         caller.write_memory(target, &input);
         Ok(())
     }
 
-    pub fn fn_impl() {}
+    pub fn fn_impl<T>(
+        ctx: &RuntimeContext<T>,
+        offset: u32,
+        length: u32,
+    ) -> Result<Vec<u8>, ExitCode> {
+        if offset + length <= ctx.input.len() as u32 {
+            Ok(ctx.input[(offset as usize)..(offset as usize + length as usize)].to_vec())
+        } else {
+            Err(ExitCode::MemoryOutOfBounds)
+        }
+    }
 }

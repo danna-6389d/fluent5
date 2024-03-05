@@ -190,16 +190,16 @@ fn _evm_create_test() {
 
     let value = B256::left_padding_from(&hex!("1000"));
     let gas_limit: u32 = 10_000_000;
-    let mut created_address = Address::default();
+    let mut created_contract_address = Address::default();
     let exit_code = _evm_create(
         value.0.as_ptr(),
         CONTRACT_BYTECODE.as_ptr(),
         CONTRACT_BYTECODE.len() as u32,
-        created_address.0.as_mut_ptr(),
+        created_contract_address.0.as_mut_ptr(),
         gas_limit,
     );
     assert!(exit_code.is_ok());
-    assert_eq!(expected_contract_address, created_address);
+    assert_eq!(expected_contract_address, created_contract_address);
 }
 
 #[test]

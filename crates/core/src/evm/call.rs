@@ -1,4 +1,4 @@
-use crate::{account::Account, evm::SpecDefault, fluent_host::FluentHost};
+use crate::{account::Account, fluent_host::FluentHost, helpers::DefaultEvmSpec};
 use alloc::boxed::Box;
 use core::ptr;
 use fluentbase_sdk::{
@@ -60,7 +60,7 @@ pub fn _evm_call(
         value,
     };
     let mut interpreter = Interpreter::new(Box::new(contract), gas_limit as u64, is_static);
-    let instruction_table = make_instruction_table::<FluentHost, SpecDefault>();
+    let instruction_table = make_instruction_table::<FluentHost, DefaultEvmSpec>();
     let mut host = FluentHost::default();
     let shared_memory = SharedMemory::new();
     let interpreter_result = interpreter.run(shared_memory, &instruction_table, &mut host);

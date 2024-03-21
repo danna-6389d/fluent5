@@ -20,7 +20,6 @@ fn main() {
     let args = Args::parse();
 
     const DEVNET: &str = "devnet";
-    const GENESIS_TYPES: &[&str] = &[DEVNET];
 
     let (genesis_type, genesis) = match args.genesis_type.as_str() {
         DEVNET => (args.genesis_type, devnet_genesis()),

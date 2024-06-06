@@ -11,18 +11,22 @@ use std::{
     time::{SystemTime, UNIX_EPOCH},
 };
 
-pub struct SysExecHash;
+pub struct SysExec;
 
 #[derive(Debug)]
 pub struct SysExecHashResumable {
-    pub bytecode_hash32_offset: u32,
-    pub input_offset: u32,
+    pub code_hash32_ptr: u32,
+    pub input_ptr: u32,
     pub input_len: u32,
-    pub return_offset: u32,
+    pub context_ptr: u32,
+    pub context_len: u32,
+    pub return_ptr: u32,
     pub return_len: u32,
-    pub fuel_offset: u32,
+    pub fuel_ptr: u32,
     pub state: u32,
 }
+
+pub const CALL_STACK_LIMIT: u32 = 1024;
 
 impl Display for SysExecHashResumable {
     fn fmt(&self, f: &mut Formatter<'_>) -> std::fmt::Result {
@@ -32,24 +36,28 @@ impl Display for SysExecHashResumable {
 
 impl HostError for SysExecHashResumable {}
 
-impl SysExecHash {
+impl SysExec {
     pub fn fn_handler<DB: IJournaledTrie>(
         _caller: Caller<'_, RuntimeContext<DB>>,
-        bytecode_hash32_offset: u32,
-        input_offset: u32,
+        code_hash32_ptr: u32,
+        input_ptr: u32,
         input_len: u32,
-        return_offset: u32,
+        context_ptr: u32,
+        context_len: u32,
+        return_ptr: u32,
         return_len: u32,
-        fuel_offset: u32,
+        fuel_ptr: u32,
         state: u32,
     ) -> Result<i32, Trap> {
         return Err(SysExecHashResumable {
-            bytecode_hash32_offset,
-            input_offset,
+            code_hash32_ptr,
+            input_ptr,
             input_len,
-            return_offset,
+            context_ptr,
+            context_len,
+            return_ptr,
             return_len,
-            fuel_offset,
+            fuel_ptr,
             state,
         }
         .into());
@@ -57,33 +65,37 @@ impl SysExecHash {
 
     pub fn fn_continue<DB: IJournaledTrie>(
         mut caller: Caller<'_, RuntimeContext<DB>>,
-        context: &SysExecHashResumable,
+        state: &SysExecHashResumable,
     ) -> Result<i32, Trap> {
         let bytecode_hash32: [u8; 32] = caller
-            .read_memory(context.bytecode_hash32_offset, 32)?
+            .read_memory(state.code_hash32_ptr, 32)?
             .try_into()
             .unwrap();
         let input = caller
-            .read_memory(context.input_offset, context.input_len)?
+            .read_memory(state.input_ptr, state.input_len)?
             .to_vec();
-        let fuel_data = caller.read_memory(context.fuel_offset, 4)?;
+        let context = caller
+            .read_memory(state.context_ptr, state.context_len)?
+            .to_vec();
+        let fuel_data = caller.read_memory(state.fuel_ptr, 4)?;
         let fuel_limit = LittleEndian::read_u32(fuel_data);
         let exit_code = match Self::fn_impl(
             caller.data_mut(),
             &bytecode_hash32,
             input,
-            context.return_len,
+            context,
+            state.return_len,
             fuel_limit as u64,
-            context.state,
+            state.state,
         ) {
             Ok(remaining_fuel) => {
-                if context.return_len > 0 {
+                if state.return_len > 0 {
                     let return_data = caller.data().execution_result.return_data.clone();
-                    caller.write_memory(context.return_offset, &return_data)?;
+                    caller.write_memory(state.return_ptr, &return_data)?;
                 }
                 let mut fuel_buffer = [0u8; 4];
                 LittleEndian::write_u32(&mut fuel_buffer, remaining_fuel as u32);
-                caller.write_memory(context.fuel_offset, &fuel_buffer)?;
+                caller.write_memory(state.fuel_ptr, &fuel_buffer)?;
                 ExitCode::Ok.into_i32()
             }
             Err(err) => err,
@@ -95,6 +107,7 @@ impl SysExecHash {
         ctx: &mut RuntimeContext<DB>,
         bytecode_hash32: &[u8; 32],
         input: Vec<u8>,
+        context: Vec<u8>,
         return_len: u32,
         fuel_limit: u64,
         state: u32,
@@ -104,17 +117,22 @@ impl SysExecHash {
             .unwrap()
             .as_millis();
 
-        // take jzkt from the existing context (we will return it back soon)
-        let jzkt = take(&mut ctx.jzkt).expect("jzkt is not initialized");
-
+        // in shared env it's not allowed to modify context
+        if ctx.is_shared && context.len() > 0 {
+            return Err(ExitCode::ImmutableContext.into_i32());
+        }
         // check call depth overflow
-        if ctx.depth + 1 >= 1024 {
+        if ctx.depth >= CALL_STACK_LIMIT {
             return Err(ExitCode::CallDepthOverflow.into_i32());
         }
+
+        // take jzkt from the existing context (we will return it back soon)
+        let jzkt = take(&mut ctx.jzkt).expect("jzkt is not initialized");
 
         // create new runtime instance with the context
         let ctx2 = RuntimeContext::new_with_hash(bytecode_hash32.into())
             .with_input(input)
+            .with_context(context)
             .with_state(state)
             .with_is_shared(false)
             .with_fuel_limit(fuel_limit)

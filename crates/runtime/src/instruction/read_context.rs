@@ -2,9 +2,9 @@ use crate::RuntimeContext;
 use fluentbase_types::{ExitCode, IJournaledTrie};
 use rwasm::{core::Trap, Caller};
 
-pub struct SysReadOutput;
+pub struct SyscallReadContext;
 
-impl SysReadOutput {
+impl SyscallReadContext {
     pub fn fn_handler<DB: IJournaledTrie>(
         mut caller: Caller<'_, RuntimeContext<DB>>,
         target: u32,
@@ -21,10 +21,8 @@ impl SysReadOutput {
         offset: u32,
         length: u32,
     ) -> Result<Vec<u8>, ExitCode> {
-        if offset + length <= ctx.execution_result.return_data.len() as u32 {
-            Ok(ctx.execution_result.return_data
-                [(offset as usize)..(offset as usize + length as usize)]
-                .to_vec())
+        if offset + length <= ctx.context.len() as u32 {
+            Ok(ctx.context[(offset as usize)..(offset as usize + length as usize)].to_vec())
         } else {
             Err(ExitCode::MemoryOutOfBounds)
         }

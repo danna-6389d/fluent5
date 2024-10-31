@@ -1,6 +1,6 @@
 [package]
 edition = "2021"
-name = "client-solidity"
+name = "fluentbase-example-client-solidity"
 version = "0.1.0"
 
 [dependencies]

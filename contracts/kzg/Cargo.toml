@@ -1,17 +1,16 @@
 [package]
-name = "fluentbase-examples-echo"
+name = "fluentbase-contracts-kzg"
 version = "0.1.0"
 edition = "2021"
 
 [dependencies]
 fluentbase-sdk = { workspace = true }
+revm-precompile = { workspace = true, features = ["kzg-rs"] }
+
+[dev-dependencies]
 
 [build-dependencies]
 fluentbase-build = { workspace = true }
-
-[dev-dependencies]
-hex-literal = "0.4.1"
-hex = "0.4.3"
 
 [lib]
 crate-type = ["cdylib"]
@@ -20,5 +19,6 @@ path = "lib.rs"
 [features]
 default = ["std"]
 std = [
-    "fluentbase-sdk/std"
+    "fluentbase-sdk/std",
+    "revm-precompile/std",
 ]

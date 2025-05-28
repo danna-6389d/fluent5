@@ -1,9 +1,10 @@
 use super::*;
+use crate::word_size_mismatch::fat_ptr_repr::SliceFatPtr64;
 use crate::{
     context::InvokeContext,
     error::{Error, SvmError},
     helpers::SyscallError,
-    word_size_mismatch::fat_ptr_repr::SliceFatPtr64,
+    // word_size_mismatch::fat_ptr_repr::SliceFatPtr64,
 };
 use alloc::{boxed::Box, vec::Vec};
 use core::{slice, str::from_utf8};
@@ -523,7 +524,7 @@ pub fn translate(
     access_type: AccessType,
     vm_addr: u64,
     len: u64,
-) -> crate::helpers::StdResult<u64, SvmError> {
+) -> helpers::StdResult<u64, SvmError> {
     let result = memory_mapping
         .map(access_type, vm_addr, len)
         .map_err(|err| err.into())
@@ -547,7 +548,7 @@ fn translate_type_inner<'a, T>(
         {
             Ok(unsafe { core::mem::transmute::<u32, &mut T>(host_addr as u32) })
         }
-    } else if !crate::helpers::address_is_aligned::<T>(host_addr) {
+    } else if !helpers::address_is_aligned::<T>(host_addr) {
         // Err(EbpfError::SyscallError::UnalignedPointer.into())
         Err(SyscallError::UnalignedPointer.into())
     } else {
@@ -570,7 +571,7 @@ pub fn translate_type<'a, T>(
         .map(|value| &*value)
 }
 
-fn translate_slice_inner<'a, T: crate::word_size_mismatch::fat_ptr_repr::ElemTypeConstraints>(
+fn translate_slice_inner<'a, T: word_size_mismatch::fat_ptr_repr::ElemTypeConstraints>(
     memory_mapping: &MemoryMapping,
     access_type: AccessType,
     vm_addr: u64,
@@ -609,7 +610,7 @@ fn translate_slice_inner<'a, T: crate::word_size_mismatch::fat_ptr_repr::ElemTyp
         host_addr / (1024 * 1024 * 1024)
     );
 
-    if check_aligned && !crate::helpers::address_is_aligned::<T>(host_addr) {
+    if check_aligned && !helpers::address_is_aligned::<T>(host_addr) {
         return Err(SyscallError::UnalignedPointer.into());
     }
     // debug_log!("translate_slice_inner 4");
@@ -618,7 +619,7 @@ fn translate_slice_inner<'a, T: crate::word_size_mismatch::fat_ptr_repr::ElemTyp
     Ok(result)
 }
 
-pub fn translate_slice<'a, T: crate::word_size_mismatch::fat_ptr_repr::ElemTypeConstraints>(
+pub fn translate_slice<'a, T: word_size_mismatch::fat_ptr_repr::ElemTypeConstraints>(
     memory_mapping: &MemoryMapping,
     vm_addr: u64,
     len: u64,
@@ -634,7 +635,7 @@ pub fn translate_slice<'a, T: crate::word_size_mismatch::fat_ptr_repr::ElemTypeC
     // .map(|value| &*value)
 }
 
-pub fn translate_slice_mut<'a, T: crate::word_size_mismatch::fat_ptr_repr::ElemTypeConstraints>(
+pub fn translate_slice_mut<'a, T: word_size_mismatch::fat_ptr_repr::ElemTypeConstraints>(
     memory_mapping: &MemoryMapping,
     vm_addr: u64,
     len: u64,

@@ -6,11 +6,14 @@ use core::{
     ops::{Bound, Index, RangeBounds},
     slice::SliceIndex,
 };
-use fluentbase_sdk::debug_log;
+use fluentbase_sdk::{debug_log, ruint::algorithms::div::reciprocal};
 use lazy_static::lazy_static;
 use solana_account_info::AccountInfo;
 use solana_instruction::AccountMeta;
-use solana_rbpf::memory_region::{AccessType, MemoryMapping};
+use solana_rbpf::{
+    error::ProgramResult,
+    memory_region::{AccessType, MemoryMapping},
+};
 
 pub const FAT_PTR64_ELEM_BYTE_SIZE: usize = 8;
 pub const SLICE_FAT_PTR64_SIZE_BYTES: usize = FAT_PTR64_ELEM_BYTE_SIZE * 2;
@@ -35,6 +38,17 @@ pub fn typecast_bytes<T: Clone>(data: &[u8]) -> &T {
 }
 
 pub trait ElementConstraints = Clone + SpecMethods;
+
+pub fn translate_addr(
+    memory_mapping: Option<&MemoryMapping>,
+    vm_addr: u64,
+    len: u64,
+    access_type: Option<AccessType>,
+) -> ProgramResult {
+    memory_mapping
+        .map(|v| v.map(access_type.unwrap_or(AccessType::Load), vm_addr, len))
+        .unwrap_or(ProgramResult::Ok(vm_addr))
+}
 pub fn addr_translator_default(addr: u64) -> u64 {
     addr
 }
@@ -60,7 +74,10 @@ impl<'a, T: Sized> RetVal<'a, T> {
 pub trait SpecMethods {
     const ITEM_SIZE_BYTES: usize;
 
-    fn recover_from_bytes<F: Fn(u64) -> u64>(byte_repr: &[u8], addr_translator: F) -> RetVal<Self>
+    fn recover_from_bytes<'a>(
+        byte_repr: &'a [u8],
+        memory_mapping: Option<&MemoryMapping>,
+    ) -> RetVal<'a, Self>
     where
         Self: Sized;
 }
@@ -120,7 +137,7 @@ impl<const ITEM_SIZE_BYTES: usize> SliceFatPtr64Repr<ITEM_SIZE_BYTES> {
 }
 
 /// Slice impl emulating 64 bit word size to support solana 64 bit programs
-#[derive(Clone)]
+#[derive(Clone, Default)]
 pub struct SliceFatPtr64<'a, T: SpecMethods> {
     first_item_fat_ptr_addr: u64,
     len: u64,
@@ -131,10 +148,10 @@ pub struct SliceFatPtr64<'a, T: SpecMethods> {
 impl SpecMethods for u8 {
     const ITEM_SIZE_BYTES: usize = size_of::<Self>();
 
-    fn recover_from_bytes<F: Fn(u64) -> u64>(
-        byte_repr: &[u8],
-        _addr_translator: F,
-    ) -> RetVal<Self> {
+    fn recover_from_bytes<'a>(
+        byte_repr: &'a [u8],
+        memory_mapping: Option<&MemoryMapping>,
+    ) -> RetVal<'a, Self> {
         let len = byte_repr.len() / Self::ITEM_SIZE_BYTES;
         let recovered_bytes_len = len * Self::ITEM_SIZE_BYTES;
         assert_eq!(
@@ -153,10 +170,10 @@ macro_rules! impl_numeric_type {
         impl $crate::ptr_size::slice_fat_ptr_v2::SpecMethods for $typ {
             const ITEM_SIZE_BYTES: usize = core::mem::size_of::<$typ>();
 
-            fn recover_from_bytes<F: Fn(u64) -> u64>(
-                byte_repr: &[u8],
-                addr_translator: F,
-            ) -> RetVal<Self> {
+            fn recover_from_bytes<'a>(
+                byte_repr: &'a [u8],
+                memory_mapping: Option<&MemoryMapping>,
+            ) -> RetVal<'a, Self> {
                 RetVal::Reference(typecast_bytes(&byte_repr[..Self::ITEM_SIZE_BYTES]))
             }
         }
@@ -168,11 +185,10 @@ impl_numeric_type!(u16);
 impl SpecMethods for &[u8] {
     // const ITEM_SIZE_BYTES: usize = size_of::<Self>();
     const ITEM_SIZE_BYTES: usize = SLICE_FAT_PTR64_SIZE_BYTES;
-    fn recover_from_bytes<F: Fn(u64) -> u64>(
-        byte_repr: &[u8],
-        addr_translator: F,
-        // memory_mapping: &MemoryMapping,
-    ) -> RetVal<Self> {
+    fn recover_from_bytes<'a>(
+        byte_repr: &'a [u8],
+        memory_mapping: Option<&MemoryMapping>,
+    ) -> RetVal<'a, Self> {
         let len = byte_repr.len() / Self::ITEM_SIZE_BYTES;
         let recovered_bytes_len = len * Self::ITEM_SIZE_BYTES;
         // TODO extract vm_addr and real len
@@ -181,7 +197,8 @@ impl SpecMethods for &[u8] {
         let slice =
             SliceFatPtr64Repr::<{ SLICE_FAT_PTR64_SIZE_BYTES }>::from_fat_ptr_slice(byte_repr);
         let vm_addr = slice.first_item_fat_ptr_addr;
-        let host_addr = addr_translator(vm_addr);
+        let host_addr =
+            translate_addr(memory_mapping, vm_addr, recovered_bytes_len as u64, None).unwrap();
         debug_log!(
             "reconstructing '{}' (vm_addr:{} host_addr:{} ITEM_SIZE_BYTES:{}) from byte_repr: {:x?}",
             type_name::<Self>(),
@@ -209,13 +226,56 @@ impl SpecMethods for &[u8] {
     }
 }
 
+impl SpecMethods for &[&[u8]] {
+    const ITEM_SIZE_BYTES: usize = SLICE_FAT_PTR64_SIZE_BYTES;
+    fn recover_from_bytes<'a>(
+        byte_repr: &'a [u8],
+        memory_mapping: Option<&MemoryMapping>,
+    ) -> RetVal<'a, Self> {
+        let len = byte_repr.len() / Self::ITEM_SIZE_BYTES;
+        let recovered_bytes_len = len * Self::ITEM_SIZE_BYTES;
+        // TODO extract vm_addr and real len
+        // TODO convert vm_addr into host_addr
+        // TODO translate into slice using host addr
+        let slice =
+            SliceFatPtr64Repr::<{ SLICE_FAT_PTR64_SIZE_BYTES }>::from_fat_ptr_slice(byte_repr);
+        let vm_addr = slice.first_item_fat_ptr_addr;
+        let host_addr =
+            translate_addr(memory_mapping, vm_addr, recovered_bytes_len as u64, None).unwrap();
+        debug_log!(
+            "reconstructing '{}' (vm_addr:{} host_addr:{} ITEM_SIZE_BYTES:{}) from byte_repr: {:x?}",
+            type_name::<Self>(),
+            vm_addr,
+            host_addr,
+            Self::ITEM_SIZE_BYTES,
+            byte_repr,
+        );
+        assert_eq!(
+            recovered_bytes_len,
+            byte_repr.len(),
+            "invalid byte repr: {} != {}",
+            recovered_bytes_len,
+            byte_repr.len()
+        );
+        let result =
+            unsafe { core::slice::from_raw_parts(host_addr as *const &[u8], slice.len as usize) };
+        // let result_ptr = unsafe { core::mem::transmute::<&[u8], &Self>(result) };
+        // debug_log!(
+        //     "result.ptr {} result_ptr {}",
+        //     result.as_ptr() as u64,
+        //     result_ptr.as_ptr() as u64
+        // );
+        RetVal::Instance(result)
+    }
+}
+
 impl<'a, T: ElementConstraints> SpecMethods for SliceFatPtr64<'a, T> {
     const ITEM_SIZE_BYTES: usize = SLICE_FAT_PTR64_SIZE_BYTES;
 
-    fn recover_from_bytes<F: Fn(u64) -> u64>(
-        byte_repr: &[u8],
-        _addr_translator: F,
-    ) -> RetVal<Self> {
+    fn recover_from_bytes<'b>(
+        byte_repr: &'b [u8],
+        memory_mapping: Option<&MemoryMapping>,
+    ) -> RetVal<'b, Self> {
         let ptr = SliceFatPtr64Repr::<SLICE_FAT_PTR64_SIZE_BYTES>::from_fat_ptr_slice(byte_repr);
         let data = unsafe {
             core::slice::from_raw_parts(
@@ -257,9 +317,9 @@ impl<'a, T: ElementConstraints> SliceFatPtr64<'a, T> {
         }
     }
 
-    pub fn try_get<F: Fn(u64) -> u64>(&self, idx: usize, t: F) -> Option<RetVal<T>> {
+    pub fn try_get(&self, idx: usize) -> Option<RetVal<T>> {
         if idx < self.len() {
-            return Some(self.item_at_idx(idx, t));
+            return Some(self.item_at_idx(idx));
         }
         None
     }
@@ -343,19 +403,21 @@ impl<'a, T: ElementConstraints> SliceFatPtr64<'a, T> {
         false
     }
 
-    pub fn item_at_idx<F: Fn(u64) -> u64>(&self, idx: usize, addr_translator: F) -> RetVal<T> {
+    pub fn item_at_idx(&self, idx: usize) -> RetVal<T> {
         let byte_repr = unsafe {
             core::slice::from_raw_parts(
                 self.item_addr_at_idx(idx) as *const u8,
                 T::ITEM_SIZE_BYTES as usize,
             )
         };
-        T::recover_from_bytes(byte_repr, |addr| {
-            let result = self
-                .memory_mapping
-                .map_or(addr, |mm| mm.map(AccessType::Load, addr, self.len).unwrap());
-            result
-        })
+        T::recover_from_bytes(byte_repr, self.memory_mapping)
+    }
+
+    pub fn as_single_item(&self) -> Option<RetVal<T>> {
+        if self.len != 0 {
+            return None;
+        }
+        Some(self.item_at_idx(0))
     }
 
     pub fn to_vec(&'a self) -> Vec<RetVal<T>> {
@@ -462,7 +524,7 @@ impl<'a, T: ElementConstraints> Iterator for SliceFatPtr64Iterator<'a, T> {
 
     fn next(&mut self) -> Option<Self::Item> {
         if self.idx < self.instance.len as usize {
-            let r = self.instance.item_at_idx(self.idx, addr_translator_default);
+            let r = self.instance.item_at_idx(self.idx);
             self.idx += 1;
             return Some(r);
         }
@@ -509,7 +571,10 @@ impl<'a, T: ElementConstraints> IntoIterator for &'a SliceFatPtr64<'a, T> {
 impl SpecMethods for AccountMeta {
     const ITEM_SIZE_BYTES: usize = size_of::<Self>();
 
-    fn recover_from_bytes<F: Fn(u64) -> u64>(data: &[u8], addr_translator: F) -> RetVal<Self> {
+    fn recover_from_bytes<'a>(
+        data: &'a [u8],
+        memory_mapping: Option<&MemoryMapping>,
+    ) -> RetVal<'a, Self> {
         RetVal::Reference(typecast_bytes(data))
     }
 }
@@ -517,15 +582,17 @@ impl SpecMethods for AccountMeta {
 impl<'a> SpecMethods for AccountInfo<'a> {
     const ITEM_SIZE_BYTES: usize = size_of::<AccountInfo>();
 
-    fn recover_from_bytes<F: Fn(u64) -> u64>(data: &[u8], _addr_translator: F) -> RetVal<Self> {
+    fn recover_from_bytes<'b>(
+        data: &'b [u8],
+        memory_mapping: Option<&MemoryMapping>,
+    ) -> RetVal<'b, Self> {
         RetVal::Reference(typecast_bytes(data))
     }
 }
 
 #[cfg(test)]
 mod tests {
-    use crate::ptr_size::slice_fat_ptr_v2::{addr_translator_default, SliceFatPtr64};
-    use fluentbase_sdk::debug_log;
+    use crate::{mem_ops, ptr_size::slice_fat_ptr_v2::SliceFatPtr64};
     use solana_account_info::AccountInfo;
     use solana_instruction::AccountMeta;
     use solana_pubkey::Pubkey;
@@ -642,7 +709,7 @@ mod tests {
         let range = 1..3;
         slice.get_mut(range.clone()).map(|mut s| s.fill(&fill_with));
         for idx in range {
-            let item = slice.item_at_idx(idx, addr_translator_default);
+            let item = slice.item_at_idx(idx);
             assert_eq!(item.as_ref(), &fill_with);
         }
     }
@@ -701,7 +768,7 @@ mod tests {
         let range = 1..3;
         slice.get_mut(range.clone()).map(|mut s| s.fill(&fill_with));
         for idx in range {
-            let item = slice.item_at_idx(idx, addr_translator_default);
+            let item = slice.item_at_idx(idx);
             assert_eq!(item.as_ref(), &fill_with);
         }
     }
@@ -793,10 +860,7 @@ mod tests {
             items_only_bytes_size, items_as_raw_bytes
         );
         for idx in 0..slice.len() as usize {
-            assert_eq!(
-                slice.item_at_idx(idx, addr_translator_default).as_ref(),
-                &items_original_fixed[idx]
-            );
+            assert_eq!(slice.item_at_idx(idx).as_ref(), &items_original_fixed[idx]);
         }
         for (idx, item) in slice.iter().enumerate() {
             assert_eq!(item.as_ref(), &items_original_fixed[idx]);
@@ -940,7 +1004,7 @@ mod tests {
         }
         for idx in 0..slice.len() {
             let item_original = &items_original_fixed[idx];
-            let item_restored = slice.item_at_idx(idx, addr_translator_default);
+            let item_restored = slice.item_at_idx(idx);
             let item_recovered = item_restored.as_ref();
             let item_original_cloned = (*item_original).clone();
             assert_fields!(item_original, item_recovered, data);
@@ -955,7 +1019,7 @@ mod tests {
         slice.copy_from_slice(items_new_fixed.as_ref());
         for idx in 0..slice.len() {
             let item_original = &items_new_fixed[idx];
-            let item_restored = slice.item_at_idx(idx, addr_translator_default);
+            let item_restored = slice.item_at_idx(idx);
             let item_recovered = item_restored.as_ref();
             let item_original_cloned = (*item_original).clone();
             assert_fields!(item_original, item_recovered, data);

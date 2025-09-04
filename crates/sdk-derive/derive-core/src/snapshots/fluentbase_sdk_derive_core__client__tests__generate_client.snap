@@ -20,7 +20,7 @@ const _: () = {
         pub fn new(args: FirstMethodCallArgs) -> Self {
             Self(args)
         }
-        /// Encodes this call to bytes including selector
+        /// Encodes with selector
         pub fn encode(&self) -> fluentbase_sdk::codec::bytes::Bytes {
             let mut buf = fluentbase_sdk::codec::bytes::BytesMut::new();
             let args = self.0.clone();
@@ -130,7 +130,7 @@ const _: () = {
         pub fn new(args: SecondMethodCallArgs) -> Self {
             Self(args)
         }
-        /// Encodes this call to bytes including selector
+        /// Encodes with selector
         pub fn encode(&self) -> fluentbase_sdk::codec::bytes::Bytes {
             let mut buf = fluentbase_sdk::codec::bytes::BytesMut::new();
             let args = self.0.clone();
